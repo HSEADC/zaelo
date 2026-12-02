@@ -1,0 +1,25 @@
+:root {
+    --c-link: #1C1C1C;
+    --c-pinl: #FF7EB6;
+    --c-pink-dark: #F665A4;
+    --c-blue: #3A39FF;
+    --c-blue-dark: #2928C8;
+    --c-white: #fff;
+    --c-blush: #FFF3F4;
+    --c-cream: #F6F3EE;
+    --c-line: #E4DFD7;
+    --c-grey: #8A8784;
+    --c-graphite: #585858;
+}
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Onest', Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
