@@ -5,6 +5,16 @@
     padding: 30px;
     justify-content: space-between;
 }
+.W_CardUpcoming {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px;
+    background-color: var(--c-white);
+    border-radius: var(--radius-card);
+    gap: 14px;
+    min-height: 220px;
+}
 
 .W_FooterTop {
     display: flex;
