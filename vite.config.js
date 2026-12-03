@@ -31,8 +31,8 @@ const pages = {
     file: 'pages/habits/why-are-you-glued-to-the-phone.html',
     chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js']
   },
-  'index-new': {
-    file: 'index-new.html',
+  indexnew: {
+    file: 'pages/indexnew.html',
     chunks: ['/javascripts/componentsStyles.js']
   }
 }

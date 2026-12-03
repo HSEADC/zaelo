@@ -1,0 +1,244 @@
+.A_Logo {
+    justify-self: start;
+}
+.A_Logo img{
+    width: 100%;
+}
+.A_NavItem {
+    font-size: 16px;
+    font-weight: 500;
+    padding: 12px 20px;
+    border-radius: var(--radius);
+    color: var(--c-link);
+}
+
+.A_NavItem.active{
+    background-color: var(--c-link);
+    color: var(--c-white);
+}
+
+
+.A_ButtonSubscribe {
+    display: block;
+    text-align: center;
+    padding: 12px 22px;
+    background-color: var(--c-pinl);
+    color: var(--c-link);
+    border-radius: var(--radius);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1;
+    justify-self: end;
+}
+
+.W_FooterColumn .A_ButtonSubscribe{
+    background-color: var(--c-white);
+    color: var(--c-link);
+}
+.A_ButtonPrimary,
+.A_ButtonSecondary {
+    display: block;
+    padding: 14px 26px;
+    border-radius: var(--radius);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
+    border:none;
+}
+.A_ButtonPrimary {
+    background-color: var(--c-link);
+    color: var(--c-white);
+}
+
+.A_ButtonSecondary {
+    background-color: transparent;
+    color: var(--c-link);
+    border: 1.5px solid var(--c-link);
+}
+.A_ButtonSmall{
+    font-size: 16px;
+    background-color: var(--c-link);
+    color: var(--c-white);
+    width: fit-content;
+    padding: 12px 16px;
+    border-radius: var(--radius);
+    font-weight: 500;
+}
+.A_ButtonReminder {
+    display: block;
+    padding: 8px 14px;
+    background-color: transparent;
+    color: var(--c-link);
+    border: 1px solid var(--c-line);
+    border-radius: var(--radius);
+    font-size: 14px;
+    font-weight: 500;
+    width: fit-content;
+}
+.A_HeroText{
+    font-size: 22px;
+    margin-bottom: 30px;
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+.A_SectionLabel {
+    font-size: 71px;
+    font-weight: 800;
+    text-align: center;
+    line-height: 1;
+    margin-bottom: 24px;
+    color: var(--c-link);
+}
+
+.A_FilterItem{
+    background-color: var(--c-white);
+    padding: 12px 16px;
+    font-size: 16px;
+    border-radius: var(--radius);
+}
+.A_FilterItem.active{
+    background-color: var(--c-link);
+    color: var(--c-white);
+}
+
+.A_CardMedia {
+    background-color: var(--c-blue);
+}
+
+.A_CardMedia img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.A_TagArticle {
+    display: inline-flex;
+    padding: 5px 11px;
+    border-radius: var(--radius);
+    background-color: var(--c-white);
+    border: 1px solid var(--c-line);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--c-link);
+    line-height: 1;
+}
+.A_CardTitle {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.25;
+    max-width: 400px;
+    margin-bottom: 18px;
+}
+.A_TagStatus {
+    display: block;
+    padding: 8px 12px;
+    border-radius: var(--radius);
+    background-color: var(--c-cream);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--c-grey);
+    line-height: 1;
+    align-self: flex-end;
+}
+
+.A_UpcomingTitle {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--c-link);
+    margin-bottom: 20px;
+}
+
+.A_CardPreview {
+    aspect-ratio: 1 / 1;
+    border-radius: var(--radius-card);
+    width: 100%;
+    overflow: hidden;
+    border-radius: var(--radius-card);
+    background-color: var(--c-pinl);
+    
+}
+
+.A_CardPreview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.A_CardText{
+    color: var(--c-graphite);
+    font-size: 18px;
+    line-height: 1.3;
+}
+.A_TestLabel{
+    position: relative;
+    z-index: 1;
+    font-size:140px;
+    color: var(--c-white);
+    line-height: .92;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.O_Test .A_ButtonPrimary{
+    background-color: var(--c-cream);
+    color: var(--c-grey);
+}
+.A_FormTitle {
+    font-size: 72px;
+    font-weight: 800;
+    line-height: 1;
+    margin-bottom: 20px;
+    color: var(--c-link);
+}
+.A_FormText {
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 30px;
+    max-width: 430px;
+}
+
+.A_InputEmail {
+    flex: 1;
+    padding: 16px 24px;
+    border-radius: var(--radius);
+    border: 1.5px solid transparent;
+    background-color: var(--c-white);
+    color: var(--c-link);
+    font-size: 18px;
+    font-weight: 400;
+    font-family: inherit;
+    outline: none;
+}
+.A_InputEmail:focus {
+    border-color: var(--c-link);
+}
+
+.A_Footer-link {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--c-white);
+}
+.A_ChipCredit {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--c-white);
+    padding: 8px 16px;
+    background-color: var(--c-blue);
+    border-radius: var(--radius);
+    white-space: nowrap;
+}
+.A_ChipCredit:first-child {
+    transform: rotate(-12deg);
+    position: absolute;
+    bottom: 10px;
+    left: -124px;
+}
+.A_ChipCredit:last-child {
+    transform: rotate(13deg);
+    position: absolute;
+    bottom: 15px;
+    left: 134px;
+}

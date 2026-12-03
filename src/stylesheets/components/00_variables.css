@@ -10,6 +10,10 @@
     --c-line: #E4DFD7;
     --c-grey: #8A8784;
     --c-graphite: #585858;
+
+    --gap: 24px;
+    --radius: 50px;
+    --radius-card: 32px;
 }
 * {
     box-sizing: border-box;
@@ -22,4 +26,12 @@ html {
 body {
     font-family: 'Onest', Arial, Helvetica, sans-serif;
     overflow-x: hidden;
+    background-color: var(--c-blush);
+    color: var(--c-link);
+    margin: 0px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--c-link);
 }
