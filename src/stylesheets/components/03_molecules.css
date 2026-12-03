@@ -1,0 +1,53 @@
+.M_HeroAction {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.M_HeroIntro{
+    max-width: 437px;
+    margin-top: -60px;
+}
+.M_CardArticleWide {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    background-color: var(--c-white);
+    border-radius: var(--radius-card);
+    overflow: hidden;
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.M_CardUpcoming {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px;
+    background-color: var(--c-white);
+    border-radius: var(--radius-card);
+    gap: 14px;
+    min-height: 220px;
+}
+
+.M_CardFormat{
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+}
+.M_CardArticle {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+}
+.M_SubscribeForm {
+    display: flex;
+    gap: 10px;
+    align-items: stretch;
+    max-width: 510px;
+}
+.M_HeroAction {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+}

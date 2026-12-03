@@ -1,0 +1,71 @@
+.O_Header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 24px;
+    padding: 24px 40px;
+}
+
+.O_Hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    padding: 24px 40px 100px 40px;
+    text-align: center;
+}
+.O_Section{
+    padding: 24px 40px 100px 40px;
+}
+
+.O_ArticleGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--gap);
+    margin: 0 auto;
+}
+.O_FormatGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--gap);
+    margin-top: 50px;
+}
+
+.O_Test {
+    position: relative;
+    padding: 120px 24px 150px 24px;
+    background-color: var(--c-blue);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+}
+.O_Footer {
+    padding: 48px 40px 0 40px;
+    background-color: var(--c-pinl);
+    border-radius: var(--radius-card) var(--radius-card) 0 0;
+    color: var(--c-link);
+    margin-top: -50px;
+    z-index: 10;
+    position: relative;
+    overflow: hidden;
+}
+.O_Footer::after {
+    content: "";
+    display: block;
+    width: 100%;
+    background-image: url("../images/zaelo-white.svg");
+    background-size: 100% auto;
+    background-position: bottom center;
+    background-repeat: no-repeat;
+    aspect-ratio: 1100 / 300;
+    pointer-events: none;
+    margin-top: 24px;
+
+}
+.O_FooterForm {
+    display: flex;
+    flex-direction: column;
+}

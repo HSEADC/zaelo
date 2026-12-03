@@ -1,0 +1,35 @@
+.Q_HeroImg{
+    width: 100%;
+}
+
+.Q_ButtonArrow{
+    margin-left: 6px;;
+}
+.Q_Bubble{
+    position: absolute;
+}
+
+.Q_Bubble:nth-of-type(1) {
+    top: 6%;
+    left: 4%;
+}
+.Q_Bubble:nth-of-type(2) {
+    top: 18%;
+    right: 6%;
+    width: 100px;
+}
+.Q_Bubble:nth-of-type(3) {
+    bottom: 12%;
+    left: 10%;
+    width: 160px;
+}
+.Q_Bubble:nth-of-type(4) {
+    bottom: -6%;
+    right: 4%;
+}
+.Q_Bubble:nth-of-type(5) {
+    top: 46%;
+    left: 44%;
+    width: 70px;
+    opacity: .6;
+}

@@ -1,0 +1,43 @@
+.C_Nav {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    background: #fff;
+    border-radius: var(--radius);
+    padding: 6px;
+}
+
+.C_FilterBar {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 50px;
+}
+.M_CardUpcoming {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 26px;
+    background-color: var(--c-white);
+    border-radius: var(--radius-card);
+    gap: 14px;
+    min-height: 220px;
+}
+
+.C_TagList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.C_FooterNav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.C_Chip {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
