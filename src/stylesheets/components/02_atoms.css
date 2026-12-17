@@ -1,244 +1,460 @@
-.A_Logo {
-    justify-self: start;
-}
-.A_Logo img{
-    width: 100%;
-}
-.A_NavItem {
-    font-size: 16px;
-    font-weight: 500;
-    padding: 12px 20px;
-    border-radius: var(--radius);
-    color: var(--c-link);
+.A_Badge {
+    color: var(--c-neutral-900);
+    padding: var(--spacing-4) var(--spacing-12);
+    border-radius: var(--radius-full);
+    background-color: var(--c-neutral-0);
+    font: var(--font-desktop-caption-medium);
+    letter-spacing: var(--tracking-desktop-caption-medium);
 }
 
-.A_NavItem.active{
-    background-color: var(--c-link);
-    color: var(--c-white);
-}
-
-
-.A_ButtonSubscribe {
-    display: block;
-    text-align: center;
-    padding: 12px 22px;
-    background-color: var(--c-pinl);
-    color: var(--c-link);
-    border-radius: var(--radius);
-    font-size: 16px;
-    font-weight: 600;
-    line-height: 1;
-    justify-self: end;
-}
-
-.W_FooterColumn .A_ButtonSubscribe{
-    background-color: var(--c-white);
-    color: var(--c-link);
-}
 .A_ButtonPrimary,
-.A_ButtonSecondary {
-    display: block;
-    padding: 14px 26px;
-    border-radius: var(--radius);
-    font-size: 20px;
-    font-weight: 600;
-    line-height: 1;
-    white-space: nowrap;
-    border:none;
-}
-.A_ButtonPrimary {
-    background-color: var(--c-link);
-    color: var(--c-white);
-}
-
-.A_ButtonSecondary {
-    background-color: transparent;
-    color: var(--c-link);
-    border: 1.5px solid var(--c-link);
-}
-.A_ButtonSmall{
-    font-size: 16px;
-    background-color: var(--c-link);
-    color: var(--c-white);
-    width: fit-content;
-    padding: 12px 16px;
-    border-radius: var(--radius);
-    font-weight: 500;
-}
-.A_ButtonReminder {
-    display: block;
-    padding: 8px 14px;
-    background-color: transparent;
-    color: var(--c-link);
-    border: 1px solid var(--c-line);
-    border-radius: var(--radius);
-    font-size: 14px;
-    font-weight: 500;
-    width: fit-content;
-}
-.A_HeroText{
-    font-size: 22px;
-    margin-bottom: 30px;
-    font-weight: 500;
-    line-height: 1.35;
-}
-
-.A_SectionLabel {
-    font-size: 71px;
-    font-weight: 800;
-    text-align: center;
-    line-height: 1;
-    margin-bottom: 24px;
-    color: var(--c-link);
-}
-
-.A_FilterItem{
-    background-color: var(--c-white);
-    padding: 12px 16px;
-    font-size: 16px;
-    border-radius: var(--radius);
-}
-.A_FilterItem.active{
-    background-color: var(--c-link);
-    color: var(--c-white);
-}
-
-.A_CardMedia {
-    background-color: var(--c-blue);
-}
-
-.A_CardMedia img{
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-
-.A_TagArticle {
+.A_ButtonSecondary,
+.A_FilterItem {
     display: inline-flex;
-    padding: 5px 11px;
-    border-radius: var(--radius);
-    background-color: var(--c-white);
-    border: 1px solid var(--c-line);
-    font-size: 13px;
-    font-weight: 500;
-    color: var(--c-link);
-    line-height: 1;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-8);
+    inline-size: fit-content;
+    border: 0;
+    border-radius: var(--radius-full);
+    text-align: center;
+    white-space: nowrap;
+    cursor: pointer;
 }
-.A_CardTitle {
-    font-size: 24px;
-    font-weight: 700;
-    line-height: 1.25;
-    max-width: 400px;
-    margin-bottom: 18px;
+
+.A_ButtonPrimary,
+.A_ButtonSecondary,
+.M_Teammate .A_TeammateName {
+    font: var(--font-desktop-body-medium);
+    letter-spacing: var(--tracking-desktop-body-medium);
 }
-.A_TagStatus {
+
+.A_ButtonPrimary {
+    background-color: var(--c-neutral-900);
+    padding: var(--spacing-16) var(--spacing-32);
+    color: var(--c-neutral-0);
+}
+
+.A_ButtonSecondary {
+    background-color: var(--c-neutral-0);
+    padding: var(--spacing-12) var(--spacing-24);
+    color: var(--c-neutral-900);
+}
+
+.A_FilterItem {
+    background-color: var(--c-pink-200);
+    padding: var(--spacing-8) var(--spacing-16);
+    color: var(--c-neutral-900);
+    font: var(--font-desktop-caption-medium);
+    letter-spacing: var(--tracking-desktop-caption-medium);
+}
+
+.A_FilterItem[data-type="label"] {
+    background-color: var(--c-neutral-0);
+    cursor: default;
+}
+
+.A_FilterItem:where(:not([data-type="label"], :disabled, [aria-pressed="true"])):hover {
+    background-color: var(--c-pink-250);
+}
+
+.A_FilterItem:is([aria-pressed="true"], [data-selected]) {
+    background-color: var(--c-neutral-900);
+    color: var(--c-neutral-0);
+}
+
+.A_Radio {
+    appearance: none;
+    display: inline-block;
+    flex: none;
+    inline-size: 26px;
+    block-size: 26px;
+    margin: 0;
+    border: var(--stroke-1-5) solid var(--c-neutral-900);
+    border-radius: var(--radius-full);
+    background-color: var(--c-alpha-neutral-0-80);
+    cursor: pointer;
+}
+
+.A_Radio:is(:checked, [aria-checked="true"]),
+.A_TestOption[aria-checked="true"] .A_Radio {
+    background-color: var(--c-neutral-900);
+    background-image: radial-gradient(circle, var(--c-neutral-0) 5px, transparent 5px);
+}
+
+.A_TestOption {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-16);
+    inline-size: 512px;
+    max-inline-size: 100%;
+    min-block-size: 64px;
+    padding: var(--spacing-16) var(--spacing-24);
+    border: 0;
+    border-radius: var(--radius-lg);
+    background-color: var(--c-neutral-0);
+    box-shadow: var(--texture-yellow-option);
+    color: var(--c-neutral-900);
+    font: var(--font-desktop-body-l-medium);
+    letter-spacing: var(--tracking-desktop-body-l-medium);
+    text-align: start;
+    cursor: pointer;
+    transition: box-shadow 150ms ease-out, background-color 280ms ease-out;
+}
+
+.A_TestOption:is([aria-checked="true"], :has(.A_Radio:checked)) {
+    background-color: var(--c-yellow-100);
+}
+
+.A_TestOption:where(
+    :not(:disabled, [aria-disabled="true"], :has(.A_Radio:disabled))
+):is(:hover, :focus-visible, :has(.A_Radio:focus-visible)) {
+    box-shadow: inset 0 0 0 2px var(--c-alpha-orange-450-35),
+        inset 0 0 12px var(--c-alpha-orange-450-35),
+        var(--texture-yellow-option);
+}
+
+.A_NavItem,
+.A_FooterLink,
+.A_Footer-link,
+.A_TextLink,
+.A_SocialLink,
+.A_ButtonReminder {
+    display: inline-flex;
+    inline-size: fit-content;
+    color: var(--c-neutral-900);
+    font: var(--font-desktop-body-medium);
+    letter-spacing: var(--tracking-desktop-body-medium);
+    text-decoration: none;
+    transition: opacity 150ms ease-out;
+}
+
+.A_NavItem,
+.A_FooterLink,
+.A_Footer-link,
+.A_TextLink,
+.A_ButtonReminder {
+    align-items: center;
+}
+
+:is(.A_NavItem, .A_FooterLink, .A_Footer-link, .A_TextLink, .A_SocialLink, .A_ButtonReminder):hover {
+    opacity: 0.6;
+}
+
+:is(.A_NavItem, .A_FooterLink, .A_Footer-link, .A_TextLink, .A_SocialLink, .A_ButtonReminder):active {
+    opacity: 0.4;
+}
+
+.A_NavItem {
+    position: relative;
+}
+
+.A_NavItem:is(.active, [aria-current]:not([aria-current="false"]))::before {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: -10px;
+    inline-size: 4px;
+    block-size: 4px;
+    border-radius: var(--radius-full);
+    background-color: currentColor;
+    transform: translateY(-50%);
+    content: "";
+}
+
+.A_TextLink,
+.A_ButtonReminder {
+    gap: 2px;
+}
+
+.A_TextLink > :is(.Q_Icon, img, svg) {
     display: block;
-    padding: 8px 12px;
-    border-radius: var(--radius);
-    background-color: var(--c-cream);
-    font-size: 13px;
-    font-weight: 500;
-    color: var(--c-grey);
-    line-height: 1;
+    flex: none;
+    inline-size: 16px;
+    block-size: 16px;
+    object-fit: contain;
+}
+
+.A_SocialLink {
+    align-items: flex-start;
+    gap: var(--spacing-8);
+}
+
+.A_SocialLink > :is(.Q_Icon, img, svg) {
+    display: block;
+    flex: none;
+    inline-size: 23px;
+    block-size: 23px;
+    border-radius: var(--radius-full);
+    object-fit: contain;
+}
+
+/* A_InputEmail */
+
+.A_InputEmail {
+    flex: 1 1 380px;
+    inline-size: 380px;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    min-block-size: 52px;
+    padding-block: 0;
+    padding-inline: calc(var(--spacing-24) - var(--stroke-1-5));
+    border: var(--stroke-1-5) solid transparent;
+    border-radius: var(--radius-full);
+    background-color: var(--c-neutral-0);
+    color: var(--c-neutral-900);
+    font: var(--font-desktop-body-regular);
+    letter-spacing: var(--tracking-desktop-body-regular);
+    transition: border-color 300ms ease-in-out, box-shadow 300ms ease-in-out;
+}
+
+.A_InputEmail::placeholder {
+    color: var(--c-neutral-450);
+    opacity: 1;
+}
+
+.A_InputEmail:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--c-neutral-0), 0 0 0 5px var(--c-neutral-900);
+}
+
+.A_InputEmail:is([aria-invalid="true"], :user-invalid) {
+    border-color: var(--c-pink-500);
+}
+
+:is(.A_ButtonPrimary, .A_ButtonSecondary, .A_FilterItem, .A_Radio, .A_TestOption, .A_InputEmail):is(:disabled, [aria-disabled="true"]),
+.A_TestOption:has(.A_Radio:disabled) {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.A_TestOption:has(.A_Radio:disabled) .A_Radio {
+    opacity: 1;
+}
+
+:is(.A_ButtonPrimary, .A_ButtonSecondary, .A_FilterItem, .A_Radio,
+    .A_NavItem, .A_FooterLink, .A_Footer-link, .A_TextLink,
+    .A_SocialLink, .A_ButtonReminder, .A_Logo):focus-visible {
+    outline: 2px solid var(--c-neutral-900);
+    outline-offset: 3px;
+}
+
+/* A_Logo, A_StatusTag, A_Avatar, A_Media */
+
+.A_Logo {
+    display: inline-grid;
+    flex: none;
+    justify-self: start;
+    place-items: center;
+    inline-size: 44px;
+    block-size: 44px;
+    overflow: hidden;
+    border-radius: var(--radius-full);
+    background-color: var(--c-neutral-0);
+}
+
+.A_Logo > :is(img, svg) {
+    display: block;
+    inline-size: 36px;
+    block-size: 36px;
+    object-fit: contain;
+}
+
+.A_StatusTag,
+.A_TagStatus {
+    display: inline-flex;
+    align-items: center;
+    inline-size: fit-content;
+    padding: var(--spacing-8) var(--spacing-16);
+    border-radius: var(--radius-full);
+    background-color: var(--c-neutral-0);
+    color: var(--c-neutral-450);
+    font: var(--font-desktop-micro-medium);
+    letter-spacing: var(--tracking-desktop-micro-medium);
+    white-space: nowrap;
+}
+
+.A_TagStatus {
     align-self: flex-end;
 }
 
-.A_UpcomingTitle {
-    font-size: 24px;
-    font-weight: 700;
-    color: var(--c-link);
-    margin-bottom: 20px;
-}
-
-.A_CardPreview {
-    aspect-ratio: 1 / 1;
-    border-radius: var(--radius-card);
-    width: 100%;
+.A_Avatar {
+    display: inline-block;
+    flex: none;
+    inline-size: 64px;
+    block-size: 64px;
     overflow: hidden;
-    border-radius: var(--radius-card);
-    background-color: var(--c-pinl);
-    
-}
-
-.A_CardPreview img {
-    width: 100%;
-    height: 100%;
+    border: var(--stroke-3) solid var(--c-neutral-0);
+    border-radius: var(--radius-full);
     object-fit: cover;
+}
+
+.A_Avatar img,
+.A_CardMedia img {
     display: block;
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
 }
-.A_CardText{
-    color: var(--c-graphite);
-    font-size: 18px;
-    line-height: 1.3;
-}
-.A_TestLabel{
+
+.A_Media {
     position: relative;
-    z-index: 1;
-    font-size:140px;
-    color: var(--c-white);
-    line-height: .92;
-    font-weight: 800;
-    margin-bottom: 30px;
+    inline-size: 536px;
+    max-inline-size: 100%;
+    aspect-ratio: 536 / 472;
+    overflow: hidden;
+    border-radius: var(--radius-xl);
+    background-color: var(--c-pink-50);
 }
 
-.O_Test .A_ButtonPrimary{
-    background-color: var(--c-cream);
-    color: var(--c-grey);
-}
-.A_FormTitle {
-    font-size: 72px;
-    font-weight: 800;
-    line-height: 1;
-    margin-bottom: 20px;
-    color: var(--c-link);
-}
-.A_FormText {
-    font-size: 24px;
-    font-weight: 400;
-    margin-bottom: 30px;
-    max-width: 430px;
-}
-
-.A_InputEmail {
-    flex: 1;
-    padding: 16px 24px;
-    border-radius: var(--radius);
-    border: 1.5px solid transparent;
-    background-color: var(--c-white);
-    color: var(--c-link);
-    font-size: 18px;
-    font-weight: 400;
-    font-family: inherit;
-    outline: none;
-}
-.A_InputEmail:focus {
-    border-color: var(--c-link);
-}
-
-.A_Footer-link {
-    font-size: 18px;
-    font-weight: 500;
-    color: var(--c-white);
-}
-.A_ChipCredit {
-    font-size: 16px;
-    font-weight: 500;
-    color: var(--c-white);
-    padding: 8px 16px;
-    background-color: var(--c-blue);
-    border-radius: var(--radius);
-    white-space: nowrap;
-}
-.A_ChipCredit:first-child {
-    transform: rotate(-12deg);
+.A_Media > img:not(.Q_Shape) {
     position: absolute;
-    bottom: 10px;
-    left: -124px;
+    inset: 0;
+    display: block;
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+    object-position: center bottom;
 }
-.A_ChipCredit:last-child {
-    transform: rotate(13deg);
+
+.M_Teammate .A_TeammateRole,
+.M_CardTest .A_QuestionNumber,
+.C_FooterColumn .A_FooterCaption,
+.O_Footer .A_TeamCaption {
+    color: var(--c-alpha-neutral-900-60);
+    font: var(--font-desktop-caption-medium);
+    letter-spacing: var(--tracking-desktop-caption-medium);
+}
+
+.M_CardNote .A_NoteCaption {
+    color: var(--c-alpha-neutral-900-60);
+    font: var(--font-desktop-micro-medium);
+    letter-spacing: var(--tracking-desktop-micro-medium);
+}
+
+.M_CardNote .A_NoteLabel {
+    font: var(--font-desktop-subtitle);
+    letter-spacing: var(--tracking-desktop-subtitle);
+}
+
+.M_CardFormat .A_FormatTitle,
+.M_CardTest .A_TestQuestion {
+    font: var(--font-desktop-h4);
+    letter-spacing: var(--tracking-desktop-h4);
+}
+
+.M_CardFormat .A_FormatDescription {
+    color: var(--c-alpha-neutral-900-75);
+}
+
+.M_CardArticleWide .A_Media > img:not(.Q_Shape) {
+    object-fit: fill;
+}
+
+.M_CardArticleWide .A_ArticleLead {
+    font: var(--font-desktop-body-l-medium);
+    letter-spacing: var(--tracking-desktop-body-l-medium);
+}
+
+.M_CardArticleWide .A_ArticleTitle {
+    color: var(--c-neutral-0);
+    font: var(--font-desktop-display);
+    letter-spacing: var(--tracking-desktop-display);
+}
+
+.M_CardUpcoming .A_UpcomingTitle {
+    font: var(--font-desktop-h3);
+    letter-spacing: var(--tracking-desktop-h3);
+}
+
+.M_CardUpcoming .A_TextLink {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.M_TestPocket .A_ButtonPrimary {
+    gap: var(--spacing-12);
+    padding: 13px 14px 13px var(--spacing-32);
+}
+
+.C_FilterBar .A_FilterItem {
+    margin: 1px 3px;
+}
+
+.C_SubscribeForm .A_InputEmail {
+    flex: 0 0 380px;
+    block-size: 52px;
+}
+
+.C_SubscribeForm .A_ButtonPrimary {
+    inline-size: 96px;
+    min-block-size: 52px;
+    padding-inline: var(--spacing-16);
+}
+
+.C_SubscribeForm[data-state="submitting"] .A_ButtonPrimary {
+    min-block-size: 63.2px;
+    cursor: progress;
+}
+
+.C_SubscribeForm .A_SubscribeMessage {
     position: absolute;
-    bottom: 15px;
-    left: 134px;
+    inset-block-start: calc(100% + 2px);
+    inset-inline-start: var(--spacing-16);
+    color: var(--c-alpha-neutral-900-60);
+    font: var(--font-desktop-caption-medium);
+    letter-spacing: var(--tracking-desktop-caption-medium);
+}
+
+.C_SubscribeForm[data-state="error"] .A_SubscribeMessage {
+    color: var(--c-pink-500);
+}
+
+.O_Header .A_Logo > img {
+    inline-size: 100%;
+    block-size: 100%;
+}
+
+.O_Footer .A_FooterTitle,
+.A_SectionTitle {
+    font: var(--font-desktop-h2);
+    letter-spacing: var(--tracking-desktop-h2);
+}
+
+.O_Footer .A_FooterLead {
+    inline-size: 460px;
+    color: var(--c-alpha-neutral-900-75);
+    font: var(--font-desktop-body-l-medium);
+    letter-spacing: var(--tracking-desktop-body-l-medium);
+}
+
+.A_HeroAction {
+    position: absolute;
+    inset-block-start: 879px;
+}
+
+.A_SectionTitle {
+    text-align: center;
+}
+
+.A_HabitsAction {
+    margin: 1px 4px;
+}
+
+.A_TestTitle {
+    font: var(--font-desktop-h1);
+    letter-spacing: var(--tracking-desktop-h1);
+}
+
+.A_TestLead {
+    inline-size: 352px;
+    font: var(--font-desktop-lead);
+    letter-spacing: var(--tracking-desktop-lead);
+}
+
+.M_CardFormat .A_FormatDescription,
+.A_HabitEmpty {
+    font: var(--font-desktop-body-regular);
+    letter-spacing: var(--tracking-desktop-body-regular);
 }

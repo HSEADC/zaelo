@@ -1,53 +1,196 @@
-.M_HeroAction {
+.M_Teammate {
     display: flex;
-    gap: 12px;
-    flex-wrap: wrap;
-    justify-content: center;
+    align-items: center;
+    gap: var(--spacing-16);
+    inline-size: 259px;
 }
-.M_HeroIntro{
-    max-width: 437px;
-    margin-top: -60px;
+
+.M_CardNote {
+    --note-wrapper: url("../../images/home/note-pink.svg");
+
+    position: relative;
+    isolation: isolate;
+    inline-size: 220px;
+    padding: var(--spacing-16) 10px;
 }
+
+.M_CardNote[data-color="blue"] {
+    --note-wrapper: url("../../images/home/note-blue.svg");
+}
+
+.M_CardNote[data-color="yellow"] {
+    --note-wrapper: url("../../images/home/note-yellow.svg");
+}
+
+.M_CardNote[data-size="tall"] {
+    --note-wrapper: url("../../images/home/note-pink-tall.svg");
+}
+
+.M_CardNote::before,
+.M_CardFormat::before {
+    position: absolute;
+    z-index: -1;
+    inset: -12px -24px -36px;
+    background: var(--card-wrapper) center / 100% 100% no-repeat;
+    content: "";
+    pointer-events: none;
+}
+
+.M_CardNote::before {
+    --card-wrapper: var(--note-wrapper);
+}
+
+.M_CardFormat {
+    --card-wrapper: url("../../images/home/format-pink-wrapper.svg");
+    --format-media: var(--c-pink-150);
+
+    position: relative;
+    isolation: isolate;
+    inline-size: 372px;
+    block-size: 500px;
+    padding: 28px var(--spacing-16);
+}
+
+.M_CardFormat[data-color="blue"] {
+    --card-wrapper: url("../../images/home/format-blue-wrapper.svg");
+    --format-media: var(--c-blue-75);
+}
+
+.M_CardFormat[data-color="yellow"] {
+    --card-wrapper: url("../../images/home/format-yellow-wrapper.svg");
+    --format-media: var(--c-orange-100);
+}
+
 .M_CardArticleWide {
     display: grid;
-    grid-template-rows: auto 1fr;
-    background-color: var(--c-white);
-    border-radius: var(--radius-card);
+    grid-template-columns: 640px 536px;
+    gap: 40px;
+    inline-size: 1280px;
+    block-size: 520px;
+    padding: var(--spacing-24) var(--spacing-24) var(--spacing-24) 40px;
     overflow: hidden;
-    grid-column: span 2;
-    grid-row: span 2;
+    border-radius: var(--radius-2xl);
+    background-color: var(--c-pink-350);
+    box-shadow: var(--texture-pink-article-card);
+    text-decoration: none;
+}
+
+.M_CardNote,
+.M_CardFormat,
+.M_CardArticleWide {
+    transition: scale 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+:is(.M_CardNote, .M_CardFormat, .M_CardArticleWide):is(:hover, :focus-within) {
+    scale: 1.02;
+}
+
+:is(.M_CardFormat, .M_CardArticleWide):active {
+    scale: 0.99;
 }
 
 .M_CardUpcoming {
+    --upcoming-fill: var(--c-pink-250);
+    --upcoming-texture: var(--texture-pink-base);
+
     display: flex;
-    flex-direction: column;
+    align-items: center;
     justify-content: space-between;
-    padding: 30px;
-    background-color: var(--c-white);
-    border-radius: var(--radius-card);
-    gap: 14px;
-    min-height: 220px;
+    inline-size: 1280px;
+    block-size: 96px;
+    padding-inline: 40px;
+    border-radius: var(--radius-xl);
+    background-color: var(--upcoming-fill);
+    box-shadow: var(--upcoming-texture);
 }
 
-.M_CardFormat{
+.M_CardUpcoming[data-color="blue"] {
+    --upcoming-fill: var(--c-blue-150);
+    --upcoming-texture: var(--texture-blue-row);
+}
+
+.M_CardUpcoming[data-color="yellow"] {
+    --upcoming-fill: var(--c-orange-200);
+    --upcoming-texture:
+        inset 0 0 15px var(--c-alpha-orange-330-35),
+        inset -32px 4px 48px -8px var(--c-orange-25),
+        inset 0 0 48px var(--c-alpha-orange-320-35);
+}
+
+.M_CardTest {
     display: flex;
     flex-direction: column;
-    gap: var(--gap);
+    gap: var(--spacing-32);
+    inline-size: 600px;
+    block-size: 600px;
+    padding: 40px 44px;
+    border-radius: var(--radius-2xl);
+    background-color: var(--c-neutral-0);
+    box-shadow: var(--texture-orange-test-card);
 }
-.M_CardArticle {
-    display: flex;
-    flex-direction: column;
-    max-width: 500px;
+
+.M_TestPocket {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    place-items: center;
+    inline-size: 800px;
+    block-size: 237px;
+    border-radius: var(--spacing-64);
 }
-.M_SubscribeForm {
-    display: flex;
-    gap: 10px;
-    align-items: stretch;
-    max-width: 510px;
+
+/* Размещение на главной */
+.O_Hero .M_CardNote,
+.C_FormatCards .M_CardFormat {
+    position: absolute;
 }
-.M_HeroAction {
-    display: flex;
-    gap: 12px;
-    flex-wrap: wrap;
-    justify-content: center;
+
+.O_Hero .M_CardNote[data-note="what"] {
+    inset: 200px auto auto 111px;
+    rotate: 5deg;
+}
+
+.O_Hero .M_CardNote[data-note="which"] {
+    inset: 560px auto auto 110px;
+    rotate: -4deg;
+}
+
+.O_Hero .M_CardNote[data-note="when"] {
+    inset: 249px auto auto 1112px;
+    rotate: -3deg;
+}
+
+.O_Hero .M_CardNote[data-note="how"] {
+    inset: 562px auto auto 1143px;
+    rotate: 5deg;
+}
+
+.SO_Index .C_UpcomingCards > .M_CardUpcoming:not([hidden]) ~ .M_CardUpcoming:not([hidden]) {
+    margin-block-start: var(--spacing-overlap);
+}
+
+.C_FormatCards .M_CardFormat[data-color="pink"] {
+    inset: 13px auto auto 63px;
+    rotate: 3deg;
+}
+
+.C_FormatCards .M_CardFormat[data-color="blue"] {
+    inset: 15px auto auto 447px;
+    rotate: -2deg;
+}
+
+.C_FormatCards .M_CardFormat[data-color="yellow"] {
+    inset: 5px auto auto 827px;
+    rotate: 1.5deg;
+}
+
+.O_Test .M_CardTest {
+    position: absolute;
+    inset: 78px auto auto 539px;
+    rotate: -4deg;
+}
+
+.O_Test .M_TestPocket {
+    position: absolute;
+    inset: 523px auto auto 451px;
 }

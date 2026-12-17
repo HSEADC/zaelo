@@ -1,37 +1,142 @@
-.W_CardContent {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-    padding: 30px;
-    justify-content: space-between;
-}
-.W_CardUpcoming {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    padding: 30px;
-    background-color: var(--c-white);
-    border-radius: var(--radius-card);
-    gap: 14px;
-    min-height: 220px;
+.W_Home {
+    inline-size: 1440px;
+    margin-inline: auto;
 }
 
-.W_FooterTop {
-    display: flex;
-    gap: 64px;
-    align-items: start;
-    justify-content: space-between;
-}
-
-.W_FooterColumn {
+.W_SectionHeading,
+.W_HabitCards,
+.W_NotePaper,
+.W_ArticleContent,
+.W_ArticleIntro,
+.W_FormatPaper,
+.W_FormatHeading,
+.W_FormatBody,
+.W_TestIntro,
+.W_TestTitle,
+.W_TestQuestion,
+.W_FooterSubscription,
+.W_FooterIntro,
+.W_FooterList,
+.W_TeammateText {
     display: flex;
     flex-direction: column;
-    gap: var(--gap);
+}
+
+.W_SectionHeading,
+.W_ArticleIntro,
+.W_TestTitle,
+.W_FooterSubscription {
+    gap: var(--spacing-16);
+}
+
+.W_SectionHeading {
+    align-items: center;
+}
+
+.W_HabitCards:has(.M_CardArticleWide[hidden]) .Q_CardThreads,
+.W_HabitCards:not(:has(.M_CardUpcoming:not([hidden]))) .Q_CardThreads {
+    display: none;
+}
+
+.W_NotePaper,
+.W_TeammateText {
+    gap: var(--spacing-4);
+}
+
+.W_NotePaper {
+    padding: var(--spacing-12) var(--spacing-16);
+    border-radius: var(--radius-xs);
+    background-color: var(--c-neutral-0);
+}
+
+.W_ArticleContent {
+    justify-content: space-between;
+    padding-block: 20px 14px;
+}
+
+.W_ArticleIntro {
+    padding-inline-start: var(--spacing-4);
+}
+
+.W_UpcomingActions {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-16);
+}
+
+.W_FormatPaper {
+    justify-content: space-between;
+    block-size: 100%;
+    padding: 18px 20px var(--spacing-24);
+    border-radius: var(--radius-sm);
+    background-color: var(--c-neutral-0);
+}
+
+.W_FormatHeading,
+.W_TestQuestion,
+.W_FooterIntro {
+    gap: var(--spacing-12);
+}
+
+.W_FormatMeta {
+    display: flex;
+    justify-content: space-between;
+    color: var(--c-alpha-neutral-900-60);
+    font: var(--font-desktop-caption-medium);
+    letter-spacing: var(--tracking-desktop-caption-medium);
+}
+
+.W_FormatBody,
+.W_FooterList {
+    gap: var(--spacing-8);
+}
+
+.W_FormatBody {
+    margin-block-start: var(--spacing-24);
+    margin-block-end: auto;
+}
+
+.W_TestIntro,
+.W_TestTitle {
     align-items: flex-start;
 }
-.W_FooterBottom {
+
+.W_TestIntro {
     position: absolute;
-    bottom: 0px;
-    left: 50%;
-    transform: translateX(-50%);
+    inset: var(--spacing-72) auto auto var(--spacing-72);
+    gap: var(--spacing-48);
+    inline-size: 396px;
+}
+
+.W_FooterMain,
+.W_FooterTeam {
+    display: flex;
+    justify-content: space-between;
+    padding-inline: var(--spacing-48) var(--spacing-80);
+    background-color: var(--c-blue-150);
+    box-shadow: var(--texture-blue-row);
+}
+
+.W_FooterMain {
+    align-items: flex-start;
+    min-block-size: 272px;
+    padding-block: var(--spacing-32) var(--spacing-48);
+    border-radius: var(--radius-xl);
+}
+
+.W_FooterTeam {
+    align-items: center;
+    block-size: 128px;
+    padding-block: var(--spacing-32);
+    border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+}
+
+.W_FooterSubscription {
+    inline-size: 585px;
+}
+
+.W_FooterLinks {
+    display: flex;
+    gap: var(--spacing-48);
+    padding-block-start: var(--spacing-16);
 }

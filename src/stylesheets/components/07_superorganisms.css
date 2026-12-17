@@ -1,0 +1,7 @@
+.SO_Index {
+    overflow-x: auto;
+}
+
+.SO_Index [hidden] {
+    display: none;
+}

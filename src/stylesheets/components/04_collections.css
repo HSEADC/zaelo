@@ -1,43 +1,64 @@
-.C_Nav {
+.M_CardTest .C_TestOptions {
     display: flex;
-    align-items: center;
-    gap: 2px;
-    background: #fff;
-    border-radius: var(--radius);
-    padding: 6px;
+    flex-direction: column;
+    gap: var(--spacing-16);
+    margin: 0;
+    padding: 0;
+    border: 0;
 }
 
 .C_FilterBar {
     display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 50px;
-}
-.M_CardUpcoming {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    padding: 26px;
-    background-color: var(--c-white);
-    border-radius: var(--radius-card);
-    gap: 14px;
-    min-height: 220px;
+    align-items: center;
+    gap: var(--spacing-0);
+    inline-size: fit-content;
 }
 
-.C_TagList {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
+.C_Nav {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-24);
+    padding: var(--spacing-12) var(--spacing-24);
+    border-radius: var(--radius-full);
+    background-color: var(--c-neutral-0);
 }
 
-.C_FooterNav {
+.C_SubscribeForm {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-4);
+    inline-size: 484px;
+    min-block-size: 54px;
+}
+
+.C_Team {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-72);
+}
+
+.C_FooterColumn {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: var(--spacing-12);
 }
-.C_Chip {
+
+.C_FooterColumn[data-type="sections"] {
+    inline-size: 98px;
+}
+
+.O_Footer .C_Team {
+    gap: var(--spacing-80);
+}
+
+.C_UpcomingCards {
     display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.C_FormatCards {
+    position: relative;
+    inline-size: 1280px;
+    block-size: 523px;
 }

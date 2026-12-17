@@ -1,20 +1,183 @@
 :root {
-    --c-link: #1C1C1C;
-    --c-pinl: #FF7EB6;
-    --c-pink-dark: #F665A4;
-    --c-blue: #3A39FF;
-    --c-blue-dark: #2928C8;
-    --c-white: #fff;
-    --c-blush: #FFF3F4;
-    --c-cream: #F6F3EE;
-    --c-line: #E4DFD7;
-    --c-grey: #8A8784;
-    --c-graphite: #585858;
+    /* colors */
+    /* primitives */
+    --c-neutral-0: #ffffff;
+    --c-neutral-450: #8d8189;
+    --c-neutral-900: #1e1a1f;
 
-    --gap: 24px;
-    --radius: 50px;
-    --radius-card: 32px;
+    --c-pink-50: #fff5f8;
+    --c-pink-150: #ffecf8;
+    --c-pink-200: #ffe3ef;
+    --c-pink-250: #ffd9ed;
+    --c-pink-350: #ffb5dc;
+    --c-pink-400: #ffa8dc;
+    --c-pink-450: #ff8fc8;
+    --c-pink-500: #fd5ebb;
+
+    --c-blue-50: #ecf4ff;
+    --c-blue-75: #e8fbff;
+    --c-blue-150: #b4f3ff;
+    --c-blue-300: #6fd8ee;
+
+    --c-orange-25: #fff5ee;
+    --c-orange-100: #fff5e6;
+    --c-orange-200: #ffe2b8;
+    --c-orange-300: #ffb45c;
+
+    --c-yellow-100: #fff4cf;
+    --c-yellow-250: #ffc87a;
+
+    /* alpha */
+
+    --c-alpha-neutral-0-0: rgba(255, 255, 255, 0);
+    --c-alpha-neutral-0-80: rgba(255, 255, 255, 0.8);
+    --c-alpha-neutral-900-0: rgba(31, 26, 31, 0);
+    --c-alpha-neutral-900-7: rgba(31, 26, 31, 0.07);
+    --c-alpha-neutral-900-12: rgba(31, 26, 31, 0.12);
+    --c-alpha-neutral-900-60: rgba(31, 26, 31, 0.6);
+    --c-alpha-neutral-900-75: rgba(31, 26, 31, 0.75);
+
+    --c-alpha-pink-320-35: rgba(255, 90, 198, 0.35);
+    --c-alpha-pink-620-16: rgba(140, 51, 89, 0.16);
+
+    --c-alpha-blue-320-35: rgba(90, 170, 255, 0.35);
+    --c-alpha-blue-540-35: rgba(27, 169, 207, 0.35);
+
+    --c-alpha-orange-320-35: rgba(255, 156, 90, 0.35);
+    --c-alpha-orange-330-35: rgba(255, 178, 90, 0.35);
+    --c-alpha-orange-440-35: rgba(255, 138, 31, 0.35);
+    --c-alpha-orange-600-16: rgba(153, 95, 51, 0.16);
+
+    --c-alpha-orange-410-35: rgba(242, 194, 60, 0.35);
+    --c-alpha-orange-450-35: rgba(255, 174, 26, 0.35);
+
+    --texture-pink-logo-letter: 
+        inset 0 0 15px 0 var(--c-alpha-pink-320-35),
+        inset -32px 4px 48px 0 var(--c-pink-150),
+        inset 0 0 48px 0 var(--c-alpha-pink-320-35),
+        inset 0 0 15px 0 var(--c-alpha-pink-320-35),
+        inset -32px 4px 48px 0 var(--c-pink-150),
+        inset 0 0 48px 0 var(--c-alpha-pink-320-35);
+
+    --texture-pink-base: 
+        inset 0 0 15px 0 var(--c-alpha-pink-320-35),
+        inset -32px 4px 48px 0 var(--c-pink-150),
+        inset 0 0 48px 0 var(--c-alpha-pink-320-35);
+
+    --texture-pink-article-card: 
+        inset 0 0 15px 0 var(--c-alpha-pink-320-35),
+        inset -32px 4px 48px -8px var(--c-pink-150),
+        inset 0 0 48px 0 var(--c-alpha-pink-320-35),
+        inset 0 57px 114px 0 var(--c-alpha-neutral-0-80);
+
+    --shadow-note-card: 0 12px 24px 0 var(--c-alpha-pink-620-16);
+
+    --texture-blue-row: 
+        inset 0 0 15px 0 var(--c-alpha-blue-320-35),
+        inset -32px 4px 48px -8px var(--c-blue-50),
+        inset 0 0 48px 0 var(--c-alpha-blue-320-35);
+
+    --texture-blue-card-media: 
+        inset 0 0 8px 0 var(--c-alpha-blue-540-35),
+        inset -16px 2px 24px 0 var(--c-blue-75),
+        inset 0 0 24px 0 var(--c-alpha-blue-540-35);
+
+    --texture-orange-card-media: 
+        inset 0 0 12px 0 var(--c-alpha-orange-440-35),
+        inset -26px 4px 40px 0 var(--c-orange-25),
+        inset 0 0 40px 0 var(--c-alpha-orange-440-35);
+
+    --texture-yellow-section: 
+        inset 0 0 21px 0 var(--c-alpha-orange-450-35),
+        inset -44px 6px 68px -12px var(--c-yellow-100),
+        inset 0 0 68px 0 var(--c-alpha-orange-450-35),
+        inset 0 80px 160px 0 var(--c-alpha-neutral-0-80);
+
+    --texture-yellow-pocket: 
+        inset 0 0 16px 0 var(--c-alpha-orange-450-35),
+        inset -36px 4px 52px -8px var(--c-yellow-100),
+        inset 0 0 52px 0 var(--c-alpha-orange-450-35),
+        inset 0 62px 124px 0 var(--c-alpha-neutral-0-80);
+
+    --texture-orange-test-card: 
+        inset 0 0 14px 0 var(--c-alpha-orange-320-35),
+        inset -28px 4px 44px -8px var(--c-orange-25),
+        inset 0 0 44px 0 var(--c-alpha-orange-330-35),
+        inset 0 52px 102px 0 var(--c-alpha-neutral-0-80),
+        0 20px 40px 0 var(--c-alpha-orange-600-16);
+
+    --texture-yellow-option: 
+        inset 0 0 8px 0 var(--c-alpha-orange-410-35),
+        inset -16px 2px 24px -4px var(--c-neutral-0),
+        inset 0 0 24px 0 var(--c-alpha-orange-410-35);
+
+    /* stroke */
+    --stroke-1-5: 1.5px;
+    --stroke-3: 3px;
+
+    /* spacing */
+    --spacing-overlap: -12px;
+    --spacing-0: 0px;
+    --spacing-4: 4px;
+    --spacing-8: 8px;
+    --spacing-12: 12px;
+    --spacing-16: 16px;
+    --spacing-24: 24px;
+    --spacing-32: 32px;
+    --spacing-48: 48px;
+    --spacing-64: 64px;
+    --spacing-72: 72px;
+    --spacing-80: 80px;
+
+    /* radius */
+    --radius-xs: 4px;
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --radius-xl: 32px;
+    --radius-2xl: 48px;
+    --radius-full: 999px;
+
+    /* typography */
+    --font-family-onest: 'Onest', Arial, Helvetica, sans-serif;
+
+    --font-desktop-display: 600 104px / 0.92 var(--font-family-onest);
+    --tracking-desktop-display: -0.05em;
+
+    --font-desktop-h1: 600 72px / 0.96 var(--font-family-onest);
+    --tracking-desktop-h1: -0.025em;
+
+    --font-desktop-h2: 600 56px / 1 var(--font-family-onest);
+    --tracking-desktop-h2: -0.04em;
+
+    --font-desktop-h3: 600 40px / normal var(--font-family-onest);
+    --tracking-desktop-h3: -0.04em;
+
+    --font-desktop-h4: 600 36px / normal var(--font-family-onest);
+    --tracking-desktop-h4: -0.02em;
+
+    --font-desktop-lead: 400 24px / 1.4 var(--font-family-onest);
+    --tracking-desktop-lead: -0.01em;
+
+    --font-desktop-subtitle: 600 24px / 1.12 var(--font-family-onest);
+    --tracking-desktop-subtitle: -0.015em;
+
+    --font-desktop-body-l-medium: 500 20px / 1.35 var(--font-family-onest);
+    --tracking-desktop-body-l-medium: 0em;
+
+    --font-desktop-body-regular: 400 16px / 1.4 var(--font-family-onest);
+    --tracking-desktop-body-regular: 0em;
+
+    --font-desktop-body-medium: 500 16px / normal var(--font-family-onest);
+    --tracking-desktop-body-medium: 0em;
+
+    --font-desktop-caption-medium: 500 14px / normal var(--font-family-onest);
+    --tracking-desktop-caption-medium: 0em;
+
+    --font-desktop-micro-medium: 500 12px / normal var(--font-family-onest);
+    --tracking-desktop-micro-medium: 0em;
 }
+
 * {
     box-sizing: border-box;
 }
@@ -24,14 +187,14 @@ html {
 }
 
 body {
-    font-family: 'Onest', Arial, Helvetica, sans-serif;
+    font-family: var(--font-family-onest);
     overflow-x: hidden;
-    background-color: var(--c-blush);
-    color: var(--c-link);
+    background-color: var(--c-pink-50);
+    color: var(--c-neutral-900);
     margin: 0px;
 }
 
 a {
     text-decoration: none;
-    color: var(--c-link);
+    color: inherit;
 }

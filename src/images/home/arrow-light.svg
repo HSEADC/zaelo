@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="30" height="20" viewBox="0 0 30 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Q_Icon / Arrow">
+<path id="Shape" d="M20 0C17.2 0 14.67 1.15139 12.8552 3.00605C11.9672 3.91361 10.4648 4.1311 9.28269 3.66749C8.51347 3.36581 7.67593 3.2002 6.7998 3.2002C3.04443 3.2003 0.000118256 6.24463 0 10C0 13.7555 3.04436 16.7997 6.7998 16.7998C7.67622 16.7998 8.51396 16.6341 9.28332 16.3323C10.4656 15.8685 11.9684 16.0858 12.8565 16.9936C14.6709 18.8483 17.2002 20 20 20C25.5228 20 30 15.5228 30 10C30 4.47715 25.5228 0 20 0Z" fill="white"/>
+<path id="Arrow" d="M19 5L24 10L19 15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1E1A1F"/>
+</g>
+</svg>

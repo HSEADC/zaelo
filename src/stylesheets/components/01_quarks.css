@@ -1,11 +1,12 @@
-.Q_HeroImg{
+.Q_HeroImg {
     width: 100%;
 }
 
-.Q_ButtonArrow{
-    margin-left: 6px;;
+.Q_ButtonArrow {
+    margin-left: 6px;
 }
-.Q_Bubble{
+
+.Q_Bubble {
     position: absolute;
 }
 
@@ -13,23 +14,128 @@
     top: 6%;
     left: 4%;
 }
+
 .Q_Bubble:nth-of-type(2) {
     top: 18%;
     right: 6%;
     width: 100px;
 }
+
 .Q_Bubble:nth-of-type(3) {
     bottom: 12%;
     left: 10%;
     width: 160px;
 }
+
 .Q_Bubble:nth-of-type(4) {
     bottom: -6%;
     right: 4%;
 }
+
 .Q_Bubble:nth-of-type(5) {
     top: 46%;
     left: 44%;
     width: 70px;
     opacity: .6;
+}
+
+.A_Media > .Q_Shape {
+    position: absolute;
+    inset-block-start: 3.439%;
+    inset-inline-start: 4.209%;
+    inline-size: 91.201%;
+    block-size: 93.374%;
+    object-fit: contain;
+}
+
+.M_CardNote .Q_PaperFold,
+.M_CardFormat .Q_PaperFold {
+    display: block;
+    background-image: linear-gradient(
+        var(--c-alpha-neutral-900-0),
+        var(--c-alpha-neutral-900-7) 45%,
+        var(--c-alpha-neutral-0-80) 52%,
+        var(--c-alpha-neutral-0-0) 65%
+    );
+    pointer-events: none;
+}
+
+.M_CardNote .Q_PaperFold {
+    block-size: 14px;
+    margin-inline: -26px;
+}
+
+.M_CardFormat .Q_FormatFragment {
+    display: block;
+    inline-size: 100%;
+    block-size: 170px;
+    background-color: var(--format-media);
+    object-fit: cover;
+}
+
+.M_CardFormat .Q_PaperFold {
+    position: absolute;
+    inset: 239px 0 auto;
+    block-size: 22px;
+}
+
+.M_CardUpcoming .Q_ReminderMark {
+    inline-size: var(--spacing-16);
+    text-align: center;
+}
+
+.M_CardUpcoming [aria-pressed="false"] .Q_ReminderMark,
+.M_CardUpcoming [aria-pressed="true"] img {
+    display: none;
+}
+
+.M_TestPocket .Q_PocketTexture {
+    position: absolute;
+    z-index: -1;
+    inset-block-start: 0;
+    inset-inline-start: -112px;
+    display: block;
+    inline-size: 1024px;
+    block-size: 1024px;
+}
+
+.Q_HeroLogo {
+    position: absolute;
+    inset-block-start: 124px;
+    inset-inline-start: 190px;
+    display: block;
+    inline-size: 1061px;
+    block-size: 722px;
+}
+
+.Q_CardThreads {
+    position: relative;
+    display: block;
+    block-size: 70px;
+}
+
+.Q_CardThreads > img {
+    position: absolute;
+    inset-block-start: 0;
+    block-size: 70px;
+}
+
+.Q_CardThreads > :nth-child(1) {
+    inset-inline-start: 59px;
+}
+
+.Q_CardThreads > :nth-child(2) {
+    inset-inline-start: 252px;
+}
+
+.Q_CardThreads > :nth-child(3) {
+    inset-inline-start: 337px;
+}
+
+.Q_CardThreads > :nth-child(4) {
+    inset-inline-start: 826px;
+}
+
+.Q_CardThreads > :nth-child(5) {
+    inset-inline-start: 1023px;
 }
