@@ -1,141 +1,99 @@
-.Q_HeroImg {
-    width: 100%;
+.Q_HeaderLogo {
+    width: 36px;
+    height: 36px;
+    transition: all 200ms ease-out;
 }
 
-.Q_ButtonArrow {
-    margin-left: 6px;
+.Q_HeaderLogo:hover {
+    transform: scale(1.1);
 }
 
-.Q_Bubble {
-    position: absolute;
-}
-
-.Q_Bubble:nth-of-type(1) {
-    top: 6%;
-    left: 4%;
-}
-
-.Q_Bubble:nth-of-type(2) {
-    top: 18%;
-    right: 6%;
-    width: 100px;
-}
-
-.Q_Bubble:nth-of-type(3) {
-    bottom: 12%;
-    left: 10%;
-    width: 160px;
-}
-
-.Q_Bubble:nth-of-type(4) {
-    bottom: -6%;
-    right: 4%;
-}
-
-.Q_Bubble:nth-of-type(5) {
-    top: 46%;
-    left: 44%;
-    width: 70px;
-    opacity: .6;
-}
-
-.A_Media > .Q_Shape {
-    position: absolute;
-    inset-block-start: 3.439%;
-    inset-inline-start: 4.209%;
-    inline-size: 91.201%;
-    block-size: 93.374%;
-    object-fit: contain;
-}
-
-.M_CardNote .Q_PaperFold,
-.M_CardFormat .Q_PaperFold {
-    display: block;
-    background-image: linear-gradient(
-        var(--c-alpha-neutral-900-0),
-        var(--c-alpha-neutral-900-7) 45%,
-        var(--c-alpha-neutral-0-80) 52%,
-        var(--c-alpha-neutral-0-0) 65%
-    );
-    pointer-events: none;
-}
-
-.M_CardNote .Q_PaperFold {
-    block-size: 14px;
-    margin-inline: -26px;
-}
-
-.M_CardFormat .Q_FormatFragment {
-    display: block;
-    inline-size: 100%;
-    block-size: 170px;
-    background-color: var(--format-media);
-    object-fit: cover;
-}
-
-.M_CardFormat .Q_PaperFold {
-    position: absolute;
-    inset: 239px 0 auto;
-    block-size: 22px;
-}
-
-.M_CardUpcoming .Q_ReminderMark {
-    inline-size: var(--spacing-16);
-    text-align: center;
-}
-
-.M_CardUpcoming [aria-pressed="false"] .Q_ReminderMark,
-.M_CardUpcoming [aria-pressed="true"] img {
-    display: none;
-}
-
-.M_TestPocket .Q_PocketTexture {
-    position: absolute;
-    z-index: -1;
-    inset-block-start: 0;
-    inset-inline-start: -112px;
-    display: block;
-    inline-size: 1024px;
-    block-size: 1024px;
+.Q_HeaderLogo:active {
+    transform: scale(0.9);
+    opacity: 0.8;
 }
 
 .Q_HeroLogo {
-    position: absolute;
-    inset-block-start: 124px;
-    inset-inline-start: 190px;
-    display: block;
-    inline-size: 1061px;
-    block-size: 722px;
+    width: 64%;
+    margin-bottom: var(--32);
 }
 
-.Q_CardThreads {
+.Q_Arrow {
+    transition: all 300ms ease-out;
+}
+
+.Q_Badge {
+    padding: var(--4) var(--12) 5px;
+    color: var(--c-neutral-900);
+    background-color: var(--c-neutral-0);
+    border-radius: var(--radius-full);
+    font: var(--font-desktop-caption-medium);
+    width: fit-content;
+}
+
+.Q_Badge--inverse {
+    color: var(--c-neutral-0);
+    background-color: var(--c-neutral-900);
+}
+
+.Q_Radio {
+    width: 26px;
+    height: 26px;
+    border-radius: var(--radius-full);
+    background-color: var(--c-alpha-neutral-0-80);
+    border: var(--stroke-1-5) var(--c-neutral-900);
+}
+
+.Q_Radio--selected,
+input[type="radio"]:checked + .Q_Radio {
+    background-color: var(--c-neutral-900);
+    border: 0;
+}
+
+.Q_Radio--selected::before,
+input[type="radio"]:checked + .Q_Radio::before {
+    content: "";
+    display: block;
+    width: 10px;
+    height: 10px;
+    border-radius: var(--radius-full);
+    background-color: var(--c-neutral-0);
+    z-index: 1;
     position: relative;
-    display: block;
-    block-size: 70px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 }
 
-.Q_CardThreads > img {
-    position: absolute;
-    inset-block-start: 0;
-    block-size: 70px;
+.Q_Threads {
+    width: 1280px;
+    height: 0;
+    object-fit: fill;
+    transition: height 400ms ease-in-out;
 }
 
-.Q_CardThreads > :nth-child(1) {
-    inset-inline-start: 59px;
+.Q_Threads.is-open {
+    height: 70px;
 }
 
-.Q_CardThreads > :nth-child(2) {
-    inset-inline-start: 252px;
+.Q_Icon-xsm {
+    width: 14px;
+    height: 14px;
 }
 
-.Q_CardThreads > :nth-child(3) {
-    inset-inline-start: 337px;
+.Q_Icon-sm {
+    width: 18px;
+    height: 18px;
 }
 
-.Q_CardThreads > :nth-child(4) {
-    inset-inline-start: 826px;
+.Q_Icon-md {
+    width: 20px;
+    height: 20px;
 }
 
-.Q_CardThreads > :nth-child(5) {
-    inset-inline-start: 1023px;
+.Q_Icon-lg, 
+.Q_Icon-xlg {
+    width: 24px;
+    height: 24px;
 }
+

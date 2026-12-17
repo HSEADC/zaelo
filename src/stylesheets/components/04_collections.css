@@ -1,64 +1,112 @@
-.M_CardTest .C_TestOptions {
-    display: flex;
-    flex-direction: column;
-    gap: var(--spacing-16);
-    margin: 0;
-    padding: 0;
-    border: 0;
-}
-
-.C_FilterBar {
+.C_FilterBar,
+.C_Nav,
+.C_Team {
     display: flex;
     align-items: center;
-    gap: var(--spacing-0);
-    inline-size: fit-content;
+    width: fit-content;
 }
 
 .C_Nav {
-    display: inline-flex;
-    align-items: center;
-    gap: var(--spacing-24);
-    padding: var(--spacing-12) var(--spacing-24);
+    gap: var(--24);
+    padding: var(--12) var(--24);
     border-radius: var(--radius-full);
     background-color: var(--c-neutral-0);
 }
 
-.C_SubscribeForm {
-    position: relative;
-    display: flex;
-    align-items: center;
-    gap: var(--spacing-4);
-    inline-size: 484px;
-    min-block-size: 54px;
+.C_Team {
+    gap: var(--72);
 }
 
-.C_Team {
+.C_FooterColumn,
+.C_FooterColumn > .list,
+.C_HabitCards,
+.C_TestOptions {
     display: flex;
-    align-items: center;
-    gap: var(--spacing-72);
+    flex-direction: column;
 }
 
 .C_FooterColumn {
-    display: flex;
-    flex-direction: column;
-    gap: var(--spacing-12);
+    gap: var(--12);
+    width: fit-content;
 }
 
-.C_FooterColumn[data-type="sections"] {
-    inline-size: 98px;
+.C_FooterColumn--sections {
+    width: 98px;
 }
 
-.O_Footer .C_Team {
-    gap: var(--spacing-80);
+.C_FooterColumn > .title {
+    color: var(--c-alpha-neutral-900-60);
+    font: var(--font-desktop-caption-medium);
 }
 
-.C_UpcomingCards {
-    display: flex;
-    flex-direction: column;
+.C_FooterColumn > .list {
+    gap: var(--8);
+}
+
+.C_HabitCards {
+    width: 1280px;
+}
+
+.C_HabitCards > .threads {
+    position: relative;
+    height: 0;
+    margin-bottom: var(--overlap);
+    pointer-events: none;
+    transition: height 600ms ease, margin-bottom 600ms ease;
+}
+
+.C_HabitCards > :is(.is-open, .O_CardArticle--wide) + .threads,
+.C_HabitCards > .threads:has(+ .is-open) {
+    height: 70px;
+    margin-bottom: 0;
+}
+
+.C_HabitCards > .threads > .Q_Threads {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    transition: opacity 150ms ease-out;
+}
+
+.C_HabitCards > .threads:not(:has(+ .is-open)) > .Q_Threads--lower,
+.C_HabitCards > .threads:has(+ .is-open) > .Q_Threads--upper {
+    opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .C_HabitCards > .threads,
+    .C_HabitCards > .threads > .Q_Threads {
+        transition: none;
+    }
 }
 
 .C_FormatCards {
-    position: relative;
-    inline-size: 1280px;
-    block-size: 523px;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    gap: 8px;
+}
+
+.C_FormatCards > :nth-child(1) {
+    rotate: 3deg;
+}
+
+.C_FormatCards > :nth-child(2) {
+    z-index: 1;
+    rotate: -2deg;
+}
+
+.C_FormatCards > :nth-child(3) {
+    rotate: 1.5deg;
+}
+
+.C_TestOptions {
+    gap: var(--16);
+    width: 512px;
+}
+
+.C_FilterBar {
+    margin-top: var(--16)
 }

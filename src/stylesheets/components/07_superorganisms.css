@@ -1,7 +1,3 @@
-.SO_Index {
-    overflow-x: auto;
-}
-
-.SO_Index [hidden] {
-    display: none;
+.S0_Index {
+    background-color: var(--c-pink-50);
 }

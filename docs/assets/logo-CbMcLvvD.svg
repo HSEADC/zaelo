@@ -1,0 +1,29 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_iii_78_1805)">
+<path d="M18 36C27.9411 36 36 27.9411 36 18C36 8.05886 27.9411 0 18 0C16.6054 0.0543943 15.3035 0.253385 14.0771 0.428727C9.69908 1.40184 5.92146 3.96932 3.38497 7.49048C2.92941 8.1229 2.51388 8.78607 2.14211 9.4763C0.775492 12.0135 0 14.9162 0 18C0 20.4459 0.487859 22.7779 1.37157 24.904C4.07959 31.4189 10.5048 36 18 36ZM13.3431 5.26336C15.0996 4.77695 15.7481 6.31724 14.2348 7.07387C12.0325 8.17502 8.06216 9.46642 7.69538 8.64118C7.3286 7.81593 10.9614 5.92289 13.3431 5.26336Z" fill-rule="evenodd" clip-rule="evenodd" fill="#FFD9ED"/>
+</g>
+<defs>
+<filter id="filter0_iii_78_1805" x="-4.494" y="0" width="40.494" height="36.562" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="3.3705"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.352941 0 0 0 0 0.776471 0 0 0 0.35 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_78_1805"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-4.494" dy="0.562"/>
+<feGaussianBlur stdDeviation="3.3705"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.92549 0 0 0 0 0.972549 0 0 0 1 0"/>
+<feBlend mode="normal" in2="effect1_innerShadow_78_1805" result="effect2_innerShadow_78_1805"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="1.0535"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.352941 0 0 0 0 0.776471 0 0 0 0.35 0"/>
+<feBlend mode="normal" in2="effect2_innerShadow_78_1805" result="effect3_innerShadow_78_1805"/>
+</filter>
+</defs>
+</svg>

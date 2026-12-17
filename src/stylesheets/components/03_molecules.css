@@ -1,196 +1,138 @@
 .M_Teammate {
     display: flex;
+    width: 260px;
     align-items: center;
-    gap: var(--spacing-16);
-    inline-size: 259px;
+    gap: var(--16);
+}
+
+.M_Teammate .name {
+    color: var(--c-neutral-900);
+    font: var(--font-desktop-body-medium);
+}
+
+.M_Teammate .role,
+.M_SubscribeForm .message {
+    color: var(--c-alpha-neutral-900-60);
+    font: var(--font-desktop-caption-medium);
 }
 
 .M_CardNote {
-    --note-wrapper: url("../../images/home/note-pink.svg");
-
-    position: relative;
-    isolation: isolate;
-    inline-size: 220px;
-    padding: var(--spacing-16) 10px;
-}
-
-.M_CardNote[data-color="blue"] {
-    --note-wrapper: url("../../images/home/note-blue.svg");
-}
-
-.M_CardNote[data-color="yellow"] {
-    --note-wrapper: url("../../images/home/note-yellow.svg");
-}
-
-.M_CardNote[data-size="tall"] {
-    --note-wrapper: url("../../images/home/note-pink-tall.svg");
-}
-
-.M_CardNote::before,
-.M_CardFormat::before {
     position: absolute;
-    z-index: -1;
-    inset: -12px -24px -36px;
-    background: var(--card-wrapper) center / 100% 100% no-repeat;
-    content: "";
-    pointer-events: none;
+    isolation: isolate;
+    width: 220px;
+    padding: var(--16) 10px;
+}
+
+.M_CardNote:nth-of-type(1) {
+    top: 20%;
+    left: 12%;
+    transform: rotate(5deg);
+}
+
+.M_CardNote:nth-of-type(2) {
+    top: 25%;
+    right: 12%;
+    transform: rotate(-3deg);
+}
+
+.M_CardNote:nth-of-type(3) {
+    bottom: 25%;
+    left: 12%;
+    transform: rotate(-4deg);
+}
+
+.M_CardNote:nth-of-type(4) {
+    bottom: 20%;
+    right: 12%;
+    transform: rotate(5deg);
 }
 
 .M_CardNote::before {
-    --card-wrapper: var(--note-wrapper);
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: -12px -24px -36px;
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    pointer-events: none;
 }
 
-.M_CardFormat {
-    --card-wrapper: url("../../images/home/format-pink-wrapper.svg");
-    --format-media: var(--c-pink-150);
+.M_CardNote::before,
+.M_CardNote--pink::before {
+    background-image: url("../../images/note-pink.svg");
+}
 
+.M_CardNote--blue::before {
+    background-image: url("../../images/note-blue.svg");
+}
+
+.M_CardNote--yellow::before {
+    background-image: url("../../images/note-yellow.svg");
+}
+
+.M_CardNote .caption {
+    color: var(--c-alpha-neutral-900-60);
+    font: var(--font-desktop-micro-medium);
+}
+
+.M_CardNote .caption::after {
+    content: "";
+    display: block;
+    height: 14px;
+    margin: var(--4) -26px 0;
+    background: linear-gradient(
+        var(--c-alpha-neutral-900-0),
+        var(--c-alpha-neutral-900-7) 45%,
+        var(--c-alpha-neutral-0-80) 52%,
+        var(--c-alpha-neutral-0-0) 65%
+    );
+}
+
+.M_CardNote .label {
+    color: var(--c-neutral-900);
+    font: var(--font-desktop-subtitle);
+    letter-spacing: var(--tracking-desktop-subtitle);
+}
+
+.M_SubscribeForm {
     position: relative;
-    isolation: isolate;
-    inline-size: 372px;
-    block-size: 500px;
-    padding: 28px var(--spacing-16);
-}
-
-.M_CardFormat[data-color="blue"] {
-    --card-wrapper: url("../../images/home/format-blue-wrapper.svg");
-    --format-media: var(--c-blue-75);
-}
-
-.M_CardFormat[data-color="yellow"] {
-    --card-wrapper: url("../../images/home/format-yellow-wrapper.svg");
-    --format-media: var(--c-orange-100);
-}
-
-.M_CardArticleWide {
-    display: grid;
-    grid-template-columns: 640px 536px;
-    gap: 40px;
-    inline-size: 1280px;
-    block-size: 520px;
-    padding: var(--spacing-24) var(--spacing-24) var(--spacing-24) 40px;
-    overflow: hidden;
-    border-radius: var(--radius-2xl);
-    background-color: var(--c-pink-350);
-    box-shadow: var(--texture-pink-article-card);
-    text-decoration: none;
-}
-
-.M_CardNote,
-.M_CardFormat,
-.M_CardArticleWide {
-    transition: scale 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
-}
-
-:is(.M_CardNote, .M_CardFormat, .M_CardArticleWide):is(:hover, :focus-within) {
-    scale: 1.02;
-}
-
-:is(.M_CardFormat, .M_CardArticleWide):active {
-    scale: 0.99;
-}
-
-.M_CardUpcoming {
-    --upcoming-fill: var(--c-pink-250);
-    --upcoming-texture: var(--texture-pink-base);
-
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    inline-size: 1280px;
-    block-size: 96px;
-    padding-inline: 40px;
-    border-radius: var(--radius-xl);
-    background-color: var(--upcoming-fill);
-    box-shadow: var(--upcoming-texture);
 }
 
-.M_CardUpcoming[data-color="blue"] {
-    --upcoming-fill: var(--c-blue-150);
-    --upcoming-texture: var(--texture-blue-row);
+.M_SubscribeForm > .A_InputEmail {
+    flex: none;
+    height: 52px;
+    padding-block: 0;
 }
 
-.M_CardUpcoming[data-color="yellow"] {
-    --upcoming-fill: var(--c-orange-200);
-    --upcoming-texture:
-        inset 0 0 15px var(--c-alpha-orange-330-35),
-        inset -32px 4px 48px -8px var(--c-orange-25),
-        inset 0 0 48px var(--c-alpha-orange-320-35);
+.M_SubscribeForm > button.A_ButtonPrimary {
+    height: 54px;
+    padding-block: var(--16);
 }
 
-.M_CardTest {
+.M_SubscribeForm.is-submitting > .A_ButtonPrimary {
+    cursor: progress;
+}
+
+.M_SubscribeForm .message {
+    display: none;
+    position: absolute;
+    top: calc(100% + 2px);
+    left: var(--16);
+}
+
+.M_SubscribeForm:is(.is-success, .is-error) .message {
+    display: block;
+}
+
+.M_SubscribeForm.is-error .message {
+    color: var(--c-pink-500);
+}
+
+.M_SectionHead {
     display: flex;
     flex-direction: column;
-    gap: var(--spacing-32);
-    inline-size: 600px;
-    block-size: 600px;
-    padding: 40px 44px;
-    border-radius: var(--radius-2xl);
-    background-color: var(--c-neutral-0);
-    box-shadow: var(--texture-orange-test-card);
-}
-
-.M_TestPocket {
-    position: relative;
-    isolation: isolate;
-    display: grid;
-    place-items: center;
-    inline-size: 800px;
-    block-size: 237px;
-    border-radius: var(--spacing-64);
-}
-
-/* Размещение на главной */
-.O_Hero .M_CardNote,
-.C_FormatCards .M_CardFormat {
-    position: absolute;
-}
-
-.O_Hero .M_CardNote[data-note="what"] {
-    inset: 200px auto auto 111px;
-    rotate: 5deg;
-}
-
-.O_Hero .M_CardNote[data-note="which"] {
-    inset: 560px auto auto 110px;
-    rotate: -4deg;
-}
-
-.O_Hero .M_CardNote[data-note="when"] {
-    inset: 249px auto auto 1112px;
-    rotate: -3deg;
-}
-
-.O_Hero .M_CardNote[data-note="how"] {
-    inset: 562px auto auto 1143px;
-    rotate: 5deg;
-}
-
-.SO_Index .C_UpcomingCards > .M_CardUpcoming:not([hidden]) ~ .M_CardUpcoming:not([hidden]) {
-    margin-block-start: var(--spacing-overlap);
-}
-
-.C_FormatCards .M_CardFormat[data-color="pink"] {
-    inset: 13px auto auto 63px;
-    rotate: 3deg;
-}
-
-.C_FormatCards .M_CardFormat[data-color="blue"] {
-    inset: 15px auto auto 447px;
-    rotate: -2deg;
-}
-
-.C_FormatCards .M_CardFormat[data-color="yellow"] {
-    inset: 5px auto auto 827px;
-    rotate: 1.5deg;
-}
-
-.O_Test .M_CardTest {
-    position: absolute;
-    inset: 78px auto auto 539px;
-    rotate: -4deg;
-}
-
-.O_Test .M_TestPocket {
-    position: absolute;
-    inset: 523px auto auto 451px;
+    align-items: center;
 }

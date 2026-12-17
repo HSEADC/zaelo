@@ -1,142 +1,144 @@
-.W_Home {
-    inline-size: 1440px;
-    margin-inline: auto;
-}
-
-.W_SectionHeading,
-.W_HabitCards,
-.W_NotePaper,
-.W_ArticleContent,
-.W_ArticleIntro,
-.W_FormatPaper,
-.W_FormatHeading,
-.W_FormatBody,
-.W_TestIntro,
-.W_TestTitle,
-.W_TestQuestion,
-.W_FooterSubscription,
-.W_FooterIntro,
-.W_FooterList,
-.W_TeammateText {
+.W_TeammateText,
+.W_NotePaper {
     display: flex;
     flex-direction: column;
+    gap: var(--4);
 }
 
-.W_SectionHeading,
-.W_ArticleIntro,
-.W_TestTitle,
-.W_FooterSubscription {
-    gap: var(--spacing-16);
-}
-
-.W_SectionHeading {
-    align-items: center;
-}
-
-.W_HabitCards:has(.M_CardArticleWide[hidden]) .Q_CardThreads,
-.W_HabitCards:not(:has(.M_CardUpcoming:not([hidden]))) .Q_CardThreads {
-    display: none;
-}
-
-.W_NotePaper,
 .W_TeammateText {
-    gap: var(--spacing-4);
+    flex: 1;
+    min-width: 0;
 }
 
 .W_NotePaper {
-    padding: var(--spacing-12) var(--spacing-16);
+    padding: var(--12) var(--16);
     border-radius: var(--radius-xs);
     background-color: var(--c-neutral-0);
 }
 
-.W_ArticleContent {
-    justify-content: space-between;
-    padding-block: 20px 14px;
-}
-
-.W_ArticleIntro {
-    padding-inline-start: var(--spacing-4);
-}
-
-.W_UpcomingActions {
-    display: flex;
-    align-items: center;
-    gap: var(--spacing-16);
-}
-
-.W_FormatPaper {
-    justify-content: space-between;
-    block-size: 100%;
-    padding: 18px 20px var(--spacing-24);
-    border-radius: var(--radius-sm);
-    background-color: var(--c-neutral-0);
-}
-
-.W_FormatHeading,
-.W_TestQuestion,
-.W_FooterIntro {
-    gap: var(--spacing-12);
-}
-
-.W_FormatMeta {
-    display: flex;
-    justify-content: space-between;
-    color: var(--c-alpha-neutral-900-60);
-    font: var(--font-desktop-caption-medium);
-    letter-spacing: var(--tracking-desktop-caption-medium);
-}
-
-.W_FormatBody,
-.W_FooterList {
-    gap: var(--spacing-8);
-}
-
-.W_FormatBody {
-    margin-block-start: var(--spacing-24);
-    margin-block-end: auto;
-}
-
-.W_TestIntro,
-.W_TestTitle {
-    align-items: flex-start;
-}
-
-.W_TestIntro {
-    position: absolute;
-    inset: var(--spacing-72) auto auto var(--spacing-72);
-    gap: var(--spacing-48);
-    inline-size: 396px;
-}
-
-.W_FooterMain,
-.W_FooterTeam {
-    display: flex;
-    justify-content: space-between;
-    padding-inline: var(--spacing-48) var(--spacing-80);
-    background-color: var(--c-blue-150);
-    box-shadow: var(--texture-blue-row);
-}
-
-.W_FooterMain {
-    align-items: flex-start;
-    min-block-size: 272px;
-    padding-block: var(--spacing-32) var(--spacing-48);
+.W_MediaBackground,
+.W_Media {
+    position: relative;
+    width: 536px;
+    height: 472px;
+    overflow: hidden;
     border-radius: var(--radius-xl);
 }
 
-.W_FooterTeam {
-    align-items: center;
-    block-size: 128px;
-    padding-block: var(--spacing-32);
-    border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+.W_MediaBackground {
+    background-color: var(--c-pink-150);
 }
 
-.W_FooterSubscription {
-    inline-size: 585px;
+.W_MediaBackground--blue,
+:where(.O_CardArticle--blue, .O_CardFormat--blue) .W_MediaBackground {
+    background-color: var(--c-blue-75);
 }
 
-.W_FooterLinks {
+.W_MediaBackground--yellow,
+:where(.O_CardArticle--yellow, .O_CardFormat--yellow) .W_MediaBackground {
+    background-color: var(--c-orange-100);
+}
+
+.W_MediaBackground > .shape {
+    position: absolute;
+    inset: var(--16) var(--24) 15px 23px;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.W_MediaBackground > .shape:not(:has(> img)) {
+    background-image: url("../../images/article-shape.svg");
+}
+
+.W_MediaBackground--blue > .shape:not(:has(> img)),
+:where(.O_CardArticle--blue) .W_MediaBackground > .shape:not(:has(> img)) {
+    background-image: url("../../images/media-blue-shape.svg");
+}
+
+.W_MediaBackground--yellow > .shape:not(:has(> img)),
+:where(.O_CardArticle--yellow) .W_MediaBackground > .shape:not(:has(> img)) {
+    background-image: url("../../images/media-yellow-shape.svg");
+}
+
+.W_Media > .W_MediaBackground,
+.W_Media > .image {
+    position: absolute;
+    inset: 0;
+}
+
+.W_Media > .W_MediaBackground,
+.W_Media > .image,
+.W_MediaBackground > .shape > img {
+    width: 100%;
+    height: 100%;
+}
+
+.W_Media > .image {
+    display: block;
+    object-fit: cover;
+}
+
+.W_MediaBackground > .shape > img {
+    display: block;
+    object-fit: fill;
+}
+
+.W_CardTest {
     display: flex;
-    gap: var(--spacing-48);
-    padding-block-start: var(--spacing-16);
+    flex-direction: column;
+    gap: var(--32);
+    width: 600px;
+    min-height: 600px;
+    padding: 40px 44px;
+    border-radius: var(--radius-2xl);
+    background-color: var(--c-neutral-0);
+    box-shadow: var(--texture-orange-test-card);
+}
+
+.W_CardTest > .heading {
+    display: flex;
+    flex-direction: column;
+    gap: var(--12);
+}
+
+.W_CardTest .number {
+    color: var(--c-alpha-neutral-900-60);
+    font: var(--font-desktop-caption-medium);
+}
+
+.W_CardTest .question {
+    font: var(--font-desktop-h4);
+    letter-spacing: var(--tracking-desktop-h4);
+    white-space: pre-line;
+}
+
+.W_TestPocket {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    place-items: center;
+    width: 800px;
+    height: 237px;
+    border-radius: var(--64);
+}
+
+.W_TestPocket::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    left: 50%;
+    translate: -50% 0;
+    width: 1024px;
+    height: 1024px;
+    border-radius: 50%;
+    background-color: var(--c-yellow-250);
+    box-shadow: var(--texture-yellow-pocket);
+    pointer-events: none;
+}
+
+.W_TestPocket > .A_ButtonPrimary {
+    isolation: isolate;
+    gap: var(--12);
+    padding: 14px 18px 14px 36px;
 }

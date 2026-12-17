@@ -12,7 +12,7 @@ const pages = {
     chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js']
   },
   test: {
-    file: 'pages/test.html',
+    file: 'pages/tests.html',
     chunks: ['/javascripts/allStyle.js']
   },
   mechanisms: {
@@ -27,14 +27,11 @@ const pages = {
     file: 'pages/about.html',
     chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js']
   },
-  'why-are-you-glued-to-the-phone': {
-    file: 'pages/habits/why-are-you-glued-to-the-phone.html',
-    chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js']
-  },
-  indexnew: {
-    file: 'pages/indexnew.html',
-    chunks: ['/javascripts/componentsStyles.js']
-  }
+  // 'why-are-you-glued-to-the-phone': {
+  //   file: 'pages/habits/why-are-you-glued-to-the-phone.html',
+  //   chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js']
+  // },
+  
 }
 
 const chunksByFile = Object.fromEntries(

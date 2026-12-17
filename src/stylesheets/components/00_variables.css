@@ -112,22 +112,22 @@
         inset 0 0 24px 0 var(--c-alpha-orange-410-35);
 
     /* stroke */
-    --stroke-1-5: 1.5px;
-    --stroke-3: 3px;
+    --stroke-1-5: solid 1.5px;
+    --stroke-3: solid 3px;
 
     /* spacing */
-    --spacing-overlap: -12px;
-    --spacing-0: 0px;
-    --spacing-4: 4px;
-    --spacing-8: 8px;
-    --spacing-12: 12px;
-    --spacing-16: 16px;
-    --spacing-24: 24px;
-    --spacing-32: 32px;
-    --spacing-48: 48px;
-    --spacing-64: 64px;
-    --spacing-72: 72px;
-    --spacing-80: 80px;
+    --overlap: -12px;
+    --0: 0px;
+    --4: 4px;
+    --8: 8px;
+    --12: 12px;
+    --16: 16px;
+    --24: 24px;
+    --32: 32px;
+    --48: 48px;
+    --64: 64px;
+    --72: 72px;
+    --80: 80px;
 
     /* radius */
     --radius-xs: 4px;
@@ -163,19 +163,14 @@
     --tracking-desktop-subtitle: -0.015em;
 
     --font-desktop-body-l-medium: 500 20px / 1.35 var(--font-family-onest);
-    --tracking-desktop-body-l-medium: 0em;
 
     --font-desktop-body-regular: 400 16px / 1.4 var(--font-family-onest);
-    --tracking-desktop-body-regular: 0em;
 
     --font-desktop-body-medium: 500 16px / normal var(--font-family-onest);
-    --tracking-desktop-body-medium: 0em;
 
     --font-desktop-caption-medium: 500 14px / normal var(--font-family-onest);
-    --tracking-desktop-caption-medium: 0em;
 
     --font-desktop-micro-medium: 500 12px / normal var(--font-family-onest);
-    --tracking-desktop-micro-medium: 0em;
 }
 
 * {
