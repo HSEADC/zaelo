@@ -1,9 +1,6 @@
 @import url('reset.css');
 @import url('fonts.css');
-/* @import url('layout.css'); */
-/* @import url('adaptive.css'); */
-/* @import url('animation.css');
-@import url('vars.css'); */
+
 
 @import url('components/00_variables.css');
 @import url('components/01_quarks.css');

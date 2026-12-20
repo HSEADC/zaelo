@@ -1,11 +1,201 @@
 <!doctype html>
 <html lang="ru">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Тест</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>тесты на привычки — «заело»</title>
+    <meta name="description" content="Тесты «заело»: какая привычка прилипла к тебе, что тебя запускает и какая ты жвачка">
+    
+	<meta
+      name="description"
+      content="Какая привычка прилипла к тебе, что тебя запускает и какая ты жвачка?"
+    />
+    <link rel="icon" type="image/svg+xml" href="../images/logo.svg" />
+    <meta property=«og:image:width» content=«1200» />
+    <meta property=«og:image:height» content=«630» />
+    <meta property=«og:image:type» content=«image/jpeg» />
+    <meta
+        property=«og:image:alt»
+        content=«Тесты на привычки»
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://hseadc.github.io/zaelo/pages/tests.html"
+    />
+    <meta property="og:title" content="Тесты на привычки" />
+    <meta
+      property="og:description"
+      content="Какая привычка прилипла к тебе, что тебя запускает и какая ты жвачка?"
+    />
+    <meta
+      property="og:image"
+      content="https://hseadc.github.io/zaelo/images/og-image.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+	
   </head>
-  <body>
-    <h1>Тест</h1>
+  <body class="SO_Page SO_Tests">
+    <header class="O_Header">
+      <a href="../index.html" class="A_HeaderLogo" aria-label="логотип, перейти на главную">
+        <img src="../images/logo.svg" alt="Логотип зеало" class="Q_HeaderLogo">
+      </a>
+      <nav class="C_Nav" aria-label="Основная навигация">
+        <a href="habits.html" class="A_NavItem">привычки</a>
+        <a href="mechanisms.html" class="A_NavItem">механизмы</a>
+        <a href="tests.html" class="A_NavItem" aria-current="page">тесты</a>
+        <a href="about.html" class="A_NavItem">о нас</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="O_PageIntro">
+        <h1 class="title" id="page-title">тесты</h1>
+      </section>
+
+      <section class="O_PageCatalog">
+        <div class="C_TestCards">
+          <article class="O_CardTestPromo O_CardTestPromo--yellow">
+            <div class="shape"></div>
+
+            <div class="head">
+              <div class="chips">
+                <span class="A_Chip A_Chip--neutral">на привычку</span>
+                <span class="A_Chip A_Chip--inverse">скоро</span>
+              </div>
+
+              <h2 class="title"><span class="part">какая <br>привычка</span><br><span class="part">прилипла <br>к&nbsp;тебе?</span></h2>
+            </div>
+
+            <div class="meta">
+              <p class="info">7 вопросов · 2 минуты</p>
+              <a href="#form" class="A_Link">
+                напомнить
+                <img class="Q_Icon-md" src="../images/plus.svg" alt="">
+              </a>
+            </div>
+          </article>
+
+          <article class="O_CardTestPromo O_CardTestPromo--blue">
+            <div class="shape"></div>
+
+            <div class="head">
+              <div class="chips">
+                <span class="A_Chip A_Chip--neutral">на триггер</span>
+                <span class="A_Chip A_Chip--inverse">скоро</span>
+              </div>
+
+              <h2 class="title">что тебя<br>запускает?</h2>
+            </div>
+
+            <div class="meta">
+              <p class="info">5 вопросов · 1 минута</p>
+              <a href="#form" class="A_Link">
+                напомнить
+                <img class="Q_Icon-md" src="../images/plus.svg" alt="">
+              </a>
+            </div>
+          </article>
+
+          <article class="O_CardTestPromo O_CardTestPromo--pink">
+            <div class="shape"></div>
+
+            <div class="head">
+              <div class="chips">
+                <span class="A_Chip A_Chip--neutral">для настроения</span>
+                <span class="A_Chip A_Chip--inverse">скоро</span>
+              </div>
+
+              <h2 class="title">какая<br>ты жвачка?</h2>
+            </div>
+
+            <div class="meta">
+              <p class="info">6 вопросов · 1 минута</p>
+              <a href="#form" class="A_Link">
+                напомнить
+                <img class="Q_Icon-md" src="../images/plus.svg" alt="">
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="O_Footer">
+      <div class="main">
+        <div class="subscription">
+          <div class="intro">
+            <h2 class="title">надуем пузырь вместе</h2>
+            <p class="lead">оставь почту, и мы напишем, когда выйдут новые разборы</p>
+          </div>
+
+          <form id="form" class="M_SubscribeForm" action="https://formspree.io/f/mkjojvpv" method="post">
+            <input class="A_InputEmail" type="email" name="email" aria-label="твой email" placeholder="твой e-mail" autocomplete="email" required>
+            <button class="A_ButtonPrimary" type="submit">жду</button>
+            <p class="message" role="status"></p>
+          </form>
+        </div>
+
+        <nav class="links" aria-label="Ссылки в подвале">
+          <div class="C_FooterColumn C_FooterColumn--sections">
+            <p class="title">разделы</p>
+            <ul class="list">
+              <li><a class="A_Link" href="habits.html">привычки</a></li>
+              <li><a class="A_Link" href="mechanisms.html">механизмы</a></li>
+              <li><a class="A_Link" href="tests.html">тесты</a></li>
+              <li><a class="A_Link" href="about.html">о нас</a></li>
+              <li><span class="A_Link">стайлгайд</span></li>
+            </ul>
+          </div>
+
+          <div class="C_FooterColumn socials">
+            <p class="title">мы тут</p>
+            <ul class="list">
+              <li>
+                <a class="A_Link" href="https://vk.ru/zaelo_media">
+                  <img src="../images/vk.svg" alt="" width="23" height="23">
+                  вконтакте
+                </a>
+              </li>
+              <li>
+                <a class="A_Link" href="https://t.me/zaelo_media">
+                  <img src="../images/telegram.svg" alt="" width="23" height="23">
+                  telegram
+                </a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+	  <div class="team" id="team">
+        <p class="team-label">авторки<br>проекта</p>
+
+        <ul class="C_Team">
+          <li class="M_Teammate">
+            <img class="A_Avatar" src="../images/avatar-masha.jpg" alt="">
+            <div class="W_TeammateText">
+              <p class="name">маша рачинская</p>
+              <p class="role">главная по пикселям</p>
+            </div>
+          </li>
+
+          <li class="M_Teammate">
+            <img class="A_Avatar" src="../images/avatar-lina.jpg" alt="">
+            <div class="W_TeammateText">
+              <p class="name">лина солдатенко</p>
+              <p class="role">укротительница верстки</p>
+            </div>
+          </li>
+
+          <li class="M_Teammate">
+            <img class="A_Avatar" src="../images/avatar-sveta.jpg" alt="">
+            <div class="W_TeammateText">
+              <p class="name">света сенько</p>
+              <p class="role">охотница за багами</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </footer>
   </body>
 </html>

@@ -17,6 +17,10 @@
     gap: var(--72);
 }
 
+.O_Footer .C_Team {
+    gap: var(--80);
+}
+
 .C_FooterColumn,
 .C_FooterColumn > .list,
 .C_HabitCards,
@@ -109,4 +113,350 @@
 
 .C_FilterBar {
     margin-top: var(--16)
+}
+.SO_Habits .C_FilterBar {
+    margin-top: 0;
+    gap: 6px;
+}
+.C_TestCards {
+    display: flex;
+    align-items: flex-start;
+    width: 1280px;
+    height: 564px;
+}
+
+.C_TestCards>.O_CardTestPromo {
+    flex: none;
+    min-width: 0;
+}
+
+.C_TestCards>.O_CardTestPromo:nth-child(1) {
+    width: 411px;
+}
+
+.C_TestCards>.O_CardTestPromo:nth-child(2) {
+    width: 410px;
+    margin-top: 64px;
+    margin-left: 24px;
+}
+
+.C_TestCards>.O_CardTestPromo:nth-child(3) {
+    width: 410px;
+    margin-left: 25px;
+}
+
+.C_MiniCards {
+    display: flex;
+    flex-wrap: wrap;
+    width: 1280px;
+    gap: var(--24);
+}
+
+.C_MechanismCards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: flex-start;
+    width: 1280px;
+    padding-block: 6.34px;
+    column-gap: 40px;
+    row-gap: 76.68px;
+}
+
+.C_MechanismCards>.O_CardFormat:nth-child(1) {
+    --tilt: 2deg;
+    --window-scale: 1.02;
+    --wrap-rot: -2deg;
+    rotate: var(--tilt);
+    translate: -10.84px 0;
+}
+
+.C_MechanismCards>.O_CardFormat:nth-child(2) {
+    --tilt: -1.5deg;
+    --window-scale: 1.0167;
+    --wrap-rot: 1.5deg;
+    rotate: var(--tilt);
+    translate: 4.22px -1.56px;
+}
+
+.C_MechanismCards>.O_CardFormat:nth-child(3) {
+    --tilt: 1deg;
+    --window-scale: 1.01;
+    --wrap-rot: -1deg;
+    rotate: var(--tilt);
+    translate: 15.04px -2.64px;
+}
+
+.C_MechanismCards>.O_CardFormat:nth-child(4) {
+    --tilt: -1deg;
+    --window-scale: 1.01;
+    --wrap-rot: -1deg;
+    rotate: var(--tilt);
+    translate: -15.09px -2.64px;
+}
+
+.C_MechanismCards>.O_CardFormat:nth-child(5) {
+    --tilt: 1.5deg;
+    --window-scale: 1.0167;
+    --wrap-rot: -2deg;
+    rotate: var(--tilt);
+    translate: -4.28px -1.56px;
+}
+
+.C_MechanismCards>.O_CardFormat:nth-child(6) {
+    --tilt: -2deg;
+    --window-scale: 1.02;
+    --wrap-rot: 1.5deg;
+    rotate: var(--tilt);
+    translate: 10.79px 0;
+}
+
+.C_Stats {
+    display: flex;
+    flex-direction: column;
+    gap: var(--48);
+    width: 100%;
+}
+
+.C_NoteCards {
+    position: relative;
+    width: 100%;
+    height: 187px;
+}
+
+.C_Steps {
+    display: flex;
+    gap: var(--16);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.C_ConsequenceCards {
+    display: flex;
+    gap: var(--24);
+}
+
+.C_StateCards {
+    display: flex;
+    gap: var(--24);
+}
+.C_TeamMedia {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+    overflow: visible;
+}
+.SO_Article .C_ArticleCycle {
+    position: relative;
+    width: 100%;
+    height: 499px;
+}
+
+.C_ArticleCycle>.arrow {
+    position: absolute;
+    top: -23.69px;
+    left: 215px;
+    display: block;
+    width: 1104px;
+    height: 497px;
+    pointer-events: none;
+}
+
+.C_ArticleCycle>.know {
+    position: absolute;
+    top: 430px;
+    left: 0;
+    color: var(--c-neutral-900);
+    font: var(--font-desktop-h1);
+    letter-spacing: var(--tracking-desktop-h1);
+}
+@media (max-width: 1359px) {
+    .SO_Page .C_TestCards {
+        width: 100%;
+        height: auto;
+    }
+
+    .O_Footer .C_Team {
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    .SO_Page .C_FilterBar {
+        flex-wrap: wrap;
+        justify-content: center;
+        row-gap: 8px;
+    }
+
+    .SO_Page .C_MiniCards {
+        width: 100%;
+        gap: 20px;
+    }
+
+    .SO_Mechanisms .C_MechanismCards {
+        width: 100%;
+        padding-block: 0;
+        column-gap: 20px;
+        row-gap: 40px;
+    }
+
+    .SO_About .C_Stats {
+        gap: clamp(24px, 3.2vw, 44px);
+    }
+
+    .SO_About .C_NoteCards {
+        display: grid;
+        grid-template-columns: repeat(2, 345px);
+        justify-content: center;
+        height: auto;
+        padding-block: 10px;
+    }
+
+    .SO_Article .C_ArticleCycle {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        column-gap: 8px;
+        row-gap: 0;
+        height: auto;
+        padding-block: 4px;
+    }
+
+    .C_ArticleCycle>.arrow {
+        display: none;
+    }
+
+    .C_ArticleCycle>.know {
+        position: static;
+        flex: 0 0 100%;
+        align-self: flex-start;
+        margin-bottom: 28px;
+        font-size: clamp(44px, 6.2vw, 64px);
+    }
+
+
+    .SO_Article .C_ConsequenceCards {
+        gap: clamp(12px, 1.8vw, 24px);
+    }
+
+    .SO_Article .C_Steps {
+        flex-wrap: wrap;
+        gap: clamp(12px, 1.6vw, 16px);
+    }
+
+    .SO_Article .C_Steps>.step {
+        flex: 1 1 calc(50% - 16px);
+        min-height: 0;
+        padding: clamp(20px, 2.4vw, 28px) clamp(20px, 2.4vw, 28px) clamp(22px, 2.6vw, 32px);
+    }
+
+    .C_Steps>.step>.num {
+        font-size: clamp(28px, 3.2vw, 40px);
+    }
+
+    .C_Steps>.step>.text {
+        font-size: clamp(16px, 1.7vw, 20px);
+    }
+
+
+    .SO_Article .C_StateCards {
+        gap: clamp(12px, 1.8vw, 24px);
+    }
+}
+
+
+
+@media (max-width: 767px) {
+    .C_Nav {
+        gap: 12px;
+        padding: 8px 14px;
+    }
+
+    .SO_Page .C_TestCards {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .SO_Mechanisms .C_MechanismCards {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: center;
+        gap: 28px;
+    }
+    .O_Footer .C_Team{
+        gap: 12px;
+    }
+    .SO_About .C_Stats {
+        gap: 24px;
+    }
+
+    .SO_About .C_NoteCards {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        padding-block: 6px;
+    }
+
+    .SO_Article .C_ArticleCycle {
+        column-gap: 0;
+        padding-block: 0;
+    }
+
+    .C_ArticleCycle>.know {
+        margin-bottom: 24px;
+        font-size: clamp(40px, 12vw, 52px);
+    }
+
+    .SO_Article .C_ConsequenceCards {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+
+    .SO_Article .C_Steps {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        gap: 12px;
+    }
+
+    .SO_Article .C_Steps>.step {
+        flex: none;
+        width: 100%;
+        gap: 8px;
+        padding: 20px 20px 22px;
+        border-radius: var(--radius-lg);
+    }
+
+    .C_Steps>.step>.num {
+        font-size: 30px;
+    }
+
+    .C_Steps>.step>.text {
+        font-size: 16px;
+    }
+
+
+    .SO_Article .C_StateCards {
+        flex-direction: column;
+        gap: 16px;
+    }
+    .C_TeamMedia {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 40px;
+    }
+    .SO_Page .C_MiniCards {
+        width: 100%;
+        gap: 16px;
+    }
+}
+
+@media (max-width: 359px) {
+    .C_Nav {
+        gap: 10px;
+        padding: 8px 12px;
+    }
 }

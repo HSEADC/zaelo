@@ -51,7 +51,7 @@
     --c-alpha-orange-410-35: rgba(242, 194, 60, 0.35);
     --c-alpha-orange-450-35: rgba(255, 174, 26, 0.35);
 
-    --texture-pink-logo-letter: 
+    --texture-pink-logo-letter:
         inset 0 0 15px 0 var(--c-alpha-pink-320-35),
         inset -32px 4px 48px 0 var(--c-pink-150),
         inset 0 0 48px 0 var(--c-alpha-pink-320-35),
@@ -59,12 +59,12 @@
         inset -32px 4px 48px 0 var(--c-pink-150),
         inset 0 0 48px 0 var(--c-alpha-pink-320-35);
 
-    --texture-pink-base: 
+    --texture-pink-base:
         inset 0 0 15px 0 var(--c-alpha-pink-320-35),
         inset -32px 4px 48px 0 var(--c-pink-150),
         inset 0 0 48px 0 var(--c-alpha-pink-320-35);
 
-    --texture-pink-article-card: 
+    --texture-pink-article-card:
         inset 0 0 15px 0 var(--c-alpha-pink-320-35),
         inset -32px 4px 48px -8px var(--c-pink-150),
         inset 0 0 48px 0 var(--c-alpha-pink-320-35),
@@ -72,41 +72,41 @@
 
     --shadow-note-card: 0 12px 24px 0 var(--c-alpha-pink-620-16);
 
-    --texture-blue-row: 
+    --texture-blue-row:
         inset 0 0 15px 0 var(--c-alpha-blue-320-35),
         inset -32px 4px 48px -8px var(--c-blue-50),
         inset 0 0 48px 0 var(--c-alpha-blue-320-35);
 
-    --texture-blue-card-media: 
+    --texture-blue-card-media:
         inset 0 0 8px 0 var(--c-alpha-blue-540-35),
         inset -16px 2px 24px 0 var(--c-blue-75),
         inset 0 0 24px 0 var(--c-alpha-blue-540-35);
 
-    --texture-orange-card-media: 
+    --texture-orange-card-media:
         inset 0 0 12px 0 var(--c-alpha-orange-440-35),
         inset -26px 4px 40px 0 var(--c-orange-25),
         inset 0 0 40px 0 var(--c-alpha-orange-440-35);
 
-    --texture-yellow-section: 
+    --texture-yellow-section:
         inset 0 0 21px 0 var(--c-alpha-orange-450-35),
         inset -44px 6px 68px -12px var(--c-yellow-100),
         inset 0 0 68px 0 var(--c-alpha-orange-450-35),
         inset 0 80px 160px 0 var(--c-alpha-neutral-0-80);
 
-    --texture-yellow-pocket: 
+    --texture-yellow-pocket:
         inset 0 0 16px 0 var(--c-alpha-orange-450-35),
         inset -36px 4px 52px -8px var(--c-yellow-100),
         inset 0 0 52px 0 var(--c-alpha-orange-450-35),
         inset 0 62px 124px 0 var(--c-alpha-neutral-0-80);
 
-    --texture-orange-test-card: 
+    --texture-orange-test-card:
         inset 0 0 14px 0 var(--c-alpha-orange-320-35),
         inset -28px 4px 44px -8px var(--c-orange-25),
         inset 0 0 44px 0 var(--c-alpha-orange-330-35),
         inset 0 52px 102px 0 var(--c-alpha-neutral-0-80),
         0 20px 40px 0 var(--c-alpha-orange-600-16);
 
-    --texture-yellow-option: 
+    --texture-yellow-option:
         inset 0 0 8px 0 var(--c-alpha-orange-410-35),
         inset -16px 2px 24px -4px var(--c-neutral-0),
         inset 0 0 24px 0 var(--c-alpha-orange-410-35);
@@ -193,3 +193,6 @@ a {
     text-decoration: none;
     color: inherit;
 }
+
+
+

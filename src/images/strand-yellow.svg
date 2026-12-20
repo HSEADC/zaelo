@@ -1,0 +1,29 @@
+<svg width="744" height="60" viewBox="0 0 744 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_iii_1_1345)">
+<path d="M713.5 0C730.069 0 743.5 13.4315 743.5 30C743.5 46.5685 730.069 60 713.5 60C703.241 60 694.184 54.8501 688.775 46.9944C686.445 43.6119 682.882 41 678.775 41H11C4.92487 41 0 36.0751 0 30C0 23.9249 4.92487 19 11 19H678.775C682.882 19 686.445 16.3882 688.775 13.0056C694.184 5.14992 703.241 0 713.5 0Z" fill="#FFE2B8"/>
+</g>
+<defs>
+<filter id="filter0_iii_1_1345" x="-26.24" y="0" width="769.74" height="63.28" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="19.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.541176 0 0 0 0 0.121569 0 0 0 0.35 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_1_1345"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-26.24" dy="3.28"/>
+<feGaussianBlur stdDeviation="19.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.962222 0 0 0 0 0.933333 0 0 0 1 0"/>
+<feBlend mode="normal" in2="effect1_innerShadow_1_1345" result="effect2_innerShadow_1_1345"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="6"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.541176 0 0 0 0 0.121569 0 0 0 0.35 0"/>
+<feBlend mode="normal" in2="effect2_innerShadow_1_1345" result="effect3_innerShadow_1_1345"/>
+</filter>
+</defs>
+</svg>

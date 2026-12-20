@@ -1,0 +1,29 @@
+<svg width="264" height="228" viewBox="0 0 264 228" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_iii_39_538)">
+<path d="M263.999 63.9185C261.995 15.7673 223.711 -0.48241 190.031 0.010851C174.223 0.242373 159.246 4.16938 149.068 10.2341C117.206 29.2199 149.639 63.9186 132.001 63.9186C114.363 63.9186 146.794 29.2199 114.932 10.2341C104.754 4.16939 89.7763 0.242373 73.9683 0.010851C40.2892 -0.48241 2.00439 15.7673 0 63.9185C0.268277 77.5606 4.81873 90.486 11.8463 99.2695C33.8462 126.766 74.0535 98.7785 74.0535 114C74.0535 129.221 33.8467 101.234 11.8467 128.73C4.81918 137.514 0.268728 150.439 0.000451452 164.081C2.00484 212.233 40.2896 228.482 73.9688 227.989C89.7768 227.758 104.754 223.831 114.932 217.766C146.794 198.78 114.363 164.081 132.001 164.081C149.639 164.081 117.206 198.78 149.069 217.766C159.247 223.831 174.224 227.758 190.032 227.989C223.711 228.482 261.996 212.233 264 164.081C263.732 150.439 259.181 137.514 252.154 128.73C230.154 101.234 189.946 129.221 189.946 114C189.946 98.7785 230.153 126.766 252.153 99.2695C259.18 90.486 263.731 77.5607 263.999 63.9185Z" fill="#FFE2B8"/>
+</g>
+<defs>
+<filter id="filter0_iii_39_538" x="-26.24" y="0" width="290.24" height="231.28" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="19.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.541176 0 0 0 0 0.121569 0 0 0 0.35 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_39_538"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-26.24" dy="3.28"/>
+<feGaussianBlur stdDeviation="19.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.962222 0 0 0 0 0.933333 0 0 0 1 0"/>
+<feBlend mode="normal" in2="effect1_innerShadow_39_538" result="effect2_innerShadow_39_538"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="6"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.541176 0 0 0 0 0.121569 0 0 0 0.35 0"/>
+<feBlend mode="normal" in2="effect2_innerShadow_39_538" result="effect3_innerShadow_39_538"/>
+</filter>
+</defs>
+</svg>

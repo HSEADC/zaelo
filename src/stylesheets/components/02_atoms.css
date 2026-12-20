@@ -94,6 +94,10 @@ button.A_ButtonPrimary {
     color: var(--c-neutral-900);
     font: var(--font-desktop-caption-medium);
     position: relative;
+    outline: none;
+    border: none;
+    background-color: var(--c-pink-200);
+    cursor: pointer;
 }
 
 .A_FilterItem::before {
@@ -125,7 +129,23 @@ button.A_ButtonPrimary {
     background-color: var(--c-neutral-900);
     color: var(--c-neutral-0);
 }
+.SO_Habits .A_FilterItem {
+    padding: 9px 16px;
+    line-height: 16px;
+}
 
+.SO_Habits .A_FilterItem::before {
+    inset: 0;
+}
+
+.SO_Habits .A_FilterItem:hover::before {
+    inset: 0;
+    background-color: var(--c-pink-250);
+}
+
+.SO_Habits .A_FilterItem:active::before {
+    inset: 2px 5px;
+}
 .A_Chip {
     display: flex;
     width: fit-content;
@@ -295,4 +315,118 @@ button.A_ButtonPrimary {
 .A_SectionTitle {
     font: var(--font-desktop-h2);
     letter-spacing: var(--tracking-desktop-h2);
+}
+
+.A_Caption{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--8);
+    margin-top: 48px;
+}
+.A_CaptionTitle{
+    font: var(--font-desktop-subtitle);
+}
+
+.A_CaptionDesc{
+    font: var(--font-desktop-body-regular);
+    color: var(--c-alpha-neutral-900-75);
+
+}
+
+.A_MemberPhoto__ava {
+display: block;
+    width: 100%;
+    height: auto;
+    position: relative;
+    z-index: 1;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+}
+
+.M_Member:hover .A_MemberPhoto__ava {
+    transform: translate(-4px, -4px);
+}
+
+.SO_Page .A_ButtonPrimary,
+.SO_Page .A_ButtonSecondary {
+    isolation: isolate;
+}
+.O_CardArticleWide .bottom .A_ButtonSecondary {
+    line-height: 1.25;
+}
+
+.O_TestPromo>.A_ButtonPrimary {
+    gap: var(--12);
+    padding: 14px 18px 14px 36px;
+}
+
+.O_ArticleChecklist .pocket>.A_ButtonPrimary {
+    gap: var(--8);
+    padding: 17px 36px;
+}
+.W_TestPocket>.A_ButtonPrimary {
+    isolation: isolate;
+    gap: var(--12);
+    padding: 14px 18px 14px 36px;
+}
+
+
+@media (max-width: 1359px) {
+    .SO_Page .O_CardTestPromo .A_Chip {
+        padding: clamp(5px, 0.85vw, 8px) clamp(8px, 1.2vw, 12px);
+        font-size: clamp(11px, 1vw, 14px);
+    }
+
+    .SO_Page .O_CardTestPromo .info,
+    .SO_Page .O_CardTestPromo .A_Link {
+        font-size: clamp(12px, 1.12vw, 16px);
+    }
+
+    .SO_Page .O_TestPromo>.A_ButtonPrimary {
+        flex: none;
+    }
+}
+
+@media (max-width: 767px) {
+    .A_HeaderLogo {
+        flex: none;
+        width: 36px;
+        height: 36px;
+    }
+
+    .A_NavItem {
+        font-size: 14px;
+    }
+
+    .SO_Page .O_CardTestPromo .A_Chip {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .SO_Page .O_CardTestPromo .info,
+    .SO_Page .O_CardTestPromo .A_Link {
+        font-size: 14px;
+    }
+
+    .A_Caption {
+        margin-top: 24px;
+    }
+    .M_SubscribeForm>.A_InputEmail {
+        flex: 1 1 auto!important;
+        width: auto;
+        min-width: 0;
+        padding-inline: 16px;
+    }
+}
+
+@media (max-width: 359px) {
+    .A_NavItem {
+        font-size: 13px;
+    }
+
+    .SO_Article .O_ArticleChecklist .pocket>.A_ButtonPrimary {
+        padding: 12px 16px;
+        font-size: 13px;
+    }
 }
