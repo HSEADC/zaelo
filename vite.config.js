@@ -27,6 +27,10 @@ const pages = {
     file: 'pages/about.html',
     chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js']
   },
+  styleguide: {
+    file: 'pages/styleguide.html',
+    chunks: ['/javascripts/allStyle.js']
+  },
   // 'why-are-you-glued-to-the-phone': {
   //   file: 'pages/habits/why-are-you-glued-to-the-phone.html',
   //   chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js']

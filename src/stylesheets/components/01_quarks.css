@@ -14,8 +14,13 @@
 }
 
 .Q_HeroLogo {
-    width: 64%;
-    margin-bottom: var(--32);
+    display: block;
+    width: min(86%, 1061px);
+    height: 0;
+    min-height: 0;
+    flex: 1 1 0;
+    object-fit: contain;
+    margin-bottom: var(--24);
 }
 
 .Q_Arrow {

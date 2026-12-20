@@ -47,12 +47,28 @@
     width: 1280px;
 }
 
+.C_HabitCards > [hidden] {
+    display: none;
+}
+
+.C_HabitCards.is-filtered {
+    gap: var(--16);
+}
+
+.C_HabitCards .empty-message {
+    padding: var(--48) 0;
+    text-align: center;
+    font: var(--font-desktop-body-l-medium);
+    color: var(--c-alpha-neutral-900-60);
+}
+
 .C_HabitCards > .threads {
     position: relative;
     height: 0;
     margin-bottom: var(--overlap);
     pointer-events: none;
-    transition: height 600ms ease, margin-bottom 600ms ease;
+    transition: height 650ms cubic-bezier(.25, 1.35, .45, 1),
+        margin-bottom 650ms cubic-bezier(.25, 1.35, .45, 1);
 }
 
 .C_HabitCards > :is(.is-open, .O_CardArticle--wide) + .threads,

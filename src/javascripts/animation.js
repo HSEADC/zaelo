@@ -1,12 +1,53 @@
 // AI: Codex
 
-for (const collection of document.querySelectorAll('.C_HabitCards')) {
-    const cards = Array.from(collection.querySelectorAll(':scope > .O_CardArticle:has(.card__toggle)'));
+for (const section of document.querySelectorAll('.O_Articles')) {
+    const collection = section.querySelector('.C_HabitCards');
+    const filters = section.querySelectorAll('.C_FilterBar .A_FilterItem');
+    const cards = Array.from(collection.querySelectorAll(':scope > .O_CardArticle'));
+    const threads = collection.querySelectorAll(':scope > .threads');
+    const emptyMessage = collection.querySelector('.empty-message');
+
+    function setOpen(card, isOpen) {
+        const toggle = card.querySelector('.card__toggle');
+        if (toggle) {
+            card.classList.toggle('is-open', isOpen);
+            toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+    }
+
+    for (const filter of filters) {
+        filter.addEventListener('click', () => {
+            const showAll = filter.value === 'все';
+            let visibleCount = 0;
+
+            for (const item of filters) {
+                const selected = item === filter;
+                item.classList.toggle('is-selected', selected);
+                item.setAttribute('aria-pressed', String(selected));
+            }
+
+            collection.classList.toggle('is-filtered', !showAll);
+
+            for (const card of cards) {
+                const category = card.querySelector('.chips .A_Chip').textContent.trim();
+                const visible = showAll || category === filter.value;
+                card.hidden = !visible;
+                setOpen(card, visible && !showAll);
+                if (visible) visibleCount++;
+            }
+
+            for (const thread of threads) {
+                thread.hidden = !showAll;
+            }
+
+            emptyMessage.hidden = visibleCount > 0;
+        });
+    }
 
     collection.addEventListener('click', (event) => {
         const clickedCard = event.target.closest('.O_CardArticle');
 
-        if (!cards.includes(clickedCard) || event.target.closest('.card__actions')) {
+        if (collection.classList.contains('is-filtered') || !clickedCard?.querySelector('.card__toggle') || event.target.closest('.card__actions')) {
             return;
         }
 
@@ -14,8 +55,7 @@ for (const collection of document.querySelectorAll('.C_HabitCards')) {
 
         for (const card of cards) {
             const isOpen = card === clickedCard && shouldOpen;
-            card.classList.toggle('is-open', isOpen);
-            card.querySelector('.card__toggle').setAttribute('aria-expanded', String(isOpen));
+            setOpen(card, isOpen);
         }
     });
 }

@@ -96,6 +96,13 @@ button.A_ButtonPrimary {
     position: relative;
 }
 
+button.A_FilterItem {
+    border: 0;
+    background: transparent;
+    isolation: isolate;
+    cursor: pointer;
+}
+
 .A_FilterItem::before {
     content: "";
     position: absolute;
@@ -122,8 +129,12 @@ button.A_ButtonPrimary {
 }
 
 .A_FilterItem.is-selected {
-    background-color: var(--c-neutral-900);
     color: var(--c-neutral-0);
+}
+
+.A_FilterItem.is-selected::before {
+    background-color: var(--c-neutral-900);
+    inset: 1px 3px;
 }
 
 .A_Chip {

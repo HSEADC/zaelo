@@ -73,19 +73,20 @@
     <section class="O_Section O_Articles">
       <div class="M_SectionHead">
         <h2 class="A_SectionTitle">что прилипло?</h2>
-        <div class="C_FilterBar">
-          <div class="A_FilterItem is-selected">все</div>
-          <div class="A_FilterItem">телефон</div>
-          <div class="A_FilterItem">еда</div>
-          <div class="A_FilterItem">сон</div>
-          <div class="A_FilterItem">дела</div>
-          <div class="A_FilterItem">покупки</div>
+        <div class="C_FilterBar" role="group" aria-label="Фильтр привычек">
+          <button type="button" class="A_FilterItem is-selected" value="все" aria-pressed="true">все</button>
+          <button type="button" class="A_FilterItem" value="телефон" aria-pressed="false">телефон</button>
+          <button type="button" class="A_FilterItem" value="еда" aria-pressed="false">еда</button>
+          <button type="button" class="A_FilterItem" value="сон" aria-pressed="false">сон</button>
+          <button type="button" class="A_FilterItem" value="дела" aria-pressed="false">дела</button>
+          <button type="button" class="A_FilterItem" value="покупки" aria-pressed="false">покупки</button>
         </div>
       </div>
 
       <!-- AI: Codex -->
 
       <div class="C_HabitCards">
+        <p class="empty-message" role="status" hidden>скоро будут новые материалы</p>
         <article class="O_CardArticle O_CardArticle--wide">
           <!-- вставить ссылку!!! -->
           <a class="card__body" href="#" aria-labelledby="habit-phone-title">
@@ -417,8 +418,8 @@
               <li><a class="A_Link" href="pages/habits.html">привычки</a></li>
               <li><a class="A_Link" href="pages/mechanisms.html">механизмы</a></li>
               <li><a class="A_Link" href="pages/tests.html">тесты</a></li>
-              <li><a class="A_Link" href="#team">о нас</a></li>
-              <li><span class="A_Link">стайлгайд</span></li>
+              <li><a class="A_Link" href="pages/about.html">о нас</a></li>
+              <li><a class="A_Link" href="pages/styleguide.html">стайлгайд</a></li>
             </ul>
           </div>
 

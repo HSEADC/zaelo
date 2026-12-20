@@ -18,8 +18,45 @@
 .O_Hero {
     position: relative;
     height: 100vh;
-    padding-top: 120px;
-    padding-bottom: var(--24);
+    height: 100svh;
+    min-height: 500px;
+    padding-top: clamp(88px, 12.5svh, 120px);
+    padding-bottom: clamp(20px, 4svh, 40px);
+}
+
+.O_Hero > .A_ButtonPrimary {
+    flex-shrink: 0;
+    isolation: isolate;
+}
+
+@media (max-width: 700px) {
+    .O_Hero {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        height: auto;
+        min-height: 100svh;
+        gap: var(--24);
+        padding: 88px var(--24) var(--24);
+    }
+
+    .O_Hero > .Q_HeroLogo {
+        grid-column: 1 / -1;
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .O_Hero > .M_CardNote {
+        position: relative;
+        inset: auto;
+        width: min(100%, 180px);
+        justify-self: center;
+    }
+
+    .O_Hero > .A_ButtonPrimary {
+        grid-column: 1 / -1;
+        justify-self: center;
+    }
 }
 
 .O_Articles {
@@ -48,7 +85,8 @@
     border-radius: var(--radius-xl);
     background-color: var(--c-pink-250);
     box-shadow: var(--texture-pink-base);
-    transition: all 600ms ease;
+    transition: height 650ms cubic-bezier(.25, 1.35, .45, 1),
+        border-radius 450ms ease, background-color 450ms ease, box-shadow 450ms ease;
 }
 
 .O_CardArticle:where(.is-open, .O_CardArticle--wide) > .card__body {
@@ -93,7 +131,10 @@
     letter-spacing: var(--tracking-desktop-h3);
     white-space: nowrap;
     text-overflow: ellipsis;
-    transition: all 600ms ease
+    transition: bottom 650ms cubic-bezier(.25, 1.35, .45, 1),
+        translate 650ms cubic-bezier(.25, 1.35, .45, 1),
+        font-size 650ms cubic-bezier(.25, 1.35, .45, 1),
+        color 450ms ease, letter-spacing 450ms ease;
 }
 
 .O_CardArticle:where(.is-open, .O_CardArticle--wide) .title {
@@ -103,6 +144,7 @@
     font: var(--font-desktop-display);
     letter-spacing: var(--tracking-desktop-display);
     white-space: normal;
+    overflow: visible;
     overflow-wrap: break-word;
 }
 
@@ -159,15 +201,23 @@
 
 .O_CardArticle .card__actions {
     position: absolute;
-    inset: 0 0 0 auto;
+    top: 0;
+    right: 0;
+    height: 96px;
     display: flex;
     align-items: center;
     gap: var(--16);
     padding-inline: var(--24) 40px;
+    transition: right 650ms cubic-bezier(.25, 1.35, .45, 1),
+        top 650ms cubic-bezier(.25, 1.35, .45, 1),
+        height 650ms cubic-bezier(.25, 1.35, .45, 1),
+        padding-right 650ms cubic-bezier(.25, 1.35, .45, 1);
 }
 
 .O_CardArticle:where(.is-open, .O_CardArticle--wide) .card__actions {
-    inset: 44px 600px auto auto;
+    top: 44px;
+    right: 600px;
+    height: 34px;
     padding-right: 0;
 }
 
@@ -183,6 +233,7 @@
     font: inherit;
     letter-spacing: inherit;
     text-align: inherit;
+    overflow: visible;
     cursor: inherit;
 }
 
@@ -193,7 +244,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .O_CardArticle :is(.card__body, .intro, .title, .media, .image) {
+    .O_CardArticle :is(.card__body, .intro, .title, .media, .image, .card__actions) {
         transition: none;
     }
 }
