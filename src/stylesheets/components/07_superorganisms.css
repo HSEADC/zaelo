@@ -1,34 +1,15 @@
-.SO_Index {
-    background-color: var(--c-pink-50);
-}
-
-.SO_Tests {
-    background-color: var(--c-pink-50);
-}
-
-.SO_Habits {
+.S0_Index,
+.SO_Tests,
+.SO_Habits,
+.SO_Mechanisms,
+.SO_About,
+.SO_Article,
+.SO_Styleguide {
     background-color: var(--c-pink-50);
 }
 
 .SO_Habits [hidden] {
     display: none;
-}
-
-.SO_Mechanisms {
-    background-color: var(--c-pink-50);
-}
-
-.SO_About {
-    background-color: var(--c-pink-50);
-}
-
-.SO_Article {
-    background-color: var(--c-pink-50);
-}
-
-/* Стайлгайд */
-.SO_Styleguide {
-    background-color: var(--c-pink-50);
 }
 
 .SO_Styleguide [id] {

@@ -78,24 +78,28 @@
     top: 20%;
     left: 12%;
     transform: rotate(5deg);
+    --card-delay: 0ms;
 }
 
 .O_Hero > .M_CardNote:nth-of-type(2) {
     top: 25%;
     right: 12%;
     transform: rotate(-3deg);
+    --card-delay: 180ms;
 }
 
 .O_Hero > .M_CardNote:nth-of-type(3) {
     bottom: 25%;
     left: 12%;
     transform: rotate(-4deg);
+    --card-delay: 360ms;
 }
 
 .O_Hero > .M_CardNote:nth-of-type(4) {
     bottom: 20%;
     right: 12%;
     transform: rotate(5deg);
+    --card-delay: 540ms;
 }
 
 .M_CardNote::before {
@@ -107,6 +111,15 @@
     background-size: 100% 100%;
     background-repeat: no-repeat;
     pointer-events: none;
+    opacity: 0;
+        transform: scale(0.85);
+        transition: none;
+}
+.M_CardNote.is-visible::before {
+    opacity: 1;
+    transform: scale(1);
+    transition: opacity .35s ease, transform .55s cubic-bezier(.34, 1.56, .64, 1);
+    transition-delay: -150ms;
 }
 
 .M_CardNote::before,
@@ -125,6 +138,10 @@
 .M_CardNote .caption {
     color: var(--c-alpha-neutral-900-60);
     font: var(--font-desktop-micro-medium);
+    opacity: 0;
+        transform: translateY(8px);
+        transition: opacity .3s ease, transform .4s ease;
+        transition-delay: calc(var(--card-delay, 0ms) + 600ms);
 }
 
 .M_CardNote .caption::after {
@@ -136,13 +153,44 @@
             var(--c-alpha-neutral-900-7) 45%,
             var(--c-alpha-neutral-0-80) 52%,
             var(--c-alpha-neutral-0-0) 65%);
+
 }
 
 .M_CardNote .label {
     color: var(--c-neutral-900);
     font: var(--font-desktop-subtitle);
     letter-spacing: var(--tracking-desktop-subtitle);
+    opacity: 0;
+        transform: translateY(6px);
+        transition: opacity .3s ease, transform .4s ease;
+        transition-delay: calc(var(--card-delay, 0ms) + 300ms);
 }
+
+.M_CardNote.is-visible::before {
+    opacity: 1;
+    transform: scale(1);
+    transition-delay: calc(var(--card-delay, 0ms) - 120ms);
+}
+
+.M_CardNote.is-visible .W_NotePaper {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.M_CardNote.is-visible .label {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: calc(var(--card-delay, 0ms) + 80ms);
+}
+
+
+
+.M_CardNote.is-visible .caption {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: calc(var(--card-delay, 0ms) + 120ms);
+}
+
 
 .M_SubscribeForm {
     position: relative;

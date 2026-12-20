@@ -23,45 +23,10 @@
 .O_Hero {
     position: relative;
     height: 100vh;
-    height: 100svh;
-    min-height: 500px;
-    padding-top: clamp(88px, 12.5svh, 120px);
-    padding-bottom: clamp(20px, 4svh, 40px);
-}
-
-.O_Hero > .A_ButtonPrimary {
-    flex-shrink: 0;
-    isolation: isolate;
-}
-
-@media (max-width: 700px) {
-    .O_Hero {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        height: auto;
-        min-height: 100svh;
-        gap: var(--24);
-        padding: 88px var(--24) var(--24);
-    }
-
-    .O_Hero > .Q_HeroLogo {
-        grid-column: 1 / -1;
-        width: 100%;
-        height: auto;
-        margin: 0;
-    }
-
-    .SO_Index .O_Hero > .M_CardNote {
-        position: relative;
-        inset: auto;
-        width: min(100%, 180px);
-        justify-self: center;
-    }
-
-    .O_Hero > .A_ButtonPrimary {
-        grid-column: 1 / -1;
-        justify-self: center;
-    }
+    padding-top: 120px;
+    padding-bottom: var(--24);
+    overflow: clip;
+        overflow-clip-margin: 40px;
 }
 
 .O_Articles {
@@ -397,6 +362,8 @@
     box-shadow: var(--texture-yellow-section);
 }
 
+
+
 .O_TestSection > .intro,
 .O_TestSection > .intro > .heading {
     display: flex;
@@ -436,10 +403,12 @@
     rotate: -4deg;
 }
 
+
 .O_TestSection > .pocket {
     bottom: 0;
     left: 451px;
 }
+
 
 .O_Footer {
     display: flex;
