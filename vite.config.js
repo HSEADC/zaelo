@@ -21,7 +21,7 @@ const pages = {
   },
   habits: {
     file: 'pages/habits.html',
-    chunks: ['/javascripts/allStyle.js']
+    chunks: ['/javascripts/allStyle.js', '/javascripts/habits.js']
   },
   about: {
     file: 'pages/about.html',
@@ -31,11 +31,10 @@ const pages = {
     file: 'pages/styleguide.html',
     chunks: ['/javascripts/allStyle.js']
   },
-  // 'why-are-you-glued-to-the-phone': {
-  //   file: 'pages/habits/why-are-you-glued-to-the-phone.html',
-  //   chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js']
-  // },
-  
+  'zalipau-v-telefone': {
+    file: 'pages/habits/zalipau-v-telefone.html',
+    chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js']
+  },
 }
 
 const chunksByFile = Object.fromEntries(

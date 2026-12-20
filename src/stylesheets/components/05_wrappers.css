@@ -137,8 +137,150 @@
     pointer-events: none;
 }
 
-.W_TestPocket > .A_ButtonPrimary {
-    isolation: isolate;
-    gap: var(--12);
-    padding: 14px 18px 14px 36px;
+.O_CardArticleWide .W_Media {
+    flex: none;
+    width: 430px;
+    height: 376px;
+    border-radius: var(--radius-xl);
+}
+
+.O_CardArticleWide .W_MediaBackground>.shape {
+    inset: var(--16);
+}
+
+.O_CardArticleWide .W_MediaBackground>.shape:not(:has(> img)) {
+    background-image: url("../images/habit-wide-shape.svg");
+}
+
+.O_CardArticleWide .W_Media>.image {
+    object-fit: contain;
+    object-position: left top;
+}
+
+
+.O_CardMini .W_MediaBackground {
+    flex: none;
+    width: 288px;
+    height: 252px;
+    border-radius: var(--radius-lg);
+}
+
+.O_CardMini .W_MediaBackground>.shape {
+    inset: var(--12);
+}
+
+.O_CardMini--blue .W_MediaBackground {
+    background-color: var(--c-blue-75);
+}
+
+.O_CardMini--yellow .W_MediaBackground {
+    background-color: var(--c-orange-100);
+}
+
+.O_CardMini--pink .W_MediaBackground>.shape:not(:has(> img)) {
+    background-image: url("../images/habit-mini-shape-pink.svg");
+}
+
+.SO_About .M_CardNote>.W_NotePaper,
+.SO_Article .M_CardNote>.W_NotePaper {
+    position: absolute;
+    top: var(--paper-y);
+    left: var(--paper-x);
+    width: var(--paper-w, 270px);
+    height: 115px;
+    gap: 22px;
+    translate: -50% -50%;
+    rotate: var(--paper-rot, 0deg);
+}
+
+
+.O_ArticleCover .W_CoverMedia {
+    position: absolute;
+    top: 267px;
+    left: calc(max(40px, calc((100% - 1280px) / 2)) + 761px);
+    width: 520px;
+    height: 457px;
+}
+
+.O_ArticleCover .W_Media {
+    width: 100%;
+    height: 100%;
+    box-shadow: 0 16.8px 33.6px var(--c-alpha-pink-620-16);
+}
+
+.O_ArticleCover .W_MediaBackground {
+    background: url("../images/cover-media-bg.svg") center / 100% 100% no-repeat;
+}
+
+.SO_Article .C_ArticleCycle>.M_CardNote>.W_NotePaper {
+    height: 88px;
+}
+
+
+
+@media (max-width: 1359px) {
+    .SO_Page .O_CardMini .W_MediaBackground {
+        width: clamp(200px, 24vw, 288px);
+        height: auto;
+        aspect-ratio: 288 / 252;
+    }
+
+    .SO_Page .O_CardArticleWide .W_Media {
+        width: clamp(260px, 32vw, 430px);
+        height: auto;
+        aspect-ratio: 430 / 376;
+    }
+
+    .SO_Article .O_ArticleCover .W_CoverMedia {
+        position: relative;
+        top: auto;
+        left: auto;
+        grid-column: 2;
+        grid-row: 2;
+        align-self: start;
+        justify-self: end;
+        width: 100%;
+        height: auto;
+        container-type: inline-size;
+        z-index: 1;
+    }
+
+    .SO_Article .O_ArticleCover .W_Media {
+        position: relative;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 520 / 457;
+    }
+
+    .SO_Article .O_ArticleCover .M_CardNote--cover>.W_NotePaper {
+        height: 22.1154cqw;
+        gap: 4.2308cqw;
+        padding: 2.3077cqw 3.0769cqw;
+        border-radius: 0.7692cqw;
+    }
+
+}
+
+@media (max-width: 767px) {
+    .SO_Page .O_CardArticleWide .W_Media {
+        width: 100%;
+        aspect-ratio: 430 / 376;
+    }
+    .SO_Page .O_CardMini .W_MediaBackground {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 288 / 252;
+    }
+    .SO_Article .O_ArticleCover .W_CoverMedia {
+        order: 4;
+        align-self: center;
+        width: min(100%, 520px);
+        margin-top: min(calc(14.038vw + 4.385px), 83px);
+    }
+    .SO_Article .O_ArticleCover .W_Media {
+        width: 100%;
+        max-width: none;
+        height: auto;
+        aspect-ratio: 520 / 457;
+    }
 }

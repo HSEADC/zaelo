@@ -3,6 +3,10 @@
     background-color: var(--c-pink-50);
 }
 
+.SO_Styleguide .O_Header {
+    top: var(--32);
+}
+
 .SO_Styleguide [id] {
     scroll-margin-top: 96px;
 }
