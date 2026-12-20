@@ -19,3 +19,18 @@ for (const collection of document.querySelectorAll('.C_HabitCards')) {
         }
     });
 }
+
+document.addEventListener('DOMContentLoaded', () => {
+  const logo = document.querySelector('.Q_HeroLogo');
+  const cards = [...document.querySelectorAll('.M_CardNote')];
+  if (!cards.length) return;
+
+  const start = () => cards.forEach(c => c.classList.add('is-visible'));
+
+  if (logo) {
+    logo.addEventListener('animationend', start, { once: true });
+    setTimeout(start, 2000); 
+  } else {
+    start();
+  }
+});

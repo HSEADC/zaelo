@@ -16,6 +16,10 @@
 .Q_HeroLogo {
     width: 64%;
     margin-bottom: var(--32);
+    display: block;
+    transform-origin: center;
+    will-change: transform;
+    animation: logo-inflate 1.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 .Q_Arrow {

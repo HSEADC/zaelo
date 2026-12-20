@@ -14,6 +14,15 @@
     padding: var(--12) var(--16);
     border-radius: var(--radius-xs);
     background-color: var(--c-neutral-0);
+    opacity: 0;
+        transform: translateY(14px) scale(0.96);
+        transition: none;
+}
+.M_CardNote.is-visible .W_NotePaper {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    transition: opacity .3s ease, transform .45s cubic-bezier(.22, 1, .36, 1);
+    transition-delay: calc(var(--card-delay, 0ms) + 40ms);
 }
 
 .W_MediaBackground,
@@ -93,6 +102,12 @@
     border-radius: var(--radius-2xl);
     background-color: var(--c-neutral-0);
     box-shadow: var(--texture-orange-test-card);
+    transition: rotate 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.O_TestSection:hover .W_CardTest {
+    rotate: -2deg;
+
 }
 
 .W_CardTest > .heading {
@@ -135,6 +150,10 @@
     background-color: var(--c-yellow-250);
     box-shadow: var(--texture-yellow-pocket);
     pointer-events: none;
+    transition: translate 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.O_TestSection:hover .W_TestPocket::before {
+    translate: -50% 50px;
 }
 
 .O_CardArticleWide .W_Media {

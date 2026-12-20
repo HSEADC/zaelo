@@ -25,6 +25,8 @@
     height: 100vh;
     padding-top: 120px;
     padding-bottom: var(--24);
+    overflow: clip;
+        overflow-clip-margin: 40px;
 }
 
 .O_Articles {
@@ -330,6 +332,8 @@
     box-shadow: var(--texture-yellow-section);
 }
 
+
+
 .O_TestSection > .intro,
 .O_TestSection > .intro > .heading {
     display: flex;
@@ -369,10 +373,12 @@
     rotate: -4deg;
 }
 
+
 .O_TestSection > .pocket {
     bottom: 0;
     left: 451px;
 }
+
 
 .O_Footer {
     display: flex;
