@@ -1,13 +1,23 @@
 const navigation = document.querySelector('.guide-nav');
 const hero = document.querySelector('.guide-hero-area');
 const footer = document.querySelector('.O_Footer');
-const initialOffset = parseFloat(getComputedStyle(navigation).bottom);
+let initialOffset;
 const filters = navigation.querySelectorAll('.A_FilterItem');
 const selectors = Array.from(filters, filter => filter.hash);
 const sections = document.querySelectorAll(selectors.join(', '));
 
 function updateNavigationPosition() {
-    const fixedOffset = parseFloat(getComputedStyle(navigation).getPropertyValue('--32'));
+    const styles = getComputedStyle(navigation);
+    const fixedOffset = parseFloat(styles.getPropertyValue('--32'));
+
+    if (!Number.isFinite(initialOffset)) {
+        initialOffset = parseFloat(styles.bottom);
+    }
+
+    if (!Number.isFinite(initialOffset) || !Number.isFinite(fixedOffset)) {
+        return;
+    }
+
     const naturalBottom = hero.getBoundingClientRect().bottom - initialOffset;
     const naturalOffset = window.innerHeight - naturalBottom;
     const isFixed = window.scrollY > 0 && naturalOffset >= fixedOffset;

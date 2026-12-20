@@ -1,4 +1,4 @@
-.S0_Index {
+.SO_Index {
     background-color: var(--c-pink-50);
 }
 
@@ -26,3 +26,11 @@
     background-color: var(--c-pink-50);
 }
 
+/* Стайлгайд */
+.SO_Styleguide {
+    background-color: var(--c-pink-50);
+}
+
+.SO_Styleguide [id] {
+    scroll-margin-top: 96px;
+}

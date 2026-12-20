@@ -476,3 +476,139 @@
         padding: 8px 12px;
     }
 }
+
+/* Стайлгайд */
+.SO_Styleguide .guide-nav {
+    position: absolute;
+    bottom: 54px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    gap: var(--4);
+    z-index: 9;
+}
+
+.SO_Styleguide .guide-nav.is-fixed {
+    position: fixed;
+    bottom: var(--32);
+}
+
+.SO_Styleguide .guide-values ul {
+    display: flex;
+    align-items: center;
+    gap: var(--32);
+    font: var(--font-desktop-subtitle);
+    letter-spacing: var(--tracking-desktop-subtitle);
+    white-space: nowrap;
+}
+
+.SO_Styleguide .sign-row {
+    height: 302px;
+    display: flex;
+    align-items: flex-end;
+    gap: 54px;
+}
+
+.SO_Styleguide .construction-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--24);
+}
+
+.SO_Styleguide .versions {
+    display: grid;
+    grid-template-columns: 628px 1fr 1fr;
+    gap: var(--24);
+}
+
+.SO_Styleguide .wrong-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--8);
+}
+
+.SO_Styleguide .guide-palette {
+    display: grid;
+    grid-template-columns: 572fr 276fr 208fr 183fr 169fr;
+    gap: var(--8);
+}
+
+.SO_Styleguide .type-samples {
+    display: grid;
+    grid-template-columns: 410px 192px;
+    gap: 134px;
+    margin-left: 435px;
+}
+
+.SO_Styleguide .sample-headings,
+.SO_Styleguide .sample-small > div {
+    display: flex;
+    flex-direction: column;
+    gap: var(--24);
+}
+
+.SO_Styleguide .sample-small {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.SO_Styleguide .guide-grid-cards {
+    display: flex;
+    justify-content: space-between;
+    padding-top: var(--80);
+}
+
+.SO_Styleguide .grid-overlay {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: var(--24);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.SO_Styleguide .spacing-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.SO_Styleguide .graphic-row {
+    display: flex;
+    gap: var(--24);
+    height: 440px;
+}
+
+.SO_Styleguide .shape-matrix {
+    display: flex;
+    gap: var(--24);
+}
+
+.SO_Styleguide .shape-matrix .shapes {
+    display: flex;
+    gap: var(--8);
+}
+
+.SO_Styleguide .texture-samples {
+    display: flex;
+    gap: var(--24);
+    padding-top: var(--8);
+}
+
+.SO_Styleguide .interaction-head,
+.SO_Styleguide .interaction-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.SO_Styleguide .interaction-head {
+    padding-bottom: var(--16);
+    font: var(--font-desktop-caption-medium);
+    color: var(--c-alpha-neutral-900-60);
+}
+
+.SO_Styleguide .interaction-row {
+    padding-block: var(--24);
+    border-top: 1px solid var(--c-alpha-neutral-900-12);
+}

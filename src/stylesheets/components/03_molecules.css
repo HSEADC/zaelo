@@ -74,25 +74,25 @@
     }
 }
 
-:where(.O_Hero) > .M_CardNote:nth-of-type(1) {
+.O_Hero > .M_CardNote:nth-of-type(1) {
     top: 20%;
     left: 12%;
     transform: rotate(5deg);
 }
 
-:where(.O_Hero) > .M_CardNote:nth-of-type(2) {
+.O_Hero > .M_CardNote:nth-of-type(2) {
     top: 25%;
     right: 12%;
     transform: rotate(-3deg);
 }
 
-:where(.O_Hero) > .M_CardNote:nth-of-type(3) {
+.O_Hero > .M_CardNote:nth-of-type(3) {
     bottom: 25%;
     left: 12%;
     transform: rotate(-4deg);
 }
 
-:where(.O_Hero) > .M_CardNote:nth-of-type(4) {
+.O_Hero > .M_CardNote:nth-of-type(4) {
     bottom: 20%;
     right: 12%;
     transform: rotate(5deg);
@@ -557,4 +557,313 @@
     .SO_Article .C_ArticleCycle>.M_CardNote {
         zoom: 0.66;
     }
+}
+
+/* Стайлгайд */
+.SO_Styleguide .guide-copy {
+    max-width: 630px;
+    padding-top: var(--12);
+}
+
+.SO_Styleguide .guide-about .guide-copy {
+    display: flex;
+    flex-direction: column;
+    gap: var(--24);
+}
+
+.SO_Styleguide .guide-about .concept {
+    width: 519px;
+}
+
+.SO_Styleguide .sign-large {
+    width: 302px;
+    height: 302px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border-radius: var(--radius-lg);
+    background-color: var(--c-neutral-0);
+}
+
+.SO_Styleguide .sign-large img {
+    width: 180px;
+    height: 180px;
+}
+
+.SO_Styleguide .sign-row figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--12);
+    min-width: 37px;
+}
+
+.SO_Styleguide .sign-caption {
+    margin-left: 78px;
+    width: 411px;
+}
+
+.SO_Styleguide .construction-row figure {
+    display: flex;
+    flex-direction: column;
+    gap: var(--16);
+}
+
+.SO_Styleguide .construction-row figcaption {
+    color: var(--c-neutral-900);
+}
+
+.SO_Styleguide .construction-row figcaption span {
+    color: var(--c-alpha-neutral-900-60);
+    margin-right: var(--4);
+}
+
+.SO_Styleguide .versions figure {
+    display: flex;
+    flex-direction: column;
+    gap: var(--24);
+}
+
+.SO_Styleguide .wrong-row figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--8);
+}
+
+.SO_Styleguide .wrong-example {
+    width: 100%;
+    height: 208px;
+    position: relative;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    background-color: var(--c-pink-150);
+}
+
+.SO_Styleguide .wrong-example.rotated img {
+    transform: rotate(12deg);
+}
+
+.SO_Styleguide .wrong-example::after {
+    content: "";
+    position: absolute;
+    width: 112%;
+    height: 3px;
+    background-color: var(--c-pink-500);
+    transform: rotate(26deg);
+}
+
+.SO_Styleguide .wrong-row figcaption {
+    font: var(--font-desktop-caption-medium);
+}
+
+.SO_Styleguide .band {
+    height: 560px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: var(--8);
+    padding: var(--24);
+    border-radius: var(--radius-md);
+}
+
+.SO_Styleguide .band.pink {
+    padding-left: max(24px, calc((100vw - 1280px) / 2));
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    background-color: var(--c-pink-250);
+    box-shadow: var(--texture-pink-base);
+}
+
+.SO_Styleguide .band.blue {
+    background-color: var(--c-blue-150);
+    box-shadow: var(--texture-blue-row);
+}
+
+.SO_Styleguide .band.yellow {
+    background-color: var(--c-yellow-250);
+    box-shadow: var(--texture-yellow-section);
+}
+
+.SO_Styleguide .band.white {
+    background-color: var(--c-neutral-0);
+}
+
+.SO_Styleguide .band.ink {
+    color: var(--c-neutral-0);
+    background-color: var(--c-neutral-900);
+    border-radius: var(--radius-md) 0 0 var(--radius-md);
+}
+
+.SO_Styleguide .type-intro {
+    display: flex;
+    flex-direction: column;
+    gap: var(--24);
+}
+
+.SO_Styleguide .type-example {
+    display: flex;
+    align-items: baseline;
+    gap: var(--16);
+    white-space: nowrap;
+}
+
+.SO_Styleguide .grid-measure {
+    position: absolute;
+    bottom: 32px;
+    width: 1280px;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 1px;
+    background-color: var(--c-neutral-900);
+    z-index: 2;
+    text-align: center;
+    font: var(--font-desktop-micro-medium);
+}
+
+.SO_Styleguide .grid-measure span {
+    position: relative;
+    top: -20px;
+}
+
+.SO_Styleguide .grid-measure::before,
+.SO_Styleguide .grid-measure::after {
+    content: "";
+    position: absolute;
+    top: -6px;
+    height: 13px;
+    border-left: 1px solid var(--c-neutral-900);
+}
+
+.SO_Styleguide .grid-measure::before {
+    left: 0;
+}
+
+.SO_Styleguide .grid-measure::after {
+    right: 0;
+}
+
+.SO_Styleguide .spacing-row figure {
+    display: flex;
+    flex-direction: column;
+    gap: var(--12);
+}
+
+.SO_Styleguide .graphic-card {
+    position: relative;
+    overflow: hidden;
+    width: 519px;
+    height: 440px;
+    border-radius: var(--radius-md);
+    background-color: var(--c-pink-250);
+    box-shadow: var(--texture-pink-base);
+}
+
+.SO_Styleguide .graphic-card img {
+    position: absolute;
+    left: 64px;
+    top: -204px;
+    width: 735px;
+    height: 1288px;
+}
+
+.SO_Styleguide .graphic-card p {
+    position: absolute;
+    left: 40px;
+    top: 300px;
+}
+
+.SO_Styleguide .shape-matrix figure {
+    display: flex;
+    flex-direction: column;
+    gap: var(--16);
+}
+
+.SO_Styleguide .texture-row > div:first-child {
+    display: flex;
+    flex-direction: column;
+    gap: var(--12);
+}
+
+.SO_Styleguide .texture-samples figure {
+    display: flex;
+    flex-direction: column;
+    gap: var(--8);
+    width: 193px;
+}
+
+.SO_Styleguide .wrappers-copy {
+    left: 0;
+    width: 386px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--12);
+}
+
+.SO_Styleguide .wrappers-copy p {
+    max-width: 302px;
+}
+
+.SO_Styleguide .guide-wrappers .M_CardNote {
+    bottom: auto;
+    right: auto;
+}
+
+.SO_Styleguide .guide-wrappers .guide-note-yellow {
+    left: 895px;
+    top: 151px;
+    transform: rotate(5deg);
+}
+
+.SO_Styleguide .guide-wrappers .guide-note-pink {
+    left: 955px;
+    top: 303px;
+    transform: rotate(-5deg);
+}
+
+.SO_Styleguide .zigzag-figure {
+    position: relative;
+    width: 720px;
+    flex-shrink: 0;
+    padding-top: 60px;
+    align-self: flex-start;
+}
+
+.SO_Styleguide .zigzag-figure img {
+    display: block;
+    width: 720px;
+    height: 160px;
+}
+
+.SO_Styleguide .zigzag-figure figcaption {
+    margin-top: var(--12);
+}
+
+.SO_Styleguide .zigzag-copy {
+    display: flex;
+    flex-direction: column;
+    gap: var(--12);
+    width: 411px;
+}
+
+.SO_Styleguide .illustration-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: var(--12);
+    width: 384px;
+    height: 333px;
+}
+
+.SO_Styleguide .interaction-example {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--12);
+}
+
+/* В образцах hover и pressed пунктир показывает исходный размер кнопки. */
+.SO_Styleguide .interaction-example:is(.hover, .pressed) > :not(.guide-caption) {
+    pointer-events: none;
 }

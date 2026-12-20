@@ -94,13 +94,6 @@ button.A_ButtonPrimary {
     color: var(--c-neutral-900);
     font: var(--font-desktop-caption-medium);
     position: relative;
-    outline: none;
-    border: none;
-    background-color: var(--c-pink-200);
-    cursor: pointer;
-}
-
-button.A_FilterItem {
     border: 0;
     background: transparent;
     isolation: isolate;
@@ -443,4 +436,196 @@ display: block;
         padding: 12px 16px;
         font-size: 13px;
     }
+}
+
+/* Стайлгайд */
+.SO_Styleguide .guide-intro {
+    font: var(--font-desktop-lead);
+    letter-spacing: var(--tracking-desktop-lead);
+}
+
+.SO_Styleguide .guide-body {
+    font: var(--font-desktop-body-regular);
+}
+
+.SO_Styleguide .guide-muted {
+    color: var(--c-alpha-neutral-900-75);
+}
+
+.SO_Styleguide .guide-caption {
+    font: var(--font-desktop-caption-medium);
+    color: var(--c-alpha-neutral-900-60);
+}
+
+.SO_Styleguide .guide-subtitle {
+    font: var(--font-desktop-subtitle);
+    letter-spacing: var(--tracking-desktop-subtitle);
+}
+
+.SO_Styleguide .guide-h3 {
+    font: var(--font-desktop-h3);
+    line-height: 1.1;
+    letter-spacing: var(--tracking-desktop-h3);
+}
+
+.SO_Styleguide .guide-nav .A_FilterItem {
+    white-space: nowrap;
+}
+
+.SO_Styleguide .space-label {
+    position: absolute;
+    width: 248px;
+    right: 0;
+    top: 837px;
+}
+
+.SO_Styleguide .band .guide-caption {
+    color: inherit;
+}
+
+.SO_Styleguide .type-display {
+    font: var(--font-desktop-display); letter-spacing: var(--tracking-desktop-display);
+}
+
+.SO_Styleguide .type-h1 {
+    font: var(--font-desktop-h1); letter-spacing: var(--tracking-desktop-h1);
+}
+
+.SO_Styleguide .type-h2 {
+    font: var(--font-desktop-h2); letter-spacing: var(--tracking-desktop-h2);
+}
+
+.SO_Styleguide .type-h3 {
+    font: var(--font-desktop-h3); line-height: 1.1; letter-spacing: var(--tracking-desktop-h3);
+}
+
+.SO_Styleguide .type-h4 {
+    font: var(--font-desktop-h4); letter-spacing: var(--tracking-desktop-h4);
+}
+
+.SO_Styleguide .type-subtitle {
+    font: var(--font-desktop-subtitle); letter-spacing: var(--tracking-desktop-subtitle);
+}
+
+.SO_Styleguide .type-lead {
+    font: var(--font-desktop-lead); letter-spacing: var(--tracking-desktop-lead);
+}
+
+.SO_Styleguide .type-body-l {
+    font: var(--font-desktop-body-l-medium);
+}
+
+.SO_Styleguide .type-medium {
+    font: var(--font-desktop-body-medium);
+}
+
+.SO_Styleguide .type-regular {
+    font: var(--font-desktop-body-regular);
+}
+
+.SO_Styleguide .type-caption {
+    font: var(--font-desktop-caption-medium);
+}
+
+.SO_Styleguide .type-micro {
+    font: var(--font-desktop-micro-medium);
+}
+
+.SO_Styleguide .type-example small {
+    color: var(--c-alpha-neutral-900-60);
+    font: var(--font-desktop-micro-medium);
+}
+
+.SO_Styleguide .spacing-row figcaption {
+    font: var(--font-desktop-micro-medium);
+    color: var(--c-alpha-neutral-900-60);
+}
+
+.SO_Styleguide .texture-samples figcaption {
+    font: var(--font-desktop-micro-medium);
+    color: var(--c-alpha-neutral-900-60);
+}
+
+.SO_Styleguide .step-dimension,
+.SO_Styleguide .height-dimension {
+    position: absolute;
+    font: var(--font-desktop-micro-medium);
+}
+
+.SO_Styleguide .step-dimension {
+    left: 0;
+    top: 20px;
+    width: 60px;
+    text-align: center;
+    padding-bottom: var(--8);
+    border-bottom: 1px solid currentColor;
+}
+
+.SO_Styleguide .height-dimension {
+    top: 60px;
+    left: 736px;
+    white-space: nowrap;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    padding-left: var(--8);
+    border-left: 1px solid currentColor;
+}
+
+.SO_Styleguide .interaction-label {
+    font: var(--font-desktop-subtitle);
+    letter-spacing: var(--tracking-desktop-subtitle);
+}
+
+.SO_Styleguide .interaction-example > .guide-caption {
+    color: var(--c-alpha-neutral-900-75);
+}
+
+.SO_Styleguide .interaction-example .A_ButtonPrimary {
+    isolation: isolate;
+    white-space: nowrap;
+}
+
+.SO_Styleguide .interaction-example.hover .A_ButtonPrimary::before,
+.SO_Styleguide .interaction-example.hover .A_FilterItem::before {
+    inset: 0;
+}
+
+.SO_Styleguide .interaction-example.pressed .A_ButtonPrimary::before {
+    inset: 2px 7px;
+}
+
+.SO_Styleguide .interaction-example.pressed .A_FilterItem::before {
+    inset: 2px 5px;
+}
+
+.SO_Styleguide .interaction-example.hover .A_FilterItem::before,
+.SO_Styleguide .interaction-example.pressed .A_FilterItem::before {
+    background-color: var(--c-pink-250);
+}
+
+.SO_Styleguide .interaction-example.hover .A_Link {
+    opacity: .6;
+}
+
+.SO_Styleguide .interaction-example.pressed .A_Link {
+    opacity: .4;
+}
+
+.SO_Styleguide .interaction-example:is(.hover, .pressed) > :is(.A_ButtonPrimary, .A_FilterItem)::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    inset: 1px 4px;
+    border: 1px dashed var(--c-alpha-neutral-900-60);
+    border-radius: inherit;
+    pointer-events: none;
+}
+
+.SO_Styleguide .interaction-example:is(.hover, .pressed) > .A_FilterItem::after {
+    inset: 1px 3px;
+}
+
+.SO_Styleguide .interaction-example.hover > .A_ButtonPrimary::after {
+    border-color: var(--c-neutral-0);
 }

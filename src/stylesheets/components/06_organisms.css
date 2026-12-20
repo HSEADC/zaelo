@@ -51,7 +51,7 @@
         margin: 0;
     }
 
-    .O_Hero > .M_CardNote {
+    .SO_Index .O_Hero > .M_CardNote {
         position: relative;
         inset: auto;
         width: min(100%, 180px);
@@ -94,19 +94,20 @@
         border-radius 450ms ease, background-color 450ms ease, box-shadow 450ms ease;
 }
 
-.O_CardArticle:where(.is-open, .O_CardArticle--wide) > .card__body {
+.O_CardArticle.is-open > .card__body,
+.O_CardArticle.O_CardArticle--wide > .card__body {
     height: 520px;
     border-radius: var(--radius-2xl);
     background-color: var(--c-pink-350);
     box-shadow: var(--texture-pink-article-card);
 }
 
-.O_CardArticle--blue > .card__body {
+.O_CardArticle.O_CardArticle--blue > .card__body {
     background-color: var(--c-blue-150);
     box-shadow: var(--texture-blue-row);
 }
 
-.O_CardArticle--yellow > .card__body {
+.O_CardArticle.O_CardArticle--yellow > .card__body {
     background-color: var(--c-orange-200);
     box-shadow:
         inset 0 0 15px var(--c-alpha-orange-330-35),
@@ -114,7 +115,8 @@
         inset 0 0 48px var(--c-alpha-orange-320-35);
 }
 
-.O_CardArticle--yellow:where(.is-open, .O_CardArticle--wide) > .card__body {
+.O_CardArticle--yellow.is-open > .card__body,
+.O_CardArticle--yellow.O_CardArticle--wide > .card__body {
     background-color: var(--c-yellow-250);
     box-shadow: var(--texture-yellow-section);
 }
@@ -142,7 +144,8 @@
         color 450ms ease, letter-spacing 450ms ease;
 }
 
-.O_CardArticle:where(.is-open, .O_CardArticle--wide) .title {
+.O_CardArticle.is-open .title,
+.O_CardArticle.O_CardArticle--wide .title {
     bottom: 38px;
     translate: 0 0;
     color: var(--c-neutral-0);
@@ -161,7 +164,10 @@
     transition: opacity 450ms ease, visibility 450ms;
 }
 
-.O_CardArticle:where(.is-open, .O_CardArticle--wide) :is(.intro, .media) {
+.O_CardArticle.is-open .intro,
+.O_CardArticle.is-open .media,
+.O_CardArticle.O_CardArticle--wide .intro,
+.O_CardArticle.O_CardArticle--wide .media {
     visibility: visible;
     opacity: 1;
 }
@@ -219,7 +225,8 @@
         padding-right 650ms cubic-bezier(.25, 1.35, .45, 1);
 }
 
-.O_CardArticle:where(.is-open, .O_CardArticle--wide) .card__actions {
+.O_CardArticle.is-open .card__actions,
+.O_CardArticle.O_CardArticle--wide .card__actions {
     top: 44px;
     right: 600px;
     height: 34px;
@@ -331,6 +338,11 @@
 
 .O_CardFormat .media > .shape {
     inset: 0;
+}
+
+.O_CardFormat .media > .shape,
+.O_CardFormat .window > .image,
+.O_CardArticleWide .W_Media > .image {
     transition: scale 450ms ease-out;
 }
 
@@ -346,11 +358,15 @@
     background-image: url("../../images/format-yellow-shape.svg");
 }
 
-.O_CardFormat:hover .media > .shape {
+.O_CardFormat:hover .media > .shape,
+.O_CardFormat:hover .window > .image,
+.O_CardArticleWide .W_Media:hover > .image {
     scale: 1.08;
 }
 
-.O_CardFormat:active .media > .shape {
+.O_CardFormat:active .media > .shape,
+.O_CardFormat:active .window > .image,
+.O_CardArticleWide .W_Media:active > .image {
     scale: 1.04;
     transition-duration: 400ms;
 }
@@ -738,15 +754,15 @@
 
 
 .O_CardMini--blue.O_CardMini--twist .W_MediaBackground>.shape:not(:has(> img)) {
-    background-image: url("../images/habit-mini-shape-blue-twist.svg");
+    background-image: url("../../images/habit-mini-shape-blue-twist.svg");
 }
 
 .O_CardMini--yellow .W_MediaBackground>.shape:not(:has(> img)) {
-    background-image: url("../images/habit-mini-shape-yellow.svg");
+    background-image: url("../../images/habit-mini-shape-yellow.svg");
 }
 
 .O_CardMini--blue.O_CardMini--mushroom .W_MediaBackground>.shape:not(:has(> img)) {
-    background-image: url("../images/habit-mini-shape-blue-mushroom.svg");
+    background-image: url("../../images/habit-mini-shape-blue-mushroom.svg");
 }
 
 
@@ -794,6 +810,7 @@
     position: relative;
     width: 300px;
     height: 170px;
+    overflow: hidden;
 }
 
 .O_CardFormat .window>.image {
@@ -2618,4 +2635,123 @@
         grid-template-columns: 22px 48px 1fr 1fr;
         column-gap: 5px;
     }
+}
+
+/* Стайлгайд */
+.SO_Styleguide .O_Header {
+    top: var(--32);
+}
+
+.SO_Styleguide .guide-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    height: 960px;
+    border-radius: 0 0 var(--radius-2xl) var(--radius-2xl);
+    background-color: var(--c-pink-250);
+}
+
+.SO_Styleguide .guide-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: var(--texture-pink-base);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.SO_Styleguide .guide-hero h1 {
+    position: absolute;
+    left: max(24px, calc((100% - 1280px) / 2));
+    bottom: 15.833%;
+    font: var(--font-desktop-display);
+    letter-spacing: var(--tracking-desktop-display);
+    z-index: 2;
+}
+
+.SO_Styleguide .guide-about {
+    padding-block: 160px var(--80);
+    display: flex;
+    flex-direction: column;
+    gap: var(--72);
+}
+
+.SO_Styleguide .guide-logo {
+    display: flex;
+    flex-direction: column;
+    gap: 74px;
+    padding-block: var(--80);
+}
+
+.SO_Styleguide .guide-color {
+    display: flex;
+    flex-direction: column;
+    gap: 86px;
+    padding-block: var(--80);
+}
+
+.SO_Styleguide .guide-type {
+    padding-block: 160px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--72);
+}
+
+.SO_Styleguide .guide-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 46px;
+    padding-block: var(--80);
+}
+
+.SO_Styleguide .O_CardFormat {
+    position: relative;
+}
+
+.SO_Styleguide .grid-format .O_CardFormat {
+    transform: scale(1.1);
+    transform-origin: top left;
+}
+
+.SO_Styleguide .guide-graphics {
+    display: flex;
+    flex-direction: column;
+    gap: var(--72);
+    padding-block: var(--80);
+}
+
+.SO_Styleguide .guide-wrappers {
+    background-color: var(--c-blue-150);
+    box-shadow: var(--texture-blue-row);
+}
+
+.SO_Styleguide .guide-illustration {
+    display: flex;
+    gap: 135px;
+}
+
+.SO_Styleguide .guide-interactions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--72);
+    padding-block: var(--64);
+}
+
+.SO_Styleguide .mini-format .O_CardFormat {
+    transform: scale(.5);
+    transform-origin: top left;
+}
+
+.SO_Styleguide .interaction-example.hover .O_CardFormat .media > .shape {
+    scale: 1.08;
+}
+
+.SO_Styleguide .interaction-example.pressed .O_CardFormat .media > .shape {
+    scale: 1.04;
+}
+
+.SO_Styleguide .interaction-example.hover .O_CardFormat .media,
+.SO_Styleguide .interaction-example.pressed .O_CardFormat .media {
+    outline: dashed 1px var(--c-alpha-neutral-900-60);
 }

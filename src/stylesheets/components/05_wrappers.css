@@ -29,13 +29,15 @@
     background-color: var(--c-pink-150);
 }
 
-.W_MediaBackground--blue,
-:where(.O_CardArticle--blue, .O_CardFormat--blue) .W_MediaBackground {
+.W_MediaBackground.W_MediaBackground--blue,
+.O_CardArticle--blue .W_MediaBackground,
+.O_CardFormat--blue .W_MediaBackground {
     background-color: var(--c-blue-75);
 }
 
-.W_MediaBackground--yellow,
-:where(.O_CardArticle--yellow, .O_CardFormat--yellow) .W_MediaBackground {
+.W_MediaBackground.W_MediaBackground--yellow,
+.O_CardArticle--yellow .W_MediaBackground,
+.O_CardFormat--yellow .W_MediaBackground {
     background-color: var(--c-orange-100);
 }
 
@@ -50,13 +52,13 @@
     background-image: url("../../images/article-shape.svg");
 }
 
-.W_MediaBackground--blue > .shape:not(:has(> img)),
-:where(.O_CardArticle--blue) .W_MediaBackground > .shape:not(:has(> img)) {
+.W_MediaBackground.W_MediaBackground--blue > .shape:not(:has(> img)),
+.O_CardArticle--blue .W_MediaBackground > .shape:not(:has(> img)) {
     background-image: url("../../images/media-blue-shape.svg");
 }
 
-.W_MediaBackground--yellow > .shape:not(:has(> img)),
-:where(.O_CardArticle--yellow) .W_MediaBackground > .shape:not(:has(> img)) {
+.W_MediaBackground.W_MediaBackground--yellow > .shape:not(:has(> img)),
+.O_CardArticle--yellow .W_MediaBackground > .shape:not(:has(> img)) {
     background-image: url("../../images/media-yellow-shape.svg");
 }
 
@@ -149,7 +151,7 @@
 }
 
 .O_CardArticleWide .W_MediaBackground>.shape:not(:has(> img)) {
-    background-image: url("../images/habit-wide-shape.svg");
+    background-image: url("../../images/habit-wide-shape.svg");
 }
 
 .O_CardArticleWide .W_Media>.image {
@@ -178,7 +180,7 @@
 }
 
 .O_CardMini--pink .W_MediaBackground>.shape:not(:has(> img)) {
-    background-image: url("../images/habit-mini-shape-pink.svg");
+    background-image: url("../../images/habit-mini-shape-pink.svg");
 }
 
 .SO_About .M_CardNote>.W_NotePaper,
@@ -283,4 +285,148 @@
         height: auto;
         aspect-ratio: 520 / 457;
     }
+}
+
+/* Стайлгайд */
+.SO_Styleguide .guide-inner {
+    width: 1280px;
+    margin-inline: auto;
+}
+
+.SO_Styleguide .guide-lead {
+    display: grid;
+    grid-template-columns: 411px 1fr;
+    align-items: start;
+    gap: var(--24);
+}
+
+.SO_Styleguide .guide-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--32);
+}
+
+.SO_Styleguide .guide-hero-area {
+    position: relative;
+}
+
+.SO_Styleguide .guide-values {
+    align-items: center;
+}
+
+.SO_Styleguide .logo-clearspace {
+    position: relative;
+    height: 949px;
+}
+
+.SO_Styleguide .construction-stage {
+    height: 220px;
+    display: grid;
+    place-items: center;
+}
+
+.SO_Styleguide .construction-stage img {
+    max-width: 100%;
+    max-height: 220px;
+    object-fit: contain;
+}
+
+.SO_Styleguide .construction-row figure:last-child .construction-stage img {
+    width: 241px;
+}
+
+.SO_Styleguide .versions figure > div {
+    height: 412px;
+    display: grid;
+    place-items: center;
+}
+
+.SO_Styleguide .version-desktop img {
+    width: 535px;
+}
+
+.SO_Styleguide .version-mobile img {
+    width: 164px;
+}
+
+.SO_Styleguide .version-sign img {
+    width: 180px;
+}
+
+.SO_Styleguide .wrong-group {
+    gap: var(--24);
+}
+
+.SO_Styleguide .guide-grid-demo {
+    height: 708px;
+    position: relative;
+    background-color: var(--c-neutral-0);
+}
+
+.SO_Styleguide .grid-format {
+    width: 410.67px;
+    height: 550px;
+}
+
+.SO_Styleguide .guide-spacing {
+    margin-top: 26px;
+}
+
+.SO_Styleguide .graphics-intro {
+    gap: var(--48);
+}
+
+.SO_Styleguide .texture-row {
+    display: grid;
+    grid-template-columns: 302px 845px;
+    gap: 133px;
+}
+
+.SO_Styleguide .wrappers-stage {
+    height: 948px;
+    position: relative;
+}
+
+.SO_Styleguide .wrappers-copy,
+.SO_Styleguide .wrappers-card {
+    position: absolute;
+    top: 70px;
+}
+
+.SO_Styleguide .wrappers-card {
+    left: 435px;
+}
+
+.SO_Styleguide .zigzag-row {
+    position: absolute;
+    top: 618px;
+    display: flex;
+    align-items: center;
+    gap: 149px;
+    width: 1280px;
+    height: 260px;
+}
+
+.SO_Styleguide .illustration-stage {
+    width: 706px;
+    height: 640px;
+    padding: 80px;
+    flex-shrink: 0;
+    border-radius: 0 var(--radius-2xl) var(--radius-2xl) 0;
+    background-color: var(--c-pink-350);
+    box-shadow: var(--texture-pink-article-card);
+}
+
+.SO_Styleguide .illustration-stage .W_Media {
+    width: 546px;
+    height: 480px;
+}
+
+.SO_Styleguide .illustration-stage .W_MediaBackground > .shape {
+    inset: 16px;
+}
+
+.SO_Styleguide .mini-format {
+    width: 186px;
+    height: 250px;
 }

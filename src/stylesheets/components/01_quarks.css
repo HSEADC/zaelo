@@ -123,3 +123,107 @@ input[type="radio"]:checked + .Q_Radio::before {
         height: clamp(15px, 1.4vw, 20px);
     }
 }
+
+/* Стайлгайд */
+.SO_Styleguide .guide-hero > .form-large,
+.SO_Styleguide .guide-hero > .form-small {
+    position: absolute;
+    height: auto;
+    pointer-events: none;
+}
+
+.SO_Styleguide .guide-hero > .form-large {
+    width: 145.194%;
+    left: -12.56%;
+    top: -18.15%;
+    transform: rotate(12deg);
+}
+
+.SO_Styleguide .guide-hero > .form-small {
+    width: 45.5%;
+    left: -49.84%;
+    top: -90.3%;
+    transform: rotate(-160deg);
+}
+
+.SO_Styleguide .logo-full {
+    position: absolute;
+    top: 123px;
+    left: 124px;
+    width: 1032px;
+    height: 702px;
+    object-fit: contain;
+}
+
+.SO_Styleguide .logo-clearspace :is(.space-top, .space-bottom, .space-left, .space-right) {
+    position: absolute;
+    background-color: var(--c-blue-150);
+    opacity: .35;
+}
+
+.SO_Styleguide .space-top,
+.SO_Styleguide .space-bottom {
+    width: 100%;
+    height: 124px;
+}
+
+.SO_Styleguide .space-left,
+.SO_Styleguide .space-right {
+    width: 124px;
+    height: 100%;
+}
+
+.SO_Styleguide .space-top {
+    top: 0;
+}
+
+.SO_Styleguide .space-bottom {
+    bottom: 0;
+}
+
+.SO_Styleguide .space-left {
+    left: 0;
+}
+
+.SO_Styleguide .space-right {
+    right: 0;
+}
+
+.SO_Styleguide .space-yellow-h,
+.SO_Styleguide .space-yellow-v {
+    position: absolute;
+    background-color: var(--c-yellow-250);
+    opacity: .35;
+}
+
+.SO_Styleguide .space-yellow-h {
+    width: 248px;
+    height: 123px;
+    right: 0;
+    bottom: 124px;
+}
+
+.SO_Styleguide .space-yellow-v {
+    width: 124px;
+    height: 124px;
+    right: 124px;
+    bottom: 247px;
+    border-bottom: dashed 3px var(--c-neutral-900);
+}
+
+.SO_Styleguide .grid-overlay span {
+    background-color: var(--c-blue-150);
+    opacity: .35;
+}
+
+.SO_Styleguide .spacing-row figure > span {
+    display: block;
+    height: 64px;
+    background-color: var(--c-pink-450);
+}
+
+.SO_Styleguide .shape-matrix img {
+    width: 128px;
+    height: 112px;
+    object-fit: contain;
+}
