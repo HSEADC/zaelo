@@ -162,9 +162,30 @@
     translate: -50% 50px;
 }
 
+.O_CardArticleWide .W_Media {
+    flex: none;
+    width: 430px;
+    height: 376px;
+    border-radius: var(--radius-xl);
+}
 
+.O_CardArticleWide .W_MediaBackground>.shape {
+    inset: var(--16);
+    transition: scale 450ms ease-out,
+        rotate 450ms ease-out;
+}
+.O_CardArticleWide:hover .W_MediaBackground>.shape{
+    scale: 1.05;
+    rotate: -2deg;
+}
+.O_CardArticleWide .W_MediaBackground>.shape:not(:has(> img)) {
+    background-image: url("../images/habit-wide-shape.svg");
+}
 
-
+.O_CardArticleWide .W_Media>.image {
+    object-fit: contain;
+    object-position: left top;
+}
 
 
 .O_CardMini .W_MediaBackground {
@@ -176,8 +197,13 @@
 
 .O_CardMini .W_MediaBackground>.shape {
     inset: var(--12);
+    transition: scale 450ms ease-out,
+                rotate 450ms ease-out;
 }
-
+.O_CardMini:hover .W_MediaBackground>.shape{
+    scale: 1.05;
+    rotate: -2deg;
+}
 .O_CardMini--blue .W_MediaBackground {
     background-color: var(--c-blue-75);
 }

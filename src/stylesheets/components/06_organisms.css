@@ -538,6 +538,8 @@
     overflow: hidden;
     border-radius: var(--radius-2xl);
     color: var(--c-neutral-900);
+    background-color: transparent;
+    box-shadow: none;
 }
 
 .O_CardTestPromo--pink {
@@ -568,6 +570,7 @@
     background-repeat: no-repeat;
     background-size: 100% 100%;
     pointer-events: none;
+    transition: scale 450ms ease-out;
 }
 
 .O_CardTestPromo--pink>.shape {
@@ -582,6 +585,11 @@
     aspect-ratio: 411 / 500;
     background-image: url("../images/test-shape-yellow.svg");
 }
+
+.O_CardTestPromo:hover .shape {
+    scale: 1.1;
+}
+
 
 .O_CardTestPromo>.head {
     display: flex;
@@ -617,12 +625,59 @@
     font: var(--font-desktop-body-regular);
 }
 
+.O_CardArticleWide {
+    display: flex;
+    justify-content: space-between;
+    width: 1280px;
+    height: 424px;
+    padding: 24px 24px 24px 40px;
+    border-radius: var(--radius-2xl);
+    background-color: var(--c-pink-350);
+    box-shadow: var(--texture-pink-article-card);
+    color: var(--c-neutral-900);
+}
+.O_CardArticleWide:hover{
+    
+}
+.O_CardArticleWide>.text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 640px;
+    padding-block: var(--16);
+}
+
+.O_CardArticleWide .header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--16);
+}
+
+.O_CardArticleWide .chips {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--4);
+}
+
+.O_CardArticleWide .lead {
+    font: var(--font-desktop-body-medium);
+    line-height: 1.25;
+}
+
+.O_CardArticleWide .bottom {
+    display: flex;
+    flex-direction: column;
+    gap: var(--24);
+}
 
 
 
-
-
-
+.O_CardArticleWide .title {
+    font: var(--font-desktop-h1);
+    letter-spacing: var(--tracking-desktop-h1);
+    color: var(--c-neutral-0);
+}
 
 
 
@@ -759,6 +814,11 @@
     max-width: none;
     translate: -50% -50%;
     rotate: calc(-1 * var(--tilt, 0deg));
+        transition: scale 450ms ease-out;
+}
+
+.O_CardFormat:hover .window>.image {
+    scale: 1.03;
 }
 
 .SO_Mechanisms .O_CardFormat {

@@ -4,7 +4,8 @@
     transition: all 200ms ease-out;
 }
 
-.Q_HeaderLogo:hover {
+.Q_HeaderLogo:hover,
+.O_Header:has(.C_Nav:hover) .Q_HeaderLogo {
     transform: scale(1.1);
 }
 
