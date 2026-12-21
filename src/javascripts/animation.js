@@ -5,8 +5,6 @@ for (const link of checklistLinks) {
     link.href = checklistImage;
 }
 
-// AI: Codex
-
 for (const section of document.querySelectorAll('.O_Articles')) {
     const collection = section.querySelector('.C_HabitCards');
     const filters = section.querySelectorAll('.C_FilterBar .A_FilterItem');

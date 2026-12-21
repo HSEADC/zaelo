@@ -379,88 +379,6 @@ display: block;
     padding: 14px 18px 14px 36px;
 }
 
-
-@media (max-width: 1359px) {
-    .SO_Index .O_Articles .A_FilterItem,
-    .SO_Habits .A_FilterItem {
-        padding: clamp(7px, 0.7vw, 9px) clamp(12px, 1.4vw, 19px);
-    }
-
-    .O_CardArticle .A_Chip,
-    .O_CardMini .A_Chip {
-        padding: clamp(5px, 0.6vw, 8px) clamp(8px, 0.9vw, 12px);
-    }
-
-    .O_CardArticle .Q_Badge,
-    .O_CardMini .Q_Badge {
-        padding: clamp(3px, 0.35vw, 4px) clamp(8px, 0.9vw, 12px);
-    }
-
-    .O_CardArticle .card__actions .A_Link,
-    .O_CardMini .card__actions .A_Link {
-        white-space: nowrap;
-    }
-
-    .SO_Index .A_SectionTitle {
-        text-align: center;
-    }
-
-    .SO_Index .A_TestOption {
-        width: 100%;
-        height: auto;
-        min-height: 64px;
-        padding: var(--12) var(--16);
-    }
-
-    .SO_Page .O_CardTestPromo .A_Chip {
-        padding: clamp(5px, 0.85vw, 8px) clamp(8px, 1.2vw, 12px);
-    }
-
-    .SO_Page .O_TestPromo>.A_ButtonPrimary {
-        flex: none;
-    }
-}
-
-@media (max-width: 767px) {
-    .SO_Index .A_TestOption {
-        min-height: 56px;
-        gap: var(--8);
-        padding: var(--12);
-    }
-
-    .SO_Index .A_TestOption .Q_Radio {
-        flex-shrink: 0;
-    }
-
-    .A_HeaderLogo {
-        flex: none;
-        width: 36px;
-        height: 36px;
-    }
-
-    .SO_Page .O_CardTestPromo .A_Chip {
-        padding: 8px 12px;
-    }
-
-    .A_Caption {
-        margin-top: 24px;
-    }
-    .M_SubscribeForm>.A_InputEmail {
-        flex: 1 1 auto!important;
-        width: auto;
-        min-width: 0;
-        padding-inline: 16px;
-    }
-}
-
-@media (max-width: 359px) {
-
-    .SO_Article .O_ArticleChecklist .pocket>.A_ButtonPrimary {
-        padding: 12px 16px;
-    }
-}
-
-/* Стайлгайд */
 .SO_Styleguide .guide-intro {
     font: var(--font-lead);
     letter-spacing: var(--tracking-desktop-lead);
@@ -505,31 +423,39 @@ display: block;
 }
 
 .SO_Styleguide .type-display {
-    font: var(--font-desktop-display); letter-spacing: var(--tracking-desktop-display);
+    font: var(--font-desktop-display);
+    letter-spacing: var(--tracking-desktop-display);
 }
 
 .SO_Styleguide .type-h1 {
-    font: var(--font-desktop-h1); letter-spacing: var(--tracking-desktop-h1);
+    font: var(--font-desktop-h1);
+    letter-spacing: var(--tracking-desktop-h1);
 }
 
 .SO_Styleguide .type-h2 {
-    font: var(--font-desktop-h2); letter-spacing: var(--tracking-desktop-h2);
+    font: var(--font-desktop-h2);
+    letter-spacing: var(--tracking-desktop-h2);
 }
 
 .SO_Styleguide .type-h3 {
-    font: var(--font-desktop-h3); line-height: 1.1; letter-spacing: var(--tracking-desktop-h3);
+    font: var(--font-desktop-h3);
+    line-height: 1.1;
+    letter-spacing: var(--tracking-desktop-h3);
 }
 
 .SO_Styleguide .type-h4 {
-    font: var(--font-desktop-h4); letter-spacing: var(--tracking-desktop-h4);
+    font: var(--font-desktop-h4);
+    letter-spacing: var(--tracking-desktop-h4);
 }
 
 .SO_Styleguide .type-subtitle {
-    font: var(--font-desktop-subtitle); letter-spacing: var(--tracking-desktop-subtitle);
+    font: var(--font-desktop-subtitle);
+    letter-spacing: var(--tracking-desktop-subtitle);
 }
 
 .SO_Styleguide .type-lead {
-    font: var(--font-desktop-lead); letter-spacing: var(--tracking-desktop-lead);
+    font: var(--font-desktop-lead);
+    letter-spacing: var(--tracking-desktop-lead);
 }
 
 .SO_Styleguide .type-body-l {
@@ -598,7 +524,7 @@ display: block;
     letter-spacing: var(--tracking-desktop-subtitle);
 }
 
-.SO_Styleguide .interaction-example > .guide-caption {
+.SO_Styleguide .interaction-example>.guide-caption {
     color: var(--c-alpha-neutral-900-75);
 }
 
@@ -633,7 +559,7 @@ display: block;
     opacity: .4;
 }
 
-.SO_Styleguide .interaction-example:is(.hover, .pressed) > :is(.A_ButtonPrimary, .A_FilterItem)::after {
+.SO_Styleguide .interaction-example:is(.hover, .pressed)> :is(.A_ButtonPrimary, .A_FilterItem)::after {
     content: "";
     position: absolute;
     z-index: 1;
@@ -643,16 +569,53 @@ display: block;
     pointer-events: none;
 }
 
-.SO_Styleguide .interaction-example:is(.hover, .pressed) > .A_FilterItem::after {
+.SO_Styleguide .interaction-example:is(.hover, .pressed)>.A_FilterItem::after {
     inset: 1px 3px;
 }
 
-.SO_Styleguide .interaction-example.hover > .A_ButtonPrimary::after {
+.SO_Styleguide .interaction-example.hover>.A_ButtonPrimary::after {
     border-color: var(--c-neutral-0);
 }
 
 @media (max-width: 1359px) {
+    .SO_Index .O_Articles .A_FilterItem,
+    .SO_Habits .A_FilterItem {
+        padding: clamp(7px, 0.7vw, 9px) clamp(12px, 1.4vw, 19px);
+    }
 
+    .O_CardArticle .A_Chip,
+    .O_CardMini .A_Chip {
+        padding: clamp(5px, 0.6vw, 8px) clamp(8px, 0.9vw, 12px);
+    }
+
+    .O_CardArticle .Q_Badge,
+    .O_CardMini .Q_Badge {
+        padding: clamp(3px, 0.35vw, 4px) clamp(8px, 0.9vw, 12px);
+    }
+
+    .O_CardArticle .card__actions .A_Link,
+    .O_CardMini .card__actions .A_Link {
+        white-space: nowrap;
+    }
+
+    .SO_Index .A_SectionTitle {
+        text-align: center;
+    }
+
+    .SO_Index .A_TestOption {
+        width: 100%;
+        height: auto;
+        min-height: 64px;
+        padding: var(--12) var(--16);
+    }
+
+    .SO_Page .O_CardTestPromo .A_Chip {
+        padding: clamp(5px, 0.85vw, 8px) clamp(8px, 1.2vw, 12px);
+    }
+
+    .SO_Page .O_TestPromo>.A_ButtonPrimary {
+        flex: none;
+    }
     .SO_Styleguide .guide-nav .A_FilterItem {
         padding: clamp(7px, 0.7vw, 9px) clamp(12px, 1.4vw, 19px);
     }
@@ -670,8 +633,42 @@ display: block;
 }
 
 @media (max-width: 767px) {
+    .SO_Index .A_TestOption {
+        min-height: 56px;
+        gap: var(--8);
+        padding: var(--12);
+    }
 
+    .SO_Index .A_TestOption .Q_Radio {
+        flex-shrink: 0;
+    }
+
+    .A_HeaderLogo {
+        flex: none;
+        width: 36px;
+        height: 36px;
+    }
+
+    .SO_Page .O_CardTestPromo .A_Chip {
+        padding: 8px 12px;
+    }
+
+    .A_Caption {
+        margin-top: 24px;
+    }
+    .M_SubscribeForm>.A_InputEmail {
+        flex: 1 1 auto!important;
+        width: auto;
+        min-width: 0;
+        padding-inline: 16px;
+    }
     .SO_Styleguide .graphic-card .A_SectionTitle {
         font-size: clamp(28px, 7vw, 40px);
+    }
+}
+
+@media (max-width: 359px) {
+    .SO_Article .O_ArticleChecklist .pocket>.A_ButtonPrimary {
+        padding: 12px 16px;
     }
 }
