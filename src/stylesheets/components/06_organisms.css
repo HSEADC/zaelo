@@ -1723,10 +1723,11 @@
     .SO_Mechanisms .C_MechanismCards > .O_CardFormat {
         flex: 0 0 min(372px, calc((100% - 8px) / 2));
         height: auto;
+        padding: 28px var(--16);
     }
 
     .SO_Mechanisms .O_CardFormat::after {
-        inset: calc(69px + (100cqw - 72px) * 0.5667) 0 auto;
+        inset: calc(69px + (100cqw - 40px) * 0.5667) 0 auto;
     }
 
     .SO_Mechanisms .O_CardFormat>.paper {
@@ -1734,7 +1735,7 @@
         inset: auto;
         gap: 26px;
         height: auto;
-        margin: 28px 16px;
+        margin: 0;
         padding: 18px 20px 24px;
     }
 
@@ -2387,7 +2388,7 @@
     .SO_About .O_AboutHero {
         gap: 14px;
         padding: 104px 20px 24px;
-        border-radius: var(--radius-xl);
+        border-radius: 0 0 var(--radius-xl) var(--radius-xl);
     }
 
     .SO_About .O_AboutHero>.photo-band {

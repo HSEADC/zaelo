@@ -100,7 +100,30 @@ button.A_ButtonPrimary {
     cursor: pointer;
 }
 
+.A_FilterItem::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 1px 3px;
+    border-radius: inherit;
+    background-color: var(--c-pink-200);
+    pointer-events: none;
+    transition: inset 300ms ease-in-out, background-color 300ms ease-in-out;
+}
 
+.A_FilterItem:hover::before {
+    inset: 0;
+    background-color: var(--c-pink-250);
+}
+
+.A_FilterItem:active::before {
+    inset: 2px 5px;
+}
+
+.A_FilterItem:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
 
 .A_FilterItem:hover {
     opacity: 0.7;
@@ -680,8 +703,9 @@ display: block;
     }
 
     .SO_Styleguide .space-label {
-        top: 88%;
-        width: 26%;
+        top: calc(100% + 8px);
+        width: 100%;
+        text-align: right;
     }
 
     .SO_Styleguide .height-dimension {
@@ -692,11 +716,8 @@ display: block;
 
 @media (max-width: 767px) {
     .SO_Styleguide .space-label {
-        top: auto;
-        bottom: 0;
-        width: 48%;
-        font-size: 11px;
-        line-height: 1.1;
+        font-size: 12px;
+        line-height: 1.2;
     }
 
     .SO_Styleguide .graphic-card .A_SectionTitle {

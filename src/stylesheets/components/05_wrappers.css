@@ -532,15 +532,18 @@
     .SO_Styleguide .logo-clearspace {
         height: auto;
         aspect-ratio: 1280 / 949;
+        margin-bottom: 40px;
     }
 
     .SO_Styleguide .versions figure > div {
         height: clamp(200px, 30vw, 412px);
+        grid-template: minmax(0, 1fr) / minmax(0, 1fr);
     }
 
     .SO_Styleguide .versions img {
         max-width: 100%;
         max-height: 100%;
+        object-fit: contain;
     }
 
     .SO_Styleguide .guide-grid-demo {
@@ -630,8 +633,28 @@
         max-height: 140px;
     }
 
+    .SO_Styleguide .versions figure {
+        min-width: 0;
+        gap: var(--12);
+    }
+
     .SO_Styleguide .versions figure > div {
-        height: 220px;
+        height: clamp(140px, 45vw, 220px);
+    }
+
+    .SO_Styleguide .version-desktop img {
+        width: min(80%, 300px);
+    }
+
+    .SO_Styleguide .version-mobile img {
+        width: min(65%, 120px);
+        max-height: 80%;
+        object-fit: contain;
+    }
+
+    .SO_Styleguide .version-sign img {
+        width: min(65%, 120px);
+        height: auto;
     }
 
     .SO_Styleguide .guide-grid-demo {

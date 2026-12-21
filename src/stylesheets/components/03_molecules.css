@@ -974,6 +974,10 @@
     gap: var(--12);
 }
 
+.SO_Styleguide .interaction-example .interaction-state {
+    display: none;
+}
+
 /* В образцах hover и pressed пунктир показывает исходный размер кнопки. */
 .SO_Styleguide .interaction-example:is(.hover, .pressed) > :not(.guide-caption) {
     pointer-events: none;
@@ -1027,8 +1031,7 @@
 
     .SO_Styleguide .graphic-card {
         width: 100%;
-        height: auto;
-        aspect-ratio: 519 / 440;
+        height: 100%;
     }
 
     .SO_Styleguide .graphic-card img {
@@ -1045,12 +1048,14 @@
     }
 
     .SO_Styleguide .texture-samples figure {
-        width: min(100%, 193px);
+        width: 100%;
+        min-width: 0;
     }
 
     .SO_Styleguide .texture-samples img {
         width: 100%;
-        height: auto;
+        aspect-ratio: 193 / 174;
+        object-fit: contain;
     }
 
     .SO_Styleguide .wrappers-copy {
@@ -1110,5 +1115,18 @@
 
     .SO_Styleguide .guide-wrappers .M_CardNote .caption::after {
         margin-inline: -20px;
+    }
+}
+
+@media (max-width: 1359px) {
+    .SO_Styleguide .interaction-example .interaction-state {
+        display: block;
+        pointer-events: none;
+    }
+}
+
+@media (max-width: 767px) {
+    .SO_Styleguide .sign-caption {
+        width: 100%;
     }
 }
