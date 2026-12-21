@@ -10,7 +10,7 @@ const outDir = path.resolve(__dirname, 'docs')
 const pages = {
   main: {
     file: 'index.html',
-    chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js']
+    chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js', '/javascripts/subscribe.js']
   },
   test: {
     file: 'pages/tests.html',
@@ -30,14 +30,10 @@ const pages = {
   },
   styleguide: {
     file: 'pages/styleguide.html',
-    chunks: ['/javascripts/allStyle.js']
+    chunks: ['/javascripts/allStyle.js', '/javascripts/styleguide.js', '/javascripts/subscribe.js']
   },
   'zalipau-v-telefone': {
     file: 'pages/habits/zalipau-v-telefone.html',
-    chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js']
-  },
-  'why-are-you-glued-to-the-phone': {
-    file: 'pages/mechanisms/why-are-you-glued-to-the-phone.html',
     chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js']
   },
 }
