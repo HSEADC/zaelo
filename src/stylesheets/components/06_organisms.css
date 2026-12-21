@@ -600,16 +600,16 @@
 }
 
 .O_CardTestPromo--pink>.shape {
-    background-image: url("../images/test-shape-pink.svg");
+    background-image: url("../../images/test-shape-pink.svg");
 }
 
 .O_CardTestPromo--blue>.shape {
-    background-image: url("../images/test-shape-blue.svg");
+    background-image: url("../../images/test-shape-blue.svg");
 }
 
 .O_CardTestPromo--yellow>.shape {
     aspect-ratio: 411 / 500;
-    background-image: url("../images/test-shape-yellow.svg");
+    background-image: url("../../images/test-shape-yellow.svg");
 }
 
 .O_CardTestPromo:hover .shape {
@@ -708,6 +708,7 @@
 .O_CardMini {
     display: flex;
     justify-content: space-between;
+    gap: var(--16);
     width: 628px;
     height: 300px;
     padding: 24px 24px 24px 32px;
@@ -892,7 +893,7 @@
     position: absolute;
     z-index: -1;
     inset: 0;
-    background: url("../images/about-hero-bg.svg") center / 100% 100% no-repeat;
+    background: url("../../images/about-hero-bg.svg") center / 100% 100% no-repeat;
     pointer-events: none;
 }
 
@@ -1025,15 +1026,15 @@
 }
 
 .O_AboutManifesto .mark--blue {
-    background-image: url("../images/mark-texture-blue.svg");
+    background-image: url("../../images/mark-texture-blue.svg");
 }
 
 .O_AboutManifesto .mark--pink {
-    background-image: url("../images/mark-texture-pink.svg");
+    background-image: url("../../images/mark-texture-pink.svg");
 }
 
 .O_AboutManifesto .mark--yellow {
-    background-image: url("../images/mark-texture-yellow.svg");
+    background-image: url("../../images/mark-texture-yellow.svg");
 }
 
 .O_AboutResearch>.title {
@@ -1308,7 +1309,7 @@
 }
 
 .O_CardState--pink>.shape {
-    background-image: url("../images/catch-pink-shape.svg");
+    background-image: url("../../images/catch-pink-shape.svg");
 }
 
 .O_CardState--blue {
@@ -1317,7 +1318,7 @@
 }
 
 .O_CardState--blue>.shape {
-    background-image: url("../images/catch-blue-shape.svg");
+    background-image: url("../../images/catch-blue-shape.svg");
 }
 
 .O_CardState--yellow {
@@ -1326,7 +1327,7 @@
 }
 
 .O_CardState--yellow>.shape {
-    background-image: url("../images/catch-yellow-shape.svg");
+    background-image: url("../../images/catch-yellow-shape.svg");
 }
 
 .O_CardState>.title {
@@ -1695,7 +1696,6 @@
         flex: 1 1 auto;
         width: auto;
         min-width: 0;
-        padding-right: var(--12);
     }
 
 
@@ -1712,9 +1712,10 @@
     }
 
     .SO_Mechanisms .C_MechanismCards > .O_CardFormat {
-        flex: 0 0 min(372px, calc((100% - 8px) / 2));
+        flex: 0 0 min(372px, calc((100% - var(--32)) / 2));
         height: auto;
         padding: 28px var(--16);
+        translate: none;
     }
 
     .SO_Mechanisms .O_CardFormat::after {

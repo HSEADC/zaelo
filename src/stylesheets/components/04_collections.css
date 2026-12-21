@@ -175,8 +175,7 @@
     align-content: flex-start;
     width: 1280px;
     padding-block: 6.34px;
-    column-gap: var(--8);
-    row-gap: var(--16);
+    gap: var(--48);
 }
 
 .C_MechanismCards>.O_CardFormat:nth-child(1) {
@@ -326,8 +325,7 @@
     .SO_Mechanisms .C_MechanismCards {
         width: 100%;
         padding: 0 var(--16);
-        column-gap: var(--8);
-        row-gap: var(--16);
+        gap: var(--32);
     }
 
     .SO_About .C_Stats {
@@ -420,7 +418,7 @@
         flex-direction: column;
         flex-wrap: nowrap;
         align-items: center;
-        gap: var(--4);
+        gap: var(--24);
         padding-inline: var(--24);
     }
     .O_Footer .C_Team{

@@ -299,19 +299,19 @@
 .M_Stat--blue .strand>.fill {
     --strand-w: 79.415%;
     --strand-ratio: 826 / 60;
-    background-image: url("../images/strand-blue.svg");
+    background-image: url("../../images/strand-blue.svg");
 }
 
 .M_Stat--pink .strand>.fill {
     --strand-w: 60.084%;
     --strand-ratio: 625 / 60;
-    background-image: url("../images/strand-pink.svg");
+    background-image: url("../../images/strand-pink.svg");
 }
 
 .M_Stat--yellow .strand>.fill {
     --strand-w: 71.577%;
     --strand-ratio: 744 / 60;
-    background-image: url("../images/strand-yellow.svg");
+    background-image: url("../../images/strand-yellow.svg");
 }
 .M_Member:nth-child(2){
     margin-top: 80px;

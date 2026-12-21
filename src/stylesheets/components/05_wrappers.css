@@ -178,7 +178,7 @@
     rotate: -2deg;
 }
 .O_CardArticleWide .W_MediaBackground>.shape:not(:has(> img)) {
-    background-image: url("../images/habit-wide-shape.svg");
+    background-image: url("../../images/habit-wide-shape.svg");
 }
 
 .O_CardArticleWide .W_Media>.image {
@@ -243,7 +243,7 @@
 }
 
 .O_ArticleCover .W_MediaBackground {
-    background: url("../images/cover-media-bg.svg") center / 100% 100% no-repeat;
+    background: url("../../images/cover-media-bg.svg") center / 100% 100% no-repeat;
 }
 
 .SO_Article .C_ArticleCycle>.M_CardNote>.W_NotePaper {
