@@ -496,6 +496,8 @@
     overflow: hidden;
     border-radius: var(--radius-2xl);
     color: var(--c-neutral-900);
+    background-color: transparent;
+    box-shadow: none;
 }
 
 .O_CardTestPromo--pink {
@@ -526,6 +528,7 @@
     background-repeat: no-repeat;
     background-size: 100% 100%;
     pointer-events: none;
+    transition: scale 450ms ease-out;
 }
 
 .O_CardTestPromo--pink>.shape {
@@ -540,6 +543,11 @@
     aspect-ratio: 411 / 500;
     background-image: url("../images/test-shape-yellow.svg");
 }
+
+.O_CardTestPromo:hover .shape {
+    scale: 1.1;
+}
+
 
 .O_CardTestPromo>.head {
     display: flex;
@@ -586,7 +594,9 @@
     box-shadow: var(--texture-pink-article-card);
     color: var(--c-neutral-900);
 }
-
+.O_CardArticleWide:hover{
+    
+}
 .O_CardArticleWide>.text {
     display: flex;
     flex-direction: column;
@@ -760,6 +770,11 @@
     max-width: none;
     translate: -50% -50%;
     rotate: calc(-1 * var(--tilt, 0deg));
+        transition: scale 450ms ease-out;
+}
+
+.O_CardFormat:hover .window>.image {
+    scale: 1.03;
 }
 
 .SO_Mechanisms .O_CardFormat {
