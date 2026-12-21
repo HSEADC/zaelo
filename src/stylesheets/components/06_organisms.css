@@ -1671,8 +1671,6 @@
     outline: dashed 1px var(--c-alpha-neutral-900-60);
 }
 
-
-
 @media (max-width: 1359px) {
     .SO_Index .O_Section {
         padding-inline: clamp(24px, 4vw, 64px);
