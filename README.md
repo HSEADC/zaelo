@@ -1,8 +1,8 @@
 # ЗАЕЛО
 ![медиа о привычках, которыми мы снимаем напряжение](src/images/banner.jpg)
 
-[сайт ↗](https://адрес)<br>
-[фигма ↗](https://адрес)
+[сайт ↗](https://hseadc.github.io/zaelo/)<br>
+[фигма ↗](https://www.figma.com/design/QlbQbrlnP9je2c0IqP4Xa9/ст-2М-%7C-медиа-проект?node-id=129-5605&t=TcfTvT9gbDTEYoBc-1)
 
 ### команда
 
