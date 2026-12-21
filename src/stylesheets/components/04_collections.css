@@ -40,7 +40,7 @@
 
 .C_FooterColumn > .title {
     color: var(--c-alpha-neutral-900-60);
-    font: var(--font-desktop-caption-medium);
+    font: var(--font-caption-medium);
 }
 
 .C_FooterColumn > .list {
@@ -62,7 +62,7 @@
 .C_HabitCards .empty-message {
     padding: var(--48) 0;
     text-align: center;
-    font: var(--font-desktop-body-l-medium);
+    font: var(--font-body-l-medium);
     color: var(--c-alpha-neutral-900-60);
 }
 
@@ -285,7 +285,7 @@
     top: 430px;
     left: 0;
     color: var(--c-neutral-900);
-    font: var(--font-desktop-h1);
+    font: var(--font-h1);
     letter-spacing: var(--tracking-desktop-h1);
 }
 @media (max-width: 1359px) {
@@ -300,6 +300,9 @@
     }
 
     .SO_Page .C_TestCards {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: var(--24);
         width: 100%;
         height: auto;
     }
@@ -362,7 +365,6 @@
         flex: 0 0 100%;
         align-self: flex-start;
         margin-bottom: 28px;
-        font-size: clamp(44px, 6.2vw, 64px);
     }
 
 
@@ -379,14 +381,6 @@
         flex: 1 1 calc(50% - 16px);
         min-height: 0;
         padding: clamp(20px, 2.4vw, 28px) clamp(20px, 2.4vw, 28px) clamp(22px, 2.6vw, 32px);
-    }
-
-    .C_Steps>.step>.num {
-        font-size: clamp(28px, 3.2vw, 40px);
-    }
-
-    .C_Steps>.step>.text {
-        font-size: clamp(16px, 1.7vw, 20px);
     }
 
 
@@ -451,7 +445,6 @@
 
     .C_ArticleCycle>.know {
         margin-bottom: 24px;
-        font-size: clamp(40px, 12vw, 52px);
     }
 
     .SO_Article .C_ConsequenceCards {
@@ -472,14 +465,6 @@
         gap: 8px;
         padding: 20px 20px 22px;
         border-radius: var(--radius-lg);
-    }
-
-    .C_Steps>.step>.num {
-        font-size: 30px;
-    }
-
-    .C_Steps>.step>.text {
-        font-size: 16px;
     }
 
 
@@ -524,7 +509,7 @@
     display: flex;
     align-items: center;
     gap: var(--32);
-    font: var(--font-desktop-subtitle);
+    font: var(--font-subtitle);
     letter-spacing: var(--tracking-desktop-subtitle);
     white-space: nowrap;
 }
@@ -631,7 +616,7 @@
 
 .SO_Styleguide .interaction-head {
     padding-bottom: var(--16);
-    font: var(--font-desktop-caption-medium);
+    font: var(--font-caption-medium);
     color: var(--c-alpha-neutral-900-60);
 }
 
@@ -712,7 +697,7 @@
 
     .SO_Styleguide .guide-values ul {
         gap: var(--12);
-        font-size: 16px;
+
         white-space: normal;
     }
 

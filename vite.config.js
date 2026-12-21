@@ -35,6 +35,10 @@ const pages = {
     file: 'pages/habits/zalipau-v-telefone.html',
     chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js']
   },
+  'why-are-you-glued-to-the-phone': {
+    file: 'pages/mechanisms/why-are-you-glued-to-the-phone.html',
+    chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js']
+  },
 }
 
 const chunksByFile = Object.fromEntries(

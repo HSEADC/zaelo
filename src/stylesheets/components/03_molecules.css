@@ -44,13 +44,13 @@
 
 .M_Teammate .name {
     color: var(--c-neutral-900);
-    font: var(--font-desktop-body-medium);
+    font: var(--font-body-medium);
 }
 
 .M_Teammate .role,
 .M_SubscribeForm .message {
     color: var(--c-alpha-neutral-900-60);
-    font: var(--font-desktop-caption-medium);
+    font: var(--font-caption-medium);
 }
 
 .M_CardNote {
@@ -106,7 +106,8 @@
     content: "";
     position: absolute;
     z-index: -1;
-    inset: -12px -24px -36px;
+    /* Поля SVG вокруг цветной части 220 × 147. */
+    inset: calc(-100% * 12 / 147) calc(-100% * 24 / 220) calc(-100% * 36 / 147);
     background-position: center;
     background-size: 100% 100%;
     background-repeat: no-repeat;
@@ -137,7 +138,7 @@
 
 .M_CardNote .caption {
     color: var(--c-alpha-neutral-900-60);
-    font: var(--font-desktop-micro-medium);
+    font: var(--font-micro-medium);
     opacity: 0;
         transform: translateY(8px);
         transition: opacity .3s ease, transform .4s ease;
@@ -153,12 +154,11 @@
             var(--c-alpha-neutral-900-7) 45%,
             var(--c-alpha-neutral-0-80) 52%,
             var(--c-alpha-neutral-0-0) 65%);
-
 }
 
 .M_CardNote .label {
     color: var(--c-neutral-900);
-    font: var(--font-desktop-subtitle);
+    font: var(--font-subtitle);
     letter-spacing: var(--tracking-desktop-subtitle);
     opacity: 0;
         transform: translateY(6px);
@@ -243,7 +243,7 @@
 .M_Stat>.value {
     flex: none;
     width: 2.086em;
-    font: var(--font-desktop-display);
+    font: var(--font-display);
     letter-spacing: var(--tracking-desktop-display);
 }
 
@@ -269,7 +269,7 @@
 
 .M_Stat .text {
     color: var(--c-alpha-neutral-900-75);
-    font: var(--font-desktop-body-l-medium);
+    font: var(--font-body-l-medium);
 }
 
 .M_Stat .strand {
@@ -350,7 +350,6 @@
 .SO_About .M_CardNote .caption,
 .SO_Article .M_CardNote .caption {
     position: relative;
-    line-height: 15px;
 }
 
 .SO_About .M_CardNote .caption::after,
@@ -481,11 +480,7 @@
 }
 @media (max-width: 1359px) {
     .SO_Index .O_Hero > .M_CardNote {
-        width: clamp(168px, 17vw, 220px);
-    }
-
-    .SO_Index .O_Hero .M_CardNote .label {
-        font-size: clamp(18px, 1.8vw, 24px);
+        width: clamp(190px, 17vw, 220px);
     }
 
     .SO_About .O_AboutHero>.M_CardNote {
@@ -502,10 +497,6 @@
 
     .SO_About .M_Stat>.value {
         font-size: clamp(52px, 7.4vw, 104px);
-    }
-
-    .SO_About .M_Stat .text {
-        font-size: clamp(14px, 1.6vw, 20px);
     }
 
 
@@ -584,14 +575,6 @@
         right: var(--24);
     }
 
-    .SO_Index .O_Hero .M_CardNote::before {
-        inset: -8px -16px -24px;
-    }
-
-    .SO_Index .O_Hero .M_CardNote .label {
-        font-size: clamp(14px, 4.1vw, 20px);
-    }
-
     .SO_Index .O_Hero .M_CardNote .caption::after {
         margin-inline: -20px;
     }
@@ -627,10 +610,6 @@
         font-size: clamp(38px, 10.8vw, 52px);
     }
 
-    .SO_About .M_Stat .text {
-        font-size: 14px;
-    }
-
     .SO_About .C_NoteCards>.M_CardNote {
         margin-block: -32px;
     }
@@ -655,6 +634,10 @@
 }
 
 @media (max-width: 359px) {
+    .SO_Index .O_Hero .M_CardNote .caption::after {
+        margin-inline: -16px;
+    }
+
     .SO_About .O_AboutHero>.M_CardNote {
         right: 4px;
         scale: 0.58;
@@ -767,7 +750,7 @@
 }
 
 .SO_Styleguide .wrong-row figcaption {
-    font: var(--font-desktop-caption-medium);
+    font: var(--font-caption-medium);
 }
 
 .SO_Styleguide .band {
@@ -830,7 +813,7 @@
     background-color: var(--c-neutral-900);
     z-index: 2;
     text-align: center;
-    font: var(--font-desktop-micro-medium);
+    font: var(--font-micro-medium);
 }
 
 .SO_Styleguide .grid-measure span {
@@ -1103,14 +1086,6 @@
     .SO_Styleguide .guide-wrappers .M_CardNote {
         width: min(100%, 190px);
         padding: var(--12) var(--8);
-    }
-
-    .SO_Styleguide .guide-wrappers .M_CardNote::before {
-        inset: -8px -16px -24px;
-    }
-
-    .SO_Styleguide .guide-wrappers .M_CardNote .label {
-        font-size: clamp(14px, 4.1vw, 20px);
     }
 
     .SO_Styleguide .guide-wrappers .M_CardNote .caption::after {

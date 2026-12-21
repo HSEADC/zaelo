@@ -150,10 +150,10 @@
     --font-desktop-h2: 600 56px / 1 var(--font-family-onest);
     --tracking-desktop-h2: -0.04em;
 
-    --font-desktop-h3: 600 40px / normal var(--font-family-onest);
+    --font-desktop-h3: 600 40px / 1.1 var(--font-family-onest);
     --tracking-desktop-h3: -0.04em;
 
-    --font-desktop-h4: 600 36px / normal var(--font-family-onest);
+    --font-desktop-h4: 600 36px / 1.1 var(--font-family-onest);
     --tracking-desktop-h4: -0.02em;
 
     --font-desktop-lead: 400 24px / 1.4 var(--font-family-onest);
@@ -166,11 +166,78 @@
 
     --font-desktop-body-regular: 400 16px / 1.4 var(--font-family-onest);
 
-    --font-desktop-body-medium: 500 16px / normal var(--font-family-onest);
+    --font-desktop-body-medium: 500 16px / 1.25 var(--font-family-onest);
 
     --font-desktop-caption-medium: 500 14px / normal var(--font-family-onest);
 
-    --font-desktop-micro-medium: 500 12px / normal var(--font-family-onest);
+    --font-desktop-micro-medium: 500 12px / 1.25 var(--font-family-onest);
+
+    /* Общая адаптивная типографика */
+    --font-size-display: 104px;
+    --font-size-h1: 72px;
+    --font-size-h2: 56px;
+    --font-size-h3: 40px;
+    --font-size-h4: 36px;
+    --font-size-lead: 24px;
+    --font-size-subtitle: 24px;
+    --font-size-body-l-medium: 20px;
+    --font-size-body-regular: 16px;
+    --font-size-body-medium: 16px;
+    --font-size-caption-medium: 14px;
+    --font-size-micro-medium: 12px;
+
+    --font-display: 600 var(--font-size-display) / 0.92 var(--font-family-onest);
+    --font-h1: 600 var(--font-size-h1) / 0.96 var(--font-family-onest);
+    --font-h2: 600 var(--font-size-h2) / 1 var(--font-family-onest);
+    --font-h3: 600 var(--font-size-h3) / 1.1 var(--font-family-onest);
+    --font-h4: 600 var(--font-size-h4) / 1.1 var(--font-family-onest);
+    --font-lead: 400 var(--font-size-lead) / 1.4 var(--font-family-onest);
+    --font-subtitle: 600 var(--font-size-subtitle) / 1.12 var(--font-family-onest);
+    --font-body-l-medium: 500 var(--font-size-body-l-medium) / 1.35 var(--font-family-onest);
+    --font-body-regular: 400 var(--font-size-body-regular) / 1.4 var(--font-family-onest);
+    --font-body-medium: 500 var(--font-size-body-medium) / 1.25 var(--font-family-onest);
+    --font-caption-medium: 500 var(--font-size-caption-medium) / normal var(--font-family-onest);
+    --font-micro-medium: 500 var(--font-size-micro-medium) / 1.25 var(--font-family-onest);
+}
+
+@media (max-width: 1359px) {
+    :root {
+        --font-size-display: clamp(64px, 7.6vw, 104px);
+        --font-size-h1: clamp(46px, 5.3vw, 72px);
+        --font-size-h2: clamp(40px, 4.1vw, 56px);
+        --font-size-h3: clamp(32px, 3vw, 40px);
+        --font-size-h4: clamp(32px, 2.7vw, 36px);
+        --font-size-lead: clamp(18px, 1.8vw, 24px);
+        --font-size-subtitle: clamp(20px, 1.8vw, 24px);
+        --font-size-body-l-medium: clamp(16px, 1.5vw, 20px);
+        --font-size-body-regular: clamp(14px, calc(11px + 0.37vw), 16px);
+        --font-size-body-medium: clamp(14px, calc(11px + 0.37vw), 16px);
+        --font-size-caption-medium: clamp(12px, calc(10px + 0.3vw), 14px);
+        --font-size-micro-medium: clamp(11px, 0.9vw, 12px);
+    }
+}
+
+@media (max-width: 767px) {
+    :root {
+        --font-size-display: clamp(48px, 14vw, 64px);
+        --font-size-h1: clamp(34px, 10vw, 46px);
+        --font-size-h2: clamp(28px, 8.2vw, 40px);
+        --font-size-h3: clamp(24px, 7.6vw, 32px);
+        --font-size-h4: clamp(24px, 7.8vw, 32px);
+        --font-size-lead: 18px;
+        --font-size-subtitle: clamp(16px, 4.1vw, 20px);
+        --font-size-body-l-medium: 16px;
+        --font-size-body-regular: 14px;
+        --font-size-body-medium: 14px;
+        --font-size-caption-medium: 12px;
+        --font-size-micro-medium: 11px;
+    }
+}
+
+@media (max-width: 359px) {
+    :root {
+        --font-size-body-medium: 13px;
+    }
 }
 
 * {
@@ -182,7 +249,7 @@ html {
 }
 
 body {
-    font-family: var(--font-family-onest);
+    font: var(--font-body-regular);
     overflow-x: hidden;
     background-color: var(--c-pink-50);
     color: var(--c-neutral-900);

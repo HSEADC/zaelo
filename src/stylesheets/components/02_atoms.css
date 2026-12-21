@@ -7,7 +7,7 @@
     gap: var(--8);
     border-radius: var(--radius-full);
     color: var(--c-neutral-0);
-    font: var(--font-desktop-body-medium);
+    font: var(--font-body-medium);
     position: relative;
 }
 
@@ -51,7 +51,7 @@ button.A_ButtonPrimary {
     gap: var(--8);
     border-radius: var(--radius-full);
     color: var(--c-neutral-900);
-    font: var(--font-desktop-body-medium);
+    font: var(--font-body-medium);
     position: relative;
 }
 
@@ -92,7 +92,7 @@ button.A_ButtonPrimary {
     align-items: center;
     border-radius: var(--radius-full);
     color: var(--c-neutral-900);
-    font: var(--font-desktop-caption-medium);
+    font: var(--font-caption-medium);
     position: relative;
     border: 0;
     background: transparent;
@@ -140,7 +140,6 @@ button.A_ButtonPrimary {
 
 .SO_Habits .A_FilterItem {
     padding: 9px 16px;
-    line-height: 16px;
 }
 
 .SO_Habits .A_FilterItem::before {
@@ -164,7 +163,7 @@ button.A_ButtonPrimary {
     align-items: center;
     gap: var(--0);
     border-radius: var(--radius-full);
-    font: var(--font-desktop-caption-medium);
+    font: var(--font-caption-medium);
     color: var(--c-neutral-0);
 }
 
@@ -202,7 +201,7 @@ button.A_ButtonPrimary {
     border-radius: var(--radius-lg);
     background: var(--c-neutral-0);
     box-shadow: var(--texture-yellow-option);  
-    font: var(--font-desktop-body-l-medium);  
+    font: var(--font-body-l-medium);
     transition: all 200ms ease-out;
 }
 
@@ -234,7 +233,7 @@ button.A_ButtonPrimary {
     width: fit-content;
     align-items: center;
     color: var(--c-neutral-900);
-    font: var(--font-desktop-body-medium);
+    font: var(--font-body-medium);
     text-decoration: none;
     transition: opacity 150ms ease-out;
 }
@@ -277,7 +276,7 @@ button.A_ButtonPrimary {
     border-radius: var(--radius-full);
     background-color: var(--c-neutral-0);
     color: var(--c-neutral-900);
-    font: var(--font-desktop-body-regular);
+    font: var(--font-body-regular);
     transition: box-shadow 300ms ease-in-out;
 }
 
@@ -325,7 +324,7 @@ button.A_ButtonPrimary {
 }
 
 .A_SectionTitle {
-    font: var(--font-desktop-h2);
+    font: var(--font-h2);
     letter-spacing: var(--tracking-desktop-h2);
 }
 
@@ -337,13 +336,13 @@ button.A_ButtonPrimary {
     margin-top: 48px;
 }
 .A_CaptionTitle{
-    font: var(--font-desktop-subtitle);
+    font: var(--font-subtitle);
+    letter-spacing: var(--tracking-desktop-subtitle);
 }
 
 .A_CaptionDesc{
-    font: var(--font-desktop-body-regular);
+    font: var(--font-body-regular);
     color: var(--c-alpha-neutral-900-75);
-
 }
 
 .A_MemberPhoto__ava {
@@ -385,30 +384,24 @@ display: block;
     .SO_Index .O_Articles .A_FilterItem,
     .SO_Habits .A_FilterItem {
         padding: clamp(7px, 0.7vw, 9px) clamp(12px, 1.4vw, 19px);
-        font-size: clamp(11px, calc(10px + 0.3vw), 14px);
-        line-height: normal;
     }
 
     .O_CardArticle .A_Chip,
     .O_CardMini .A_Chip {
         padding: clamp(5px, 0.6vw, 8px) clamp(8px, 0.9vw, 12px);
-        font-size: clamp(11px, calc(10px + 0.3vw), 14px);
     }
 
     .O_CardArticle .Q_Badge,
     .O_CardMini .Q_Badge {
         padding: clamp(3px, 0.35vw, 4px) clamp(8px, 0.9vw, 12px);
-        font-size: clamp(11px, calc(10px + 0.3vw), 14px);
     }
 
     .O_CardArticle .card__actions .A_Link,
     .O_CardMini .card__actions .A_Link {
-        font-size: clamp(12px, calc(11px + 0.37vw), 16px);
         white-space: nowrap;
     }
 
     .SO_Index .A_SectionTitle {
-        font-size: clamp(36px, 4.1vw, 56px);
         text-align: center;
     }
 
@@ -417,17 +410,10 @@ display: block;
         height: auto;
         min-height: 64px;
         padding: var(--12) var(--16);
-        font-size: clamp(16px, 1.5vw, 20px);
     }
 
     .SO_Page .O_CardTestPromo .A_Chip {
         padding: clamp(5px, 0.85vw, 8px) clamp(8px, 1.2vw, 12px);
-        font-size: clamp(11px, 1vw, 14px);
-    }
-
-    .SO_Page .O_CardTestPromo .info,
-    .SO_Page .O_CardTestPromo .A_Link {
-        font-size: clamp(12px, 1.12vw, 16px);
     }
 
     .SO_Page .O_TestPromo>.A_ButtonPrimary {
@@ -452,18 +438,8 @@ display: block;
         height: 36px;
     }
 
-    .A_NavItem {
-        font-size: 14px;
-    }
-
     .SO_Page .O_CardTestPromo .A_Chip {
         padding: 8px 12px;
-        font-size: 14px;
-    }
-
-    .SO_Page .O_CardTestPromo .info,
-    .SO_Page .O_CardTestPromo .A_Link {
-        font-size: 14px;
     }
 
     .A_Caption {
@@ -478,24 +454,20 @@ display: block;
 }
 
 @media (max-width: 359px) {
-    .A_NavItem {
-        font-size: 13px;
-    }
 
     .SO_Article .O_ArticleChecklist .pocket>.A_ButtonPrimary {
         padding: 12px 16px;
-        font-size: 13px;
     }
 }
 
 /* Стайлгайд */
 .SO_Styleguide .guide-intro {
-    font: var(--font-desktop-lead);
+    font: var(--font-lead);
     letter-spacing: var(--tracking-desktop-lead);
 }
 
 .SO_Styleguide .guide-body {
-    font: var(--font-desktop-body-regular);
+    font: var(--font-body-regular);
 }
 
 .SO_Styleguide .guide-muted {
@@ -503,18 +475,17 @@ display: block;
 }
 
 .SO_Styleguide .guide-caption {
-    font: var(--font-desktop-caption-medium);
+    font: var(--font-caption-medium);
     color: var(--c-alpha-neutral-900-60);
 }
 
 .SO_Styleguide .guide-subtitle {
-    font: var(--font-desktop-subtitle);
+    font: var(--font-subtitle);
     letter-spacing: var(--tracking-desktop-subtitle);
 }
 
 .SO_Styleguide .guide-h3 {
-    font: var(--font-desktop-h3);
-    line-height: 1.1;
+    font: var(--font-h3);
     letter-spacing: var(--tracking-desktop-h3);
 }
 
@@ -587,19 +558,19 @@ display: block;
 }
 
 .SO_Styleguide .spacing-row figcaption {
-    font: var(--font-desktop-micro-medium);
+    font: var(--font-micro-medium);
     color: var(--c-alpha-neutral-900-60);
 }
 
 .SO_Styleguide .texture-samples figcaption {
-    font: var(--font-desktop-micro-medium);
+    font: var(--font-micro-medium);
     color: var(--c-alpha-neutral-900-60);
 }
 
 .SO_Styleguide .step-dimension,
 .SO_Styleguide .height-dimension {
     position: absolute;
-    font: var(--font-desktop-micro-medium);
+    font: var(--font-micro-medium);
 }
 
 .SO_Styleguide .step-dimension {
@@ -623,7 +594,7 @@ display: block;
 }
 
 .SO_Styleguide .interaction-label {
-    font: var(--font-desktop-subtitle);
+    font: var(--font-subtitle);
     letter-spacing: var(--tracking-desktop-subtitle);
 }
 
@@ -681,25 +652,9 @@ display: block;
 }
 
 @media (max-width: 1359px) {
-    .SO_Styleguide .A_SectionTitle {
-        font-size: clamp(36px, 4.1vw, 56px);
-    }
-
-    .SO_Styleguide .guide-intro {
-        font-size: clamp(18px, 1.8vw, 24px);
-    }
-
-    .SO_Styleguide .guide-h3 {
-        font-size: clamp(28px, 3vw, 40px);
-    }
-
-    .SO_Styleguide .guide-subtitle {
-        font-size: clamp(16px, 1.8vw, 24px);
-    }
 
     .SO_Styleguide .guide-nav .A_FilterItem {
         padding: clamp(7px, 0.7vw, 9px) clamp(12px, 1.4vw, 19px);
-        font-size: clamp(11px, calc(10px + 0.3vw), 14px);
     }
 
     .SO_Styleguide .space-label {
@@ -715,10 +670,6 @@ display: block;
 }
 
 @media (max-width: 767px) {
-    .SO_Styleguide .space-label {
-        font-size: 12px;
-        line-height: 1.2;
-    }
 
     .SO_Styleguide .graphic-card .A_SectionTitle {
         font-size: clamp(28px, 7vw, 40px);

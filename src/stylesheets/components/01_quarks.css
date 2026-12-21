@@ -41,7 +41,7 @@
     color: var(--c-neutral-900);
     background-color: var(--c-neutral-0);
     border-radius: var(--radius-full);
-    font: var(--font-desktop-caption-medium);
+    font: var(--font-caption-medium);
     width: fit-content;
 }
 

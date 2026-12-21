@@ -106,11 +106,9 @@
     bottom: var(--16);
     width: 100%;
     translate: 0 0;
-    overflow: hidden;
-    font: var(--font-desktop-h2);
+    font: var(--font-h2);
     letter-spacing: var(--tracking-desktop-h2);
     white-space: nowrap;
-    text-overflow: ellipsis;
     transition: bottom 650ms cubic-bezier(.25, 1.35, .45, 1),
         translate 650ms cubic-bezier(.25, 1.35, .45, 1),
         font-size 650ms cubic-bezier(.25, 1.35, .45, 1),
@@ -122,7 +120,7 @@
     bottom: 38px;
     translate: 0 0;
     color: var(--c-neutral-0);
-    font: var(--font-desktop-display);
+    font: var(--font-display);
     letter-spacing: var(--tracking-desktop-display);
     white-space: normal;
     overflow: visible;
@@ -184,7 +182,7 @@
 }
 
 .O_CardArticle .lead {
-    font: var(--font-desktop-body-l-medium);
+    font: var(--font-body-l-medium);
 }
 
 .O_CardArticle .media {
@@ -213,6 +211,35 @@
     align-items: center;
     flex-shrink: 0;
     gap: var(--8);
+}
+
+/* Свернутая карточка на главной */
+.SO_Index .O_CardArticle:not(.is-open):not(.O_CardArticle--wide) .content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+    gap: var(--8);
+}
+
+.SO_Index .O_CardArticle:not(.is-open):not(.O_CardArticle--wide) .title {
+    position: static;
+    flex: 1 1 8em;
+    min-width: 0;
+    width: auto;
+}
+
+.SO_Index .O_CardArticle:not(.is-open):not(.O_CardArticle--wide) .intro {
+    position: static;
+    order: 1;
+    flex-shrink: 0;
+    margin-left: auto;
+}
+
+.SO_Index .O_CardArticle:not(.is-open):not(.O_CardArticle--wide) .chips,
+.SO_Index .O_CardArticle:not(.is-open):not(.O_CardArticle--wide) .lead {
+    display: none;
 }
 
 .O_CardArticle .card__body:has(.card__toggle) {
@@ -309,7 +336,7 @@
     display: flex;
     justify-content: space-between;
     color: var(--c-alpha-neutral-900-60);
-    font: var(--font-desktop-caption-medium);
+    font: var(--font-caption-medium);
 }
 
 .O_CardFormat .media {
@@ -355,14 +382,13 @@
 }
 
 .O_CardFormat .title {
-    font: var(--font-desktop-h4);
-    line-height: 1.1;
+    font: var(--font-h4);
     letter-spacing: var(--tracking-desktop-h4);
 }
 
 .O_CardFormat .description {
     color: var(--c-alpha-neutral-900-75);
-    font: var(--font-desktop-body-regular);
+    font: var(--font-body-regular);
 }
 
 .O_TestSection {
@@ -395,14 +421,14 @@
 }
 
 .O_TestSection > .intro .title {
-    font: var(--font-desktop-h1);
+    font: var(--font-h1);
     letter-spacing: var(--tracking-desktop-h1);
 }
 
 .O_TestSection > .intro > .lead {
     white-space: pre-line;
     width: 352px;
-    font: var(--font-desktop-lead);
+    font: var(--font-lead);
     letter-spacing: var(--tracking-desktop-lead);
 }
 
@@ -463,14 +489,14 @@
 }
 
 .O_Footer .intro > .title {
-    font: var(--font-desktop-h2);
+    font: var(--font-h2);
     letter-spacing: var(--tracking-desktop-h2);
 }
 
 .O_Footer .intro > .lead {
     width: 460px;
     color: var(--c-alpha-neutral-900-75);
-    font: var(--font-desktop-body-l-medium);
+    font: var(--font-body-l-medium);
 }
 
 .O_Footer .links {
@@ -491,7 +517,7 @@
 
 .O_Footer .team-label {
     color: var(--c-alpha-neutral-900-60);
-    font: var(--font-desktop-caption-medium);
+    font: var(--font-caption-medium);
 }
 
 
@@ -508,7 +534,7 @@
 }
 
 .O_PageIntro>.title {
-    font: var(--font-desktop-display);
+    font: var(--font-display);
     letter-spacing: var(--tracking-desktop-display);
     color: var(--c-neutral-900);
     text-align: center;
@@ -610,7 +636,7 @@
 }
 
 .O_CardTestPromo .title {
-    font: var(--font-desktop-h2);
+    font: var(--font-h2);
     letter-spacing: var(--tracking-desktop-h2);
 }
 
@@ -622,7 +648,7 @@
 }
 
 .O_CardTestPromo .info {
-    font: var(--font-desktop-body-regular);
+    font: var(--font-body-regular);
 }
 
 .O_CardArticleWide {
@@ -637,7 +663,6 @@
     color: var(--c-neutral-900);
 }
 .O_CardArticleWide:hover{
-    
 }
 .O_CardArticleWide>.text {
     display: flex;
@@ -661,8 +686,7 @@
 }
 
 .O_CardArticleWide .lead {
-    font: var(--font-desktop-body-medium);
-    line-height: 1.25;
+    font: var(--font-body-medium);
 }
 
 .O_CardArticleWide .bottom {
@@ -674,7 +698,7 @@
 
 
 .O_CardArticleWide .title {
-    font: var(--font-desktop-h1);
+    font: var(--font-h1);
     letter-spacing: var(--tracking-desktop-h1);
     color: var(--c-neutral-0);
 }
@@ -735,13 +759,12 @@
 }
 
 .O_CardMini .title {
-    font: var(--font-desktop-h4);
-    line-height: 1;
+    font: var(--font-h4);
     letter-spacing: var(--tracking-desktop-h4);
 }
 
 .O_CardMini .description {
-    font: var(--font-desktop-body-regular);
+    font: var(--font-body-regular);
 }
 
 
@@ -777,13 +800,13 @@
 }
 
 .O_TestPromo .title {
-    font: var(--font-desktop-h3);
+    font: var(--font-h3);
     letter-spacing: var(--tracking-desktop-h3);
 }
 
 .O_TestPromo .lead {
     color: var(--c-alpha-neutral-900-75);
-    font: var(--font-desktop-body-l-medium);
+    font: var(--font-body-l-medium);
 }
 
 
@@ -792,10 +815,6 @@
     z-index: 2;
     top: 40.5px;
     right: 44px;
-}
-
-.SO_Mechanisms .O_CardFormat .title {
-    line-height: 1.1;
 }
 
 .O_CardFormat .window {
@@ -903,7 +922,7 @@
     bottom: var(--80);
     left: max(40px, calc((100% - 1280px) / 2));
     color: var(--c-neutral-900);
-    font: var(--font-desktop-display);
+    font: var(--font-display);
     letter-spacing: var(--tracking-desktop-display);
 }
 
@@ -917,7 +936,7 @@
 }
 
 .O_AboutStatement>.title {
-    font: var(--font-desktop-h1);
+    font: var(--font-h1);
     letter-spacing: var(--tracking-desktop-h1);
 }
 
@@ -925,7 +944,7 @@
     width: 480px;
     max-width: 100%;
     color: var(--c-alpha-neutral-900-75);
-    font: var(--font-desktop-lead);
+    font: var(--font-lead);
     letter-spacing: var(--tracking-desktop-lead);
 }
 
@@ -952,7 +971,7 @@
 }
 
 .O_AboutManifesto>.lead>.title {
-    font: var(--font-desktop-display);
+    font: var(--font-display);
     letter-spacing: var(--tracking-desktop-display);
     white-space: nowrap;
 }
@@ -961,7 +980,7 @@
     width: 409px;
     padding-block: var(--4);
     color: var(--c-alpha-neutral-900-75);
-    font: var(--font-desktop-lead);
+    font: var(--font-lead);
     letter-spacing: var(--tracking-desktop-lead);
 }
 
@@ -976,7 +995,7 @@
     align-items: center;
     gap: 0.286em;
     min-height: 1.286em;
-    font: var(--font-desktop-h2);
+    font: var(--font-h2);
     letter-spacing: var(--tracking-desktop-h2);
     white-space: nowrap;
 }
@@ -1018,13 +1037,13 @@
 }
 
 .O_AboutResearch>.title {
-    font: var(--font-desktop-h1);
+    font: var(--font-h1);
     letter-spacing: var(--tracking-desktop-h1);
 }
 
 .O_AboutHow>.title,
 .O_AboutTeam>.title {
-    font: var(--font-desktop-h2);
+    font: var(--font-h2);
     letter-spacing: var(--tracking-desktop-h2);
 }
 
@@ -1076,7 +1095,7 @@
     top: 592px;
     left: max(40px, calc((100% - 1280px) / 2));
     color: var(--c-neutral-0);
-    font: var(--font-desktop-display);
+    font: var(--font-display);
     letter-spacing: var(--tracking-desktop-display);
 }
 
@@ -1085,7 +1104,7 @@
     top: 808px;
     left: calc(max(40px, calc((100% - 1280px) / 2)) + 761px);
     width: 519px;
-    font: var(--font-desktop-lead);
+    font: var(--font-lead);
     letter-spacing: var(--tracking-desktop-lead);
 }
 
@@ -1104,7 +1123,7 @@
 
 .O_ArticleResult>.title {
     max-width: 1000px;
-    font: var(--font-desktop-h2);
+    font: var(--font-h2);
     letter-spacing: var(--tracking-desktop-h2);
 }
 
@@ -1170,8 +1189,7 @@
     position: absolute;
     bottom: 8.421%;
     left: 7.805%;
-    font: var(--font-desktop-h4);
-    line-height: 1.1;
+    font: var(--font-h4);
     letter-spacing: var(--tracking-desktop-h4);
 }
 
@@ -1205,14 +1223,14 @@
 
 .O_ArticleMechanism .title {
     flex: 0 1 533px;
-    font: var(--font-desktop-h3);
+    font: var(--font-h3);
     letter-spacing: var(--tracking-desktop-h3);
 }
 
 .O_ArticleMechanism .title-row>.text {
     flex: 0 1 400px;
     color: var(--c-alpha-neutral-900-75);
-    font: var(--font-desktop-body-l-medium);
+    font: var(--font-body-l-medium);
 }
 
 .C_Steps>.step {
@@ -1228,12 +1246,12 @@
 
 .C_Steps>.step>.num {
     color: var(--c-blue-300);
-    font: var(--font-desktop-h3);
+    font: var(--font-h3);
     letter-spacing: var(--tracking-desktop-h3);
 }
 
 .C_Steps>.step>.text {
-    font: var(--font-desktop-body-l-medium);
+    font: var(--font-body-l-medium);
 }
 
 
@@ -1252,14 +1270,14 @@
 
 .O_ArticleCatch>.head>.title {
     flex: 0 0 844px;
-    font: var(--font-desktop-h1);
+    font: var(--font-h1);
     letter-spacing: var(--tracking-desktop-h1);
 }
 
 .O_ArticleCatch>.head>.text {
     flex: 0 1 410px;
     color: var(--c-alpha-neutral-900-75);
-    font: var(--font-desktop-body-l-medium);
+    font: var(--font-body-l-medium);
 }
 
 .O_CardState {
@@ -1313,12 +1331,12 @@
 
 .O_CardState>.title {
     margin-bottom: 20px;
-    font: var(--font-desktop-h3);
+    font: var(--font-h3);
     letter-spacing: var(--tracking-desktop-h3);
 }
 
 .O_CardState>.text {
-    font: var(--font-desktop-body-l-medium);
+    font: var(--font-body-l-medium);
 }
 
 
@@ -1346,7 +1364,7 @@
 }
 
 .O_ArticleQuotes .main>.title {
-    font: var(--font-desktop-h3);
+    font: var(--font-h3);
     letter-spacing: var(--tracking-desktop-h3);
 }
 
@@ -1368,14 +1386,13 @@
 
 .O_ArticleQuotes .quote blockquote {
     margin: 0 -2px 0 0;
-    font: var(--font-desktop-lead);
-    line-height: 34px;
+    font: var(--font-lead);
     letter-spacing: var(--tracking-desktop-lead);
 }
 
 .O_ArticleQuotes .quote figcaption {
     color: var(--c-alpha-neutral-900-60);
-    font: var(--font-desktop-caption-medium);
+    font: var(--font-caption-medium);
 }
 
 
@@ -1405,12 +1422,12 @@
 }
 
 .O_ArticleChecklist .text>.lead {
-    font: var(--font-desktop-lead);
+    font: var(--font-lead);
     letter-spacing: var(--tracking-desktop-lead);
 }
 
 .O_ArticleChecklist .text>.title {
-    font: var(--font-desktop-h3);
+    font: var(--font-h3);
     letter-spacing: var(--tracking-desktop-h3);
 }
 
@@ -1437,7 +1454,7 @@
 }
 
 .O_ArticleChecklist .insert .title {
-    font: var(--font-desktop-h4);
+    font: var(--font-h4);
     line-height: 1.1;
     letter-spacing: var(--tracking-desktop-h4);
 }
@@ -1446,7 +1463,7 @@
     width: 452px;
     max-width: 100%;
     color: var(--c-alpha-neutral-900-60);
-    font: var(--font-desktop-body-regular);
+    font: var(--font-body-regular);
     line-height: 22px;
 }
 
@@ -1460,7 +1477,7 @@
 
 .O_ArticleChecklist .insert .head {
     color: var(--c-alpha-neutral-900-60);
-    font: var(--font-desktop-caption-medium);
+    font: var(--font-caption-medium);
     line-height: 18px;
 }
 
@@ -1471,13 +1488,13 @@
 }
 
 .O_ArticleChecklist .insert .day {
-    font: var(--font-desktop-body-medium);
+    font: var(--font-body-medium);
     line-height: 1.25;
 }
 
 .O_ArticleChecklist .insert .val {
     color: var(--c-alpha-neutral-900-75);
-    font: var(--font-desktop-body-regular);
+    font: var(--font-body-regular);
 }
 
 .O_ArticleChecklist .pocket {
@@ -1512,13 +1529,13 @@
 }
 
 .O_ArticleDisclaimer .title {
-    font: var(--font-desktop-subtitle);
+    font: var(--font-subtitle);
     letter-spacing: var(--tracking-desktop-subtitle);
 }
 
 .O_ArticleDisclaimer .text {
     color: rgba(255, 255, 255, 0.75);
-    font: var(--font-desktop-body-regular);
+    font: var(--font-body-regular);
 }
 
 @media (max-width: 1359px) {
@@ -1544,10 +1561,6 @@
         width: calc(58% - 64px);
     }
 
-    .O_CardArticle .title {
-        font-size: clamp(36px, 4.1vw, 56px);
-    }
-
     .O_CardArticle.is-open .title,
     .O_CardArticle.O_CardArticle--wide .title {
         font-size: clamp(36px, 6vw, 104px);
@@ -1556,10 +1569,6 @@
     .O_CardArticle.is-open > .card__body,
     .O_CardArticle.O_CardArticle--wide > .card__body {
         height: clamp(360px, 40.625vw, 520px);
-    }
-
-    .O_CardArticle .lead {
-        font-size: clamp(16px, 1.5vw, 20px);
     }
 
     .SO_Index .O_CardFormat {
@@ -1583,10 +1592,6 @@
         width: 100%;
     }
 
-    .SO_Index .O_TestSection > .intro .title {
-        font-size: clamp(36px, 5vw, 72px);
-    }
-
     .SO_Index .O_TestSection > .card,
     .SO_Index .O_TestSection > .pocket {
         position: relative;
@@ -1606,18 +1611,16 @@
         padding: 108px clamp(24px, 4vw, 64px) 56px;
     }
 
-    .SO_Page .O_PageIntro>.title {
-        font-size: clamp(64px, 6.5vw, 96px);
-    }
-
     .SO_Page .O_PageCatalog {
         padding: 0 clamp(24px, 4vw, 64px) 56px;
     }
 
     .SO_Page .C_TestCards>.O_CardTestPromo {
-        flex: 1 1 0;
+        flex: 1 1 240px;
         width: auto;
+        max-width: 410px;
         height: auto;
+        margin-inline: 0;
         aspect-ratio: 410 / 500;
         padding: clamp(20px, 2.78vw, 40px);
     }
@@ -1630,10 +1633,6 @@
     .SO_Page .O_CardTestPromo--yellow>.head {
         width: 100%;
         gap: clamp(14px, 1.67vw, 24px);
-    }
-
-    .SO_Page .O_CardTestPromo .title {
-        font-size: clamp(28px, 3.9vw, 56px);
     }
     .SO_Page .O_CardTestPromo>.meta {
             gap: clamp(8px, 0.85vw, 12px);
@@ -1712,14 +1711,6 @@
         min-width: 0;
     }
 
-    .SO_Page .O_TestPromo .title {
-        font-size: clamp(28px, 3vw, 40px);
-    }
-
-    .SO_Page .O_TestPromo .lead {
-        font-size: clamp(16px, 1.5vw, 20px);
-    }
-
     .SO_Mechanisms .C_MechanismCards > .O_CardFormat {
         flex: 0 0 min(372px, calc((100% - 8px) / 2));
         height: auto;
@@ -1775,7 +1766,6 @@
 
     .SO_About .O_AboutHero>.title {
         position: static;
-        font-size: clamp(64px, 8.4vw, 104px);
     }
 
     .SO_About .O_AboutStatement {
@@ -1783,15 +1773,9 @@
         padding: 72px clamp(24px, 4vw, 64px) 56px;
     }
 
-    .SO_About .O_AboutStatement>.title {
-        font-size: clamp(34px, 4.4vw, 58px);
-        line-height: 1.02;
-    }
-
     .SO_About .O_AboutStatement>.lead {
         width: auto;
         max-width: 520px;
-        font-size: clamp(18px, 1.8vw, 24px);
     }
 
     .SO_About .O_AboutManifesto,
@@ -1806,14 +1790,9 @@
         gap: clamp(16px, 2vw, 24px);
     }
 
-    .SO_About .O_AboutManifesto>.lead>.title {
-        font-size: clamp(56px, 7vw, 92px);
-    }
-
     .SO_About .O_AboutManifesto>.lead>.body {
         width: auto;
         max-width: 330px;
-        font-size: clamp(16px, 1.7vw, 22px);
     }
 
     .SO_About .O_AboutManifesto .line {
@@ -1826,15 +1805,6 @@
 
     .SO_About .O_AboutManifesto .line--3 {
         padding-left: clamp(48px, 19vw, 260px);
-    }
-
-    .SO_About .O_AboutResearch>.title {
-        font-size: clamp(32px, 4.2vw, 56px);
-        line-height: 1.02;
-    }
-
-    .SO_About .O_AboutHow>.title {
-        font-size: clamp(36px, 4.2vw, 56px);
     }
 
     .SO_Article .O_ArticleCover {
@@ -1878,7 +1848,6 @@
         align-self: end;
         justify-self: start;
         font-size: var(--cover-title-fs);
-        line-height: 0.92;
     }
 
     .SO_Article .O_ArticleCover>.lead {
@@ -1889,7 +1858,6 @@
         width: 100%;
         max-width: 519px;
         margin-top: clamp(14px, 1.8vw, 24px);
-        font-size: clamp(16px, 2vw, 24px);
     }
 
     .SO_Article .O_ArticleFamiliar {
@@ -1901,20 +1869,12 @@
         padding: clamp(48px, 5.6vw, 72px) clamp(24px, 4vw, 56px);
     }
 
-    .O_ArticleResult>.title {
-        font-size: clamp(36px, 4.6vw, 56px);
-    }
-
     .SO_Article .O_CardConsequence {
         flex: 1 1 0;
         width: auto;
         height: auto;
         aspect-ratio: 410 / 380;
         min-width: 0;
-    }
-
-    .O_CardConsequence>.title {
-        font-size: clamp(22px, 2.7vw, 36px);
     }
 
     .SO_Article .O_ArticleMechanism {
@@ -1935,12 +1895,10 @@
 
     .O_ArticleMechanism .title {
         flex: 1 1 380px;
-        font-size: clamp(28px, 3.3vw, 40px);
     }
 
     .O_ArticleMechanism .title-row>.text {
         flex: 1 1 260px;
-        font-size: clamp(16px, 1.7vw, 20px);
     }
 
 
@@ -1955,12 +1913,10 @@
 
     .O_ArticleCatch>.head>.title {
         flex: 0 1 auto;
-        font-size: clamp(44px, 5.6vw, 72px);
     }
 
     .O_ArticleCatch>.head>.text {
         flex: 1 1 260px;
-        font-size: clamp(16px, 1.7vw, 20px);
     }
 
     .O_ArticleCatch>.head>.text br {
@@ -1978,11 +1934,6 @@
 
     .O_CardState>.title {
         margin-bottom: clamp(12px, 1.5vw, 20px);
-        font-size: clamp(24px, 3vw, 40px);
-    }
-
-    .O_CardState>.text {
-        font-size: clamp(15px, 1.7vw, 20px);
     }
 
     .O_CardState>.text br {
@@ -2010,10 +1961,6 @@
         min-width: 0;
     }
 
-    .O_ArticleQuotes .main>.title {
-        font-size: clamp(28px, 3.4vw, 40px);
-    }
-
     .O_ArticleQuotes .quotes {
         flex-wrap: wrap;
         gap: var(--24);
@@ -2028,8 +1975,6 @@
 
     .O_ArticleQuotes .quote blockquote {
         margin-right: 0;
-        font-size: clamp(18px, 2vw, 24px);
-        line-height: 1.4;
     }
 
     .O_ArticleQuotes .quote blockquote br {
@@ -2043,14 +1988,6 @@
     .O_ArticleDisclaimer>.disclaimer {
         padding: clamp(28px, 3.6vw, 40px) clamp(24px, 3.4vw, 48px) clamp(24px, 3vw, 32px);
         border-radius: clamp(24px, 3vw, 32px);
-    }
-
-    .O_ArticleDisclaimer .title {
-        font-size: clamp(19px, 2.2vw, 24px);
-    }
-
-    .O_ArticleDisclaimer .text {
-        font-size: clamp(14px, 1.5vw, 16px);
     }
 }
 
@@ -2074,14 +2011,6 @@
         max-width: 480px;
         gap: 16px;
         margin-bottom: clamp(24px, 3vw, 36px);
-    }
-
-    .SO_Article .O_ArticleChecklist .text>.lead {
-        font-size: clamp(18px, 2vw, 24px);
-    }
-
-    .SO_Article .O_ArticleChecklist .text>.title {
-        font-size: clamp(28px, 3.3vw, 40px);
     }
 
     .SO_Article .O_ArticleChecklist .insert {
@@ -2128,6 +2057,14 @@
         height: clamp(116px, 20vw, 136px);
     }
 
+    .SO_Index .O_CardArticle:not(.is-open):not(.O_CardArticle--wide) .title {
+        flex-basis: 100%;
+    }
+
+    .SO_Index .O_CardArticle:not(.is-open):not(.O_CardArticle--wide) .intro {
+        margin-left: 0;
+    }
+
     .O_CardArticle.is-open > .card__body,
     .O_CardArticle.O_CardArticle--wide > .card__body {
         height: calc((100vw - 64px) * 0.88 + clamp(250px, 42vw, 322px));
@@ -2144,7 +2081,7 @@
     .O_CardArticle .title {
         bottom: 20px;
         translate: 0 0;
-        font-size: clamp(26px, 8.2vw, 40px);
+
         white-space: nowrap;
     }
 
@@ -2197,10 +2134,6 @@
         top: 47%;
     }
 
-    .SO_Index .O_CardFormat .title {
-        font-size: clamp(28px, 7.2vw, 36px);
-    }
-
     .SO_Index .O_TestSection {
         grid-template-columns: minmax(0, 1fr);
         gap: var(--24);
@@ -2210,14 +2143,6 @@
 
     .SO_Index .O_TestSection .intro {
         gap: var(--24);
-    }
-
-    .SO_Index .O_TestSection > .intro .title {
-        font-size: clamp(36px, 8vw, 48px);
-    }
-
-    .SO_Index .O_TestSection > .intro > .lead {
-        font-size: 20px;
     }
 
     .SO_Index .O_TestSection > .card,
@@ -2243,10 +2168,6 @@
         padding: 104px 20px 40px;
     }
 
-    .SO_Page .O_PageIntro>.title {
-        font-size: 56px;
-    }
-
     .SO_Page .O_PageCatalog {
         padding: 0 12px 48px;
     }
@@ -2255,6 +2176,7 @@
         flex: none;
         gap: 40px;
         width: 100%;
+        max-width: none;
         height: auto;
         aspect-ratio: auto;
         padding: 24px 20px;
@@ -2269,10 +2191,6 @@
     .SO_Page .O_CardTestPromo>.head,
     .SO_Page .O_CardTestPromo--yellow>.head {
         gap: 18px;
-    }
-
-    .SO_Page .O_CardTestPromo .title {
-        font-size: clamp(28px, 9.6vw, 36px);
     }
 
     .SO_Page .O_CardTestPromo--yellow .title br {
@@ -2302,14 +2220,6 @@
 
     .O_Footer>.main {
         gap: 48px;
-    }
-
-    .O_Footer .intro>.title {
-        font-size: 32px;
-    }
-
-    .O_Footer .intro>.lead {
-        font-size: 16px;
     }
 
     .O_Footer .links {
@@ -2345,23 +2255,11 @@
         padding: 0;
     }
 
-    .SO_Page .O_CardMini .title {
-        font-size: clamp(28px, 8vw, 36px);
-    }
-
     .SO_Page .O_TestPromo {
         flex-direction: column;
         align-items: flex-start;
         gap: 20px;
         padding: 24px 20px;
-    }
-
-    .SO_Page .O_TestPromo .title {
-        font-size: clamp(26px, 7.6vw, 32px);
-    }
-
-    .SO_Page .O_TestPromo .lead {
-        font-size: 16px;
     }
 
     .SO_Page.SO_Mechanisms .O_PageIntro {
@@ -2376,13 +2274,6 @@
         height: auto;
         min-width: 0;
         translate: none;
-    }
-    .SO_Mechanisms .O_CardFormat .title {
-        font-size: clamp(26px, 8.6vw, 36px);
-    }
-
-    .SO_Mechanisms .O_CardFormat .description {
-        font-size: 15px;
     }
 
     .SO_About .O_AboutHero {
@@ -2401,7 +2292,6 @@
     }
 
     .SO_About .O_AboutHero>.title {
-        font-size: clamp(52px, 15vw, 64px);
         z-index: 10;
     }
 
@@ -2410,18 +2300,9 @@
         padding: 44px 20px 36px;
     }
 
-    .SO_About .O_AboutStatement>.title {
-        font-size: clamp(26px, 7.6vw, 34px);
-        line-height: 1.04;
-    }
-
     .SO_About .O_AboutStatement>.title br,
     .SO_About .O_AboutResearch>.title br {
         display: none;
-    }
-
-    .SO_About .O_AboutStatement>.lead {
-        font-size: 16px;
     }
 
     .SO_About .O_AboutManifesto,
@@ -2437,14 +2318,9 @@
         gap: 8px;
     }
 
-    .SO_About .O_AboutManifesto>.lead>.title {
-        font-size: clamp(48px, 14vw, 60px);
-    }
-
     .SO_About .O_AboutManifesto>.lead>.body {
         max-width: 300px;
         padding: 0;
-        font-size: 16px;
     }
 
     .SO_About .O_AboutManifesto .lines {
@@ -2467,11 +2343,6 @@
         padding-left: 6.4vw;
     }
 
-    .SO_About .O_AboutResearch>.title {
-        font-size: clamp(26px, 7.6vw, 34px);
-        line-height: 1.04;
-    }
-
     .SO_Article .O_ArticleCover {
         display: flex;
         flex-direction: column;
@@ -2484,7 +2355,6 @@
     .SO_Article .O_ArticleCover>.back {
         order: 1;
         align-self: flex-start;
-        font-size: 14px;
     }
 
     .SO_Article .O_ArticleCover>.meta {
@@ -2496,7 +2366,6 @@
 
     .SO_Article .O_ArticleCover>.meta .A_Chip {
         padding: 6px 10px;
-        font-size: 12px;
     }
 
     .SO_Article .O_ArticleCover>.title {
@@ -2511,8 +2380,6 @@
         width: 100%;
         max-width: 520px;
         margin-top: 4px;
-        font-size: 16px;
-        line-height: 1.4;
     }
 
     .SO_Article .O_ArticleCover>.lead br {
@@ -2532,10 +2399,6 @@
         padding-inline: 8px;
     }
 
-    .O_ArticleResult>.title {
-        font-size: clamp(28px, 8.4vw, 36px);
-    }
-
     .SO_Article .O_CardConsequence {
         flex: none;
         width: 100%;
@@ -2545,7 +2408,6 @@
     .O_CardConsequence>.title {
         right: 20px;
         left: 20px;
-        font-size: clamp(26px, 7.6vw, 32px);
     }
 
     .SO_Article .O_ArticleMechanism {
@@ -2565,12 +2427,10 @@
 
     .O_ArticleMechanism .title {
         flex: none;
-        font-size: clamp(26px, 7.4vw, 32px);
     }
 
     .O_ArticleMechanism .title-row>.text {
         flex: none;
-        font-size: 15px;
     }
 
     .SO_Article .O_ArticleCatch {
@@ -2587,7 +2447,6 @@
 
     .O_ArticleCatch>.head>.title {
         flex: none;
-        font-size: clamp(36px, 10.6vw, 46px);
     }
 
     .O_ArticleCatch>.head>.title br {
@@ -2596,7 +2455,6 @@
 
     .O_ArticleCatch>.head>.text {
         flex: none;
-        font-size: 16px;
     }
 
     .SO_Article .O_CardState {
@@ -2620,19 +2478,10 @@
 
     .O_CardState>.title {
         margin-bottom: 14px;
-        font-size: clamp(26px, 7.6vw, 32px);
-    }
-
-    .O_CardState>.text {
-        font-size: 16px;
     }
 
     .SO_Article .O_ArticleQuotes {
         padding: 44px 20px;
-    }
-
-    .O_ArticleQuotes .main>.title {
-        font-size: clamp(25px, 7.2vw, 32px);
     }
 
     .O_ArticleQuotes .main>.title br {
@@ -2650,11 +2499,6 @@
         width: 100%;
     }
 
-    .SO_Article .O_ArticleQuotes .quote blockquote {
-        font-size: 18px;
-        line-height: 1.42;
-    }
-
     .SO_Article .O_ArticleChecklist {
         padding: 44px 12px 36px;
     }
@@ -2667,14 +2511,6 @@
 
     .SO_Article .O_ArticleChecklist .text {
         gap: 12px;
-    }
-
-    .SO_Article .O_ArticleChecklist .text>.lead {
-        font-size: 17px;
-    }
-
-    .SO_Article .O_ArticleChecklist .text>.title {
-        font-size: clamp(24px, 7vw, 30px);
     }
 
     .SO_Article .O_ArticleChecklist .insert {
@@ -2743,7 +2579,6 @@
     .SO_Article .O_ArticleChecklist .pocket>.A_ButtonPrimary {
         gap: 8px;
         padding: 13px 22px;
-        font-size: 14px;
     }
 
     .SO_Article .O_ArticleChecklist .pocket>.A_ButtonPrimary .Q_Arrow {
@@ -2760,23 +2595,13 @@
         border-radius: 24px;
     }
 
-    .O_ArticleDisclaimer .title {
-        font-size: 19px;
-    }
-
     .O_ArticleDisclaimer .text {
         max-width: 280px;
-        font-size: 14px;
     }
 
     .O_ArticleDisclaimer .text br {
         display: none;
     }
-    .SO_About .O_AboutHow>.title,
-    .O_AboutTeam>.title {
-        font-size: clamp(32px, 9.6vw, 40px);
-    }
-
 }
 
 
@@ -2831,7 +2656,7 @@
     position: absolute;
     left: max(24px, calc((100% - 1280px) / 2));
     bottom: 15.833%;
-    font: var(--font-desktop-display);
+    font: var(--font-display);
     letter-spacing: var(--tracking-desktop-display);
     z-index: 2;
 }
@@ -2933,7 +2758,6 @@
 
     .SO_Styleguide .guide-hero h1 {
         left: clamp(24px, 4vw, 64px);
-        font-size: clamp(64px, 7.2vw, 104px);
     }
 
     .SO_Styleguide .guide-about,
@@ -2974,7 +2798,6 @@
     .SO_Styleguide .guide-hero h1 {
         left: var(--12);
         bottom: 24%;
-        font-size: clamp(44px, 11vw, 72px);
     }
 
     .SO_Styleguide .guide-about,

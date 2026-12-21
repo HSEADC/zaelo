@@ -19,7 +19,7 @@
         transition: none;
 }
 .O_Hero .W_NotePaper {
-    min-height: 151px;
+    min-height: calc(3.36 * var(--font-size-subtitle) + 1.25 * var(--font-size-micro-medium) + 54px);
 }
 
 .M_CardNote.is-visible .W_NotePaper {
@@ -113,7 +113,6 @@
 
 .O_TestSection:hover .W_CardTest {
     rotate: -2deg;
-
 }
 
 .W_CardTest > .heading {
@@ -124,11 +123,11 @@
 
 .W_CardTest .number {
     color: var(--c-alpha-neutral-900-60);
-    font: var(--font-desktop-caption-medium);
+    font: var(--font-caption-medium);
 }
 
 .W_CardTest .question {
-    font: var(--font-desktop-h4);
+    font: var(--font-h4);
     letter-spacing: var(--tracking-desktop-h4);
     white-space: pre-line;
 }
@@ -254,10 +253,6 @@
 
 
 @media (max-width: 1359px) {
-    .SO_Index .O_Hero .W_NotePaper {
-        min-height: clamp(128px, 11.1vw, 151px);
-    }
-
     .O_CardArticle .W_Media {
         width: 42%;
         height: auto;
@@ -276,10 +271,6 @@
         padding: clamp(24px, 3vw, 44px);
         padding-bottom: var(--80);
         gap: var(--24);
-    }
-
-    .SO_Index .W_CardTest .question {
-        font-size: clamp(26px, 3vw, 36px);
     }
 
     .SO_Index .W_TestPocket {
@@ -327,12 +318,11 @@
         padding: 2.3077cqw 3.0769cqw;
         border-radius: 0.7692cqw;
     }
-
 }
 
 @media (max-width: 767px) {
     .SO_Index .O_Hero .W_NotePaper {
-        min-height: clamp(100px, 27vw, 128px);
+        min-height: calc(3.36 * var(--font-size-subtitle) + 1.25 * var(--font-size-micro-medium) + 38px);
         padding: var(--8) var(--12);
     }
 
@@ -377,6 +367,14 @@
 }
 
 /* Стайлгайд */
+.SO_Styleguide .guide-grid-demo,
+.SO_Styleguide .interaction-example {
+    --font-h4: var(--font-desktop-h4);
+    --font-body-medium: var(--font-desktop-body-medium);
+    --font-body-regular: var(--font-desktop-body-regular);
+    --font-caption-medium: var(--font-desktop-caption-medium);
+}
+
 .SO_Styleguide .guide-inner {
     width: 1280px;
     margin-inline: auto;
