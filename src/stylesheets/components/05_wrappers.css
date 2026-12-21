@@ -18,9 +18,6 @@
         transform: translateY(14px) scale(0.96);
         transition: none;
 }
-.O_Hero .W_NotePaper {
-    min-height: calc(3.36 * var(--font-size-subtitle) + 1.25 * var(--font-size-micro-medium) + 54px);
-}
 
 .M_CardNote.is-visible .W_NotePaper {
     opacity: 1;
@@ -322,7 +319,6 @@
 
 @media (max-width: 767px) {
     .SO_Index .O_Hero .W_NotePaper {
-        min-height: calc(3.36 * var(--font-size-subtitle) + 1.25 * var(--font-size-micro-medium) + 38px);
         padding: var(--8) var(--12);
     }
 

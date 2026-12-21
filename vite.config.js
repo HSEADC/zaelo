@@ -1,4 +1,5 @@
 import { fileURLToPath } from 'node:url'
+import { readFileSync } from 'node:fs'
 import path from 'node:path'
 import { defineConfig } from 'vite'
 
@@ -48,6 +49,13 @@ const chunksByFile = Object.fromEntries(
 function pageChunksPlugin() {
   return {
     name: 'page-chunks',
+    generateBundle() {
+      this.emitFile({
+        type: 'asset',
+        fileName: 'images/og-image.jpg',
+        source: readFileSync(path.resolve(root, 'images/og-image.jpg'))
+      })
+    },
     transformIndexHtml: {
       order: 'pre',
       handler(html, ctx) {
