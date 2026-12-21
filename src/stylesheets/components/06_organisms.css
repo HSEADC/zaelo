@@ -662,8 +662,7 @@
     box-shadow: var(--texture-pink-article-card);
     color: var(--c-neutral-900);
 }
-.O_CardArticleWide:hover{
-}
+
 .O_CardArticleWide>.text {
     display: flex;
     flex-direction: column;
@@ -1136,6 +1135,7 @@
     height: 380px;
     overflow: hidden;
     border-radius: var(--radius-2xl);
+
 }
 
 .O_CardConsequence::before {
@@ -1148,6 +1148,8 @@
     height: var(--shape-h);
     background: center / 100% 100% no-repeat;
     pointer-events: none;
+    transition: scale 450ms ease-out,
+            rotate 450ms ease-out;
 }
 
 .O_CardConsequence--blue {
@@ -1184,6 +1186,11 @@
 
 .O_CardConsequence--yellow::before {
     background-image: url("../../images/consequence-yellow.svg");
+}
+
+.O_CardConsequence:hover::before{
+    scale: 1.05;
+    rotate: -2deg;
 }
 
 .O_CardConsequence>.title {
@@ -1301,8 +1308,14 @@
     height: 45.319%;
     background: center / 100% 100% no-repeat;
     pointer-events: none;
+    transition: scale 450ms ease-out,
+        rotate 450ms ease-out;
 }
 
+.O_CardState:hover>.shape{
+    scale: 1.05;
+    rotate: -2deg;
+}
 .O_CardState--pink {
     background-color: var(--c-pink-350);
     box-shadow: var(--texture-pink-article-card);
@@ -1445,6 +1458,11 @@
     background-color: var(--c-neutral-0);
     box-shadow: var(--shadow-note-card);
     rotate: 4deg;
+    transition: rotate 450ms ease-out;
+}
+
+.O_ArticleChecklist .section:hover .insert {
+    rotate: 0deg;
 }
 
 .O_ArticleChecklist .insert .top {
@@ -1537,6 +1555,120 @@
 .O_ArticleDisclaimer .text {
     color: rgba(255, 255, 255, 0.75);
     font: var(--font-body-regular);
+}
+
+.SO_Styleguide .guide-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    height: 100vh;
+    border-radius: 0 0 var(--radius-2xl) var(--radius-2xl);
+    background-color: var(--c-pink-250);
+}
+
+.SO_Styleguide .guide-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: var(--texture-pink-base);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.SO_Styleguide .guide-hero h1 {
+    position: absolute;
+    left: max(24px, calc((100% - 1280px) / 2));
+    bottom: 15.833%;
+    font: var(--font-display);
+    letter-spacing: var(--tracking-desktop-display);
+    z-index: 2;
+}
+
+.SO_Styleguide .guide-about {
+    padding-block: 160px var(--80);
+    display: flex;
+    flex-direction: column;
+    gap: var(--72);
+}
+
+.SO_Styleguide .guide-logo {
+    display: flex;
+    flex-direction: column;
+    gap: 74px;
+    padding-block: var(--80);
+}
+
+.SO_Styleguide .guide-color {
+    display: flex;
+    flex-direction: column;
+    gap: 86px;
+    padding-block: var(--80);
+}
+
+.SO_Styleguide .guide-type {
+    padding-block: 160px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--72);
+}
+
+.SO_Styleguide .guide-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 46px;
+    padding-block: var(--80);
+}
+
+.SO_Styleguide .O_CardFormat {
+    position: relative;
+}
+
+.SO_Styleguide .grid-format .O_CardFormat {
+    transform: scale(1.1);
+    transform-origin: top left;
+}
+
+.SO_Styleguide .guide-graphics {
+    display: flex;
+    flex-direction: column;
+    gap: var(--72);
+    padding-block: var(--80);
+}
+
+.SO_Styleguide .guide-wrappers {
+    background-color: var(--c-blue-150);
+    box-shadow: var(--texture-blue-row);
+}
+
+.SO_Styleguide .guide-illustration {
+    display: flex;
+    gap: 135px;
+}
+
+.SO_Styleguide .guide-interactions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--72);
+    padding-block: var(--64);
+}
+
+.SO_Styleguide .mini-format .O_CardFormat {
+    transform: scale(.5);
+    transform-origin: top left;
+}
+
+.SO_Styleguide .interaction-example.hover .O_CardFormat .media>.shape {
+    scale: 1.08;
+}
+
+.SO_Styleguide .interaction-example.pressed .O_CardFormat .media>.shape {
+    scale: 1.04;
+}
+
+.SO_Styleguide .interaction-example.hover .O_CardFormat .media,
+.SO_Styleguide .interaction-example.pressed .O_CardFormat .media {
+    outline: dashed 1px var(--c-alpha-neutral-900-60);
 }
 
 @media (max-width: 1359px) {
@@ -1989,6 +2121,45 @@
     .O_ArticleDisclaimer>.disclaimer {
         padding: clamp(28px, 3.6vw, 40px) clamp(24px, 3.4vw, 48px) clamp(24px, 3vw, 32px);
         border-radius: clamp(24px, 3vw, 32px);
+    }
+    .SO_Styleguide main {
+        overflow-x: clip;
+    }
+
+    .SO_Styleguide .guide-hero {
+        height: clamp(640px, 66.7vw, 960px);
+    }
+
+    .SO_Styleguide .guide-hero h1 {
+        left: clamp(24px, 4vw, 64px);
+    }
+
+    .SO_Styleguide .guide-about,
+    .SO_Styleguide .guide-logo,
+    .SO_Styleguide .guide-color,
+    .SO_Styleguide .guide-type,
+    .SO_Styleguide .guide-grid,
+    .SO_Styleguide .guide-graphics,
+    .SO_Styleguide .guide-interactions {
+        padding-block: clamp(48px, 6vw, 80px);
+        gap: var(--48);
+    }
+
+    .SO_Styleguide .guide-interactions {
+        padding-bottom: 112px;
+    }
+
+    .SO_Styleguide .wrappers-card .O_CardFormat {
+        width: 100%;
+    }
+
+    .SO_Styleguide .guide-illustration {
+        display: grid;
+        grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+        align-items: center;
+        gap: var(--32);
+        width: calc(100% - clamp(48px, 8vw, 128px));
+        margin-inline: auto;
     }
 }
 
@@ -2603,194 +2774,6 @@
     .O_ArticleDisclaimer .text br {
         display: none;
     }
-}
-
-
-@media (max-width: 359px) {
-    .SO_Article .O_ArticleChecklist .insert {
-        padding: 20px 20px;
-    }
-
-    .O_ArticleChecklist .insert .top {
-        gap: 4px;
-    }
-
-    .O_ArticleChecklist .insert .title {
-        font-size: 22px;
-    }
-
-    .SO_Article .O_ArticleChecklist .insert .chip {
-        flex: none;
-        padding: 4px 7px;
-        font-size: 10px;
-        white-space: nowrap;
-    }
-
-    .SO_Article .O_ArticleChecklist .insert .head,
-    .SO_Article .O_ArticleChecklist .insert .row {
-        grid-template-columns: 22px 48px 1fr 1fr;
-        column-gap: 5px;
-    }
-}
-
-/* Стайлгайд */
-.SO_Styleguide .guide-hero {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    height: 960px;
-    border-radius: 0 0 var(--radius-2xl) var(--radius-2xl);
-    background-color: var(--c-pink-250);
-}
-
-.SO_Styleguide .guide-hero::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: inherit;
-    box-shadow: var(--texture-pink-base);
-    pointer-events: none;
-    z-index: 1;
-}
-
-.SO_Styleguide .guide-hero h1 {
-    position: absolute;
-    left: max(24px, calc((100% - 1280px) / 2));
-    bottom: 15.833%;
-    font: var(--font-display);
-    letter-spacing: var(--tracking-desktop-display);
-    z-index: 2;
-}
-
-.SO_Styleguide .guide-about {
-    padding-block: 160px var(--80);
-    display: flex;
-    flex-direction: column;
-    gap: var(--72);
-}
-
-.SO_Styleguide .guide-logo {
-    display: flex;
-    flex-direction: column;
-    gap: 74px;
-    padding-block: var(--80);
-}
-
-.SO_Styleguide .guide-color {
-    display: flex;
-    flex-direction: column;
-    gap: 86px;
-    padding-block: var(--80);
-}
-
-.SO_Styleguide .guide-type {
-    padding-block: 160px;
-    display: flex;
-    flex-direction: column;
-    gap: var(--72);
-}
-
-.SO_Styleguide .guide-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 46px;
-    padding-block: var(--80);
-}
-
-.SO_Styleguide .O_CardFormat {
-    position: relative;
-}
-
-.SO_Styleguide .grid-format .O_CardFormat {
-    transform: scale(1.1);
-    transform-origin: top left;
-}
-
-.SO_Styleguide .guide-graphics {
-    display: flex;
-    flex-direction: column;
-    gap: var(--72);
-    padding-block: var(--80);
-}
-
-.SO_Styleguide .guide-wrappers {
-    background-color: var(--c-blue-150);
-    box-shadow: var(--texture-blue-row);
-}
-
-.SO_Styleguide .guide-illustration {
-    display: flex;
-    gap: 135px;
-}
-
-.SO_Styleguide .guide-interactions {
-    display: flex;
-    flex-direction: column;
-    gap: var(--72);
-    padding-block: var(--64);
-}
-
-.SO_Styleguide .mini-format .O_CardFormat {
-    transform: scale(.5);
-    transform-origin: top left;
-}
-
-.SO_Styleguide .interaction-example.hover .O_CardFormat .media > .shape {
-    scale: 1.08;
-}
-
-.SO_Styleguide .interaction-example.pressed .O_CardFormat .media > .shape {
-    scale: 1.04;
-}
-
-.SO_Styleguide .interaction-example.hover .O_CardFormat .media,
-.SO_Styleguide .interaction-example.pressed .O_CardFormat .media {
-    outline: dashed 1px var(--c-alpha-neutral-900-60);
-}
-
-@media (max-width: 1359px) {
-    .SO_Styleguide main {
-        overflow-x: clip;
-    }
-
-    .SO_Styleguide .guide-hero {
-        height: clamp(640px, 66.7vw, 960px);
-    }
-
-    .SO_Styleguide .guide-hero h1 {
-        left: clamp(24px, 4vw, 64px);
-    }
-
-    .SO_Styleguide .guide-about,
-    .SO_Styleguide .guide-logo,
-    .SO_Styleguide .guide-color,
-    .SO_Styleguide .guide-type,
-    .SO_Styleguide .guide-grid,
-    .SO_Styleguide .guide-graphics,
-    .SO_Styleguide .guide-interactions {
-        padding-block: clamp(48px, 6vw, 80px);
-        gap: var(--48);
-    }
-
-    .SO_Styleguide .guide-interactions {
-        padding-bottom: 112px;
-    }
-
-    .SO_Styleguide .wrappers-card .O_CardFormat {
-        width: 100%;
-    }
-
-    .SO_Styleguide .guide-illustration {
-        display: grid;
-        grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
-        align-items: center;
-        gap: var(--32);
-        width: calc(100% - clamp(48px, 8vw, 128px));
-        margin-inline: auto;
-    }
-}
-
-@media (max-width: 767px) {
     .SO_Styleguide .guide-hero {
         height: max(480px, 100svh);
         border-radius: 0 0 var(--radius-xl) var(--radius-xl);
@@ -2838,3 +2821,32 @@
         width: calc(100% - 24px);
     }
 }
+
+
+@media (max-width: 359px) {
+    .SO_Article .O_ArticleChecklist .insert {
+        padding: 20px 20px;
+    }
+
+    .O_ArticleChecklist .insert .top {
+        gap: 4px;
+    }
+
+    .O_ArticleChecklist .insert .title {
+        font-size: 22px;
+    }
+
+    .SO_Article .O_ArticleChecklist .insert .chip {
+        flex: none;
+        padding: 4px 7px;
+        font-size: 10px;
+        white-space: nowrap;
+    }
+
+    .SO_Article .O_ArticleChecklist .insert .head,
+    .SO_Article .O_ArticleChecklist .insert .row {
+        grid-template-columns: 22px 48px 1fr 1fr;
+        column-gap: 5px;
+    }
+}
+

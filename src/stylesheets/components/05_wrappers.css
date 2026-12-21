@@ -154,9 +154,11 @@
     pointer-events: none;
     transition: translate 0.7s cubic-bezier(0.22, 1, 0.36, 1);
 }
-.O_TestSection:hover .W_TestPocket::before {
+.O_TestSection:hover .W_TestPocket::before,
+.O_ArticleChecklist .section:hover .W_TestPocket::before {
     translate: -50% 50px;
 }
+
 
 .O_CardArticleWide .W_Media {
     flex: none;
@@ -247,122 +249,6 @@
     height: 88px;
 }
 
-
-
-@media (max-width: 1359px) {
-    .O_CardArticle .W_Media {
-        width: 42%;
-        height: auto;
-        aspect-ratio: 536 / 472;
-    }
-
-    .SO_Index .O_CardFormat .W_MediaBackground {
-        width: 100%;
-        height: auto;
-        aspect-ratio: 300 / 170;
-    }
-
-    .SO_Index .W_CardTest {
-        width: 100%;
-        min-height: 440px;
-        padding: clamp(24px, 3vw, 44px);
-        padding-bottom: var(--80);
-        gap: var(--24);
-    }
-
-    .SO_Index .W_TestPocket {
-        width: 100%;
-        height: clamp(120px, 17vw, 200px);
-    }
-
-    .SO_Index .W_TestPocket::before {
-        width: 150%;
-        height: auto;
-        aspect-ratio: 1;
-    }
-
-    .SO_Page .O_CardMini .W_MediaBackground {
-        width: clamp(200px, 24vw, 288px);
-        height: auto;
-        aspect-ratio: 288 / 252;
-    }
-
-
-    .SO_Article .O_ArticleCover .W_CoverMedia {
-        position: relative;
-        top: auto;
-        left: auto;
-        grid-column: 2;
-        grid-row: 2;
-        align-self: start;
-        justify-self: end;
-        width: 100%;
-        height: auto;
-        container-type: inline-size;
-        z-index: 1;
-    }
-
-    .SO_Article .O_ArticleCover .W_Media {
-        position: relative;
-        width: 100%;
-        height: auto;
-        aspect-ratio: 520 / 457;
-    }
-
-    .SO_Article .O_ArticleCover .M_CardNote--cover>.W_NotePaper {
-        height: 22.1154cqw;
-        gap: 4.2308cqw;
-        padding: 2.3077cqw 3.0769cqw;
-        border-radius: 0.7692cqw;
-    }
-}
-
-@media (max-width: 767px) {
-    .SO_Index .O_Hero .W_NotePaper {
-        padding: var(--8) var(--12);
-    }
-
-    .O_CardArticle .W_Media {
-        width: calc(100% - 40px);
-        border-radius: var(--radius-lg);
-    }
-
-    .O_CardArticle .W_MediaBackground > .shape {
-        inset: var(--12);
-    }
-
-    .SO_Index .W_CardTest {
-        min-height: 400px;
-        padding: var(--24) 20px var(--80);
-        border-radius: var(--radius-lg);
-    }
-
-    .SO_Page .O_CardMini .W_MediaBackground {
-        width: 100%;
-        height: auto;
-        aspect-ratio: 288 / 252;
-    }
-    .SO_Article .O_ArticleCover .W_CoverMedia {
-        order: 4;
-        align-self: center;
-        width: min(100%, 520px);
-        margin-top: min(calc(14.038vw + 4.385px), 83px);
-    }
-    .SO_Article .O_ArticleCover .W_Media {
-        width: 100%;
-        max-width: none;
-        height: auto;
-        aspect-ratio: 520 / 457;
-    }
-}
-
-@media (max-width: 359px) {
-    .SO_Index .O_Hero .W_NotePaper {
-        padding-inline: var(--8);
-    }
-}
-
-/* Стайлгайд */
 .SO_Styleguide .guide-grid-demo,
 .SO_Styleguide .interaction-example {
     --font-h4: var(--font-desktop-h4);
@@ -418,7 +304,7 @@
     width: 241px;
 }
 
-.SO_Styleguide .versions figure > div {
+.SO_Styleguide .versions figure>div {
     height: 412px;
     display: grid;
     place-items: center;
@@ -505,7 +391,7 @@
     height: 480px;
 }
 
-.SO_Styleguide .illustration-stage .W_MediaBackground > .shape {
+.SO_Styleguide .illustration-stage .W_MediaBackground>.shape {
     inset: 16px;
 }
 
@@ -515,6 +401,71 @@
 }
 
 @media (max-width: 1359px) {
+    .O_CardArticle .W_Media {
+        width: 42%;
+        height: auto;
+        aspect-ratio: 536 / 472;
+    }
+
+    .SO_Index .O_CardFormat .W_MediaBackground {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 300 / 170;
+    }
+
+    .SO_Index .W_CardTest {
+        width: 100%;
+        min-height: 440px;
+        padding: clamp(24px, 3vw, 44px);
+        padding-bottom: var(--80);
+        gap: var(--24);
+    }
+
+    .SO_Index .W_TestPocket {
+        width: 100%;
+        height: clamp(120px, 17vw, 200px);
+    }
+
+    .SO_Index .W_TestPocket::before {
+        width: 150%;
+        height: auto;
+        aspect-ratio: 1;
+    }
+
+    .SO_Page .O_CardMini .W_MediaBackground {
+        width: clamp(200px, 24vw, 288px);
+        height: auto;
+        aspect-ratio: 288 / 252;
+    }
+
+
+    .SO_Article .O_ArticleCover .W_CoverMedia {
+        position: relative;
+        top: auto;
+        left: auto;
+        grid-column: 2;
+        grid-row: 2;
+        align-self: start;
+        justify-self: end;
+        width: 100%;
+        height: auto;
+        container-type: inline-size;
+        z-index: 1;
+    }
+
+    .SO_Article .O_ArticleCover .W_Media {
+        position: relative;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 520 / 457;
+    }
+
+    .SO_Article .O_ArticleCover .M_CardNote--cover>.W_NotePaper {
+        height: 22.1154cqw;
+        gap: 4.2308cqw;
+        padding: 2.3077cqw 3.0769cqw;
+        border-radius: 0.7692cqw;
+    }
     .SO_Styleguide .guide-inner {
         width: calc(100% - clamp(48px, 8vw, 128px));
     }
@@ -605,6 +556,42 @@
 }
 
 @media (max-width: 767px) {
+    .SO_Index .O_Hero .W_NotePaper {
+        padding: var(--8) var(--12);
+    }
+
+    .O_CardArticle .W_Media {
+        width: calc(100% - 40px);
+        border-radius: var(--radius-lg);
+    }
+
+    .O_CardArticle .W_MediaBackground > .shape {
+        inset: var(--12);
+    }
+
+    .SO_Index .W_CardTest {
+        min-height: 400px;
+        padding: var(--24) 20px var(--80);
+        border-radius: var(--radius-lg);
+    }
+
+    .SO_Page .O_CardMini .W_MediaBackground {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 288 / 252;
+    }
+    .SO_Article .O_ArticleCover .W_CoverMedia {
+        order: 4;
+        align-self: center;
+        width: min(100%, 520px);
+        margin-top: min(calc(14.038vw + 4.385px), 83px);
+    }
+    .SO_Article .O_ArticleCover .W_Media {
+        width: 100%;
+        max-width: none;
+        height: auto;
+        aspect-ratio: 520 / 457;
+    }
     .SO_Styleguide .guide-inner {
         width: calc(100% - 24px);
     }
@@ -674,3 +661,10 @@
         padding: var(--24);
     }
 }
+
+@media (max-width: 359px) {
+    .SO_Index .O_Hero .W_NotePaper {
+        padding-inline: var(--8);
+    }
+}
+

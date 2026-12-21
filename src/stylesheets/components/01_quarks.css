@@ -126,47 +126,21 @@ input[type="radio"]:checked + .Q_Radio::before {
     transform: translate(6px, 6px);
 }
 
-@media (max-width: 1359px) {
-    .O_CardArticle .card__actions .Q_Icon-md,
-    .O_CardMini .card__actions .Q_Icon-md {
-        width: clamp(15px, calc(13px + 0.5vw), 20px);
-        height: clamp(15px, calc(13px + 0.5vw), 20px);
-    }
-
-    .SO_Index .Q_HeroLogo {
-        width: 76%;
-    }
-
-    .SO_Page .O_CardTestPromo .A_Link .Q_Icon-md {
-        width: clamp(15px, 1.4vw, 20px);
-        height: clamp(15px, 1.4vw, 20px);
-    }
-}
-
-@media (max-width: 767px) {
-    .SO_Index .Q_HeroLogo {
-        width: 100%;
-        max-height: none;
-        margin-bottom: var(--24);
-    }
-}
-
-/* Стайлгайд */
-.SO_Styleguide .guide-hero > .form-large,
-.SO_Styleguide .guide-hero > .form-small {
+.SO_Styleguide .guide-hero>.form-large,
+.SO_Styleguide .guide-hero>.form-small {
     position: absolute;
     height: auto;
     pointer-events: none;
 }
 
-.SO_Styleguide .guide-hero > .form-large {
+.SO_Styleguide .guide-hero>.form-large {
     width: 145.194%;
     left: -12.56%;
     top: -18.15%;
     transform: rotate(12deg);
 }
 
-.SO_Styleguide .guide-hero > .form-small {
+.SO_Styleguide .guide-hero>.form-small {
     width: 45.5%;
     left: -49.84%;
     top: -90.3%;
@@ -243,7 +217,7 @@ input[type="radio"]:checked + .Q_Radio::before {
     opacity: .35;
 }
 
-.SO_Styleguide .spacing-row figure > span {
+.SO_Styleguide .spacing-row figure>span {
     display: block;
     height: 64px;
     background-color: var(--c-pink-450);
@@ -256,6 +230,20 @@ input[type="radio"]:checked + .Q_Radio::before {
 }
 
 @media (max-width: 1359px) {
+    .O_CardArticle .card__actions .Q_Icon-md,
+    .O_CardMini .card__actions .Q_Icon-md {
+        width: clamp(15px, calc(13px + 0.5vw), 20px);
+        height: clamp(15px, calc(13px + 0.5vw), 20px);
+    }
+
+    .SO_Index .Q_HeroLogo {
+        width: 76%;
+    }
+
+    .SO_Page .O_CardTestPromo .A_Link .Q_Icon-md {
+        width: clamp(15px, 1.4vw, 20px);
+        height: clamp(15px, 1.4vw, 20px);
+    }
     .SO_Styleguide .logo-full {
         top: 12.96%;
         left: 9.69%;
@@ -291,3 +279,13 @@ input[type="radio"]:checked + .Q_Radio::before {
         height: auto;
     }
 }
+
+@media (max-width: 767px) {
+    .SO_Index .Q_HeroLogo {
+        width: 100%;
+        max-height: none;
+        margin-bottom: var(--24);
+    }
+}
+
+
