@@ -662,8 +662,7 @@
     box-shadow: var(--texture-pink-article-card);
     color: var(--c-neutral-900);
 }
-.O_CardArticleWide:hover{
-}
+
 .O_CardArticleWide>.text {
     display: flex;
     flex-direction: column;
