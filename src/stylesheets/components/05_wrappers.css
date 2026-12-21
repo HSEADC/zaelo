@@ -18,6 +18,10 @@
         transform: translateY(14px) scale(0.96);
         transition: none;
 }
+.O_Hero .W_NotePaper {
+    min-height: 151px;
+}
+
 .M_CardNote.is-visible .W_NotePaper {
     opacity: 1;
     transform: translateY(0) scale(1);
@@ -158,25 +162,9 @@
     translate: -50% 50px;
 }
 
-.O_CardArticleWide .W_Media {
-    flex: none;
-    width: 430px;
-    height: 376px;
-    border-radius: var(--radius-xl);
-}
 
-.O_CardArticleWide .W_MediaBackground>.shape {
-    inset: var(--16);
-}
 
-.O_CardArticleWide .W_MediaBackground>.shape:not(:has(> img)) {
-    background-image: url("../../images/habit-wide-shape.svg");
-}
 
-.O_CardArticleWide .W_Media>.image {
-    object-fit: contain;
-    object-position: left top;
-}
 
 
 .O_CardMini .W_MediaBackground {
@@ -240,17 +228,51 @@
 
 
 @media (max-width: 1359px) {
+    .SO_Index .O_Hero .W_NotePaper {
+        min-height: clamp(128px, 11.1vw, 151px);
+    }
+
+    .O_CardArticle .W_Media {
+        width: 42%;
+        height: auto;
+        aspect-ratio: 536 / 472;
+    }
+
+    .SO_Index .O_CardFormat .W_MediaBackground {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 300 / 170;
+    }
+
+    .SO_Index .W_CardTest {
+        width: 100%;
+        min-height: 440px;
+        padding: clamp(24px, 3vw, 44px);
+        padding-bottom: var(--80);
+        gap: var(--24);
+    }
+
+    .SO_Index .W_CardTest .question {
+        font-size: clamp(26px, 3vw, 36px);
+    }
+
+    .SO_Index .W_TestPocket {
+        width: 100%;
+        height: clamp(120px, 17vw, 200px);
+    }
+
+    .SO_Index .W_TestPocket::before {
+        width: 150%;
+        height: auto;
+        aspect-ratio: 1;
+    }
+
     .SO_Page .O_CardMini .W_MediaBackground {
         width: clamp(200px, 24vw, 288px);
         height: auto;
         aspect-ratio: 288 / 252;
     }
 
-    .SO_Page .O_CardArticleWide .W_Media {
-        width: clamp(260px, 32vw, 430px);
-        height: auto;
-        aspect-ratio: 430 / 376;
-    }
 
     .SO_Article .O_ArticleCover .W_CoverMedia {
         position: relative;
@@ -283,10 +305,26 @@
 }
 
 @media (max-width: 767px) {
-    .SO_Page .O_CardArticleWide .W_Media {
-        width: 100%;
-        aspect-ratio: 430 / 376;
+    .SO_Index .O_Hero .W_NotePaper {
+        min-height: clamp(100px, 27vw, 128px);
+        padding: var(--8) var(--12);
     }
+
+    .O_CardArticle .W_Media {
+        width: calc(100% - 40px);
+        border-radius: var(--radius-lg);
+    }
+
+    .O_CardArticle .W_MediaBackground > .shape {
+        inset: var(--12);
+    }
+
+    .SO_Index .W_CardTest {
+        min-height: 400px;
+        padding: var(--24) 20px var(--80);
+        border-radius: var(--radius-lg);
+    }
+
     .SO_Page .O_CardMini .W_MediaBackground {
         width: 100%;
         height: auto;
@@ -303,6 +341,12 @@
         max-width: none;
         height: auto;
         aspect-ratio: 520 / 457;
+    }
+}
+
+@media (max-width: 359px) {
+    .SO_Index .O_Hero .W_NotePaper {
+        padding-inline: var(--8);
     }
 }
 
@@ -448,4 +492,142 @@
 .SO_Styleguide .mini-format {
     width: 186px;
     height: 250px;
+}
+
+@media (max-width: 1359px) {
+    .SO_Styleguide .guide-inner {
+        width: calc(100% - clamp(48px, 8vw, 128px));
+    }
+
+    .SO_Styleguide .guide-lead {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+    }
+
+    .SO_Styleguide .logo-clearspace {
+        height: auto;
+        aspect-ratio: 1280 / 949;
+    }
+
+    .SO_Styleguide .versions figure > div {
+        height: clamp(200px, 30vw, 412px);
+    }
+
+    .SO_Styleguide .versions img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+
+    .SO_Styleguide .guide-grid-demo {
+        width: 1280px;
+        margin-inline: auto;
+        zoom: calc((100vw - clamp(48px, 8vw, 128px)) / 1280px);
+    }
+
+    .SO_Styleguide .guide-grid-demo .guide-inner {
+        width: 1280px;
+    }
+
+    .SO_Styleguide .texture-row {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr);
+        gap: var(--32);
+    }
+
+    .SO_Styleguide .wrappers-stage {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--32);
+        height: auto;
+        padding-block: var(--64);
+    }
+
+    .SO_Styleguide .wrappers-copy,
+    .SO_Styleguide .wrappers-card,
+    .SO_Styleguide .zigzag-row {
+        position: relative;
+        inset: auto;
+    }
+
+    .SO_Styleguide .wrappers-card {
+        grid-row: 2 / span 2;
+        width: min(100%, 372px);
+        justify-self: center;
+    }
+
+    .SO_Styleguide .wrappers-card .W_MediaBackground {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 300 / 170;
+    }
+
+    .SO_Styleguide .zigzag-row {
+        grid-column: 1 / -1;
+        flex-wrap: wrap;
+        gap: var(--32);
+        width: 100%;
+        height: auto;
+    }
+
+    .SO_Styleguide .illustration-stage {
+        width: 100%;
+        height: auto;
+        padding: var(--48);
+        border-radius: var(--radius-xl);
+    }
+
+    .SO_Styleguide .illustration-stage .W_Media {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 546 / 480;
+    }
+}
+
+@media (max-width: 767px) {
+    .SO_Styleguide .guide-inner {
+        width: calc(100% - 24px);
+    }
+
+    .SO_Styleguide .guide-lead,
+    .SO_Styleguide .texture-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--16);
+    }
+
+    .SO_Styleguide .guide-group {
+        gap: var(--24);
+    }
+
+    .SO_Styleguide .construction-stage {
+        height: 140px;
+    }
+
+    .SO_Styleguide .construction-stage img {
+        max-height: 140px;
+    }
+
+    .SO_Styleguide .versions figure > div {
+        height: 220px;
+    }
+
+    .SO_Styleguide .guide-grid-demo {
+        zoom: calc((100vw - 24px) / 1280px);
+    }
+
+    .SO_Styleguide .wrappers-stage {
+        gap: var(--32) var(--12);
+        padding-block: var(--48);
+    }
+
+    .SO_Styleguide .wrappers-card {
+        grid-column: 1 / -1;
+        grid-row: auto;
+        width: min(calc(100% - 48px), 372px);
+    }
+
+    .SO_Styleguide .guide-wrappers .W_NotePaper {
+        padding: var(--8) var(--12);
+    }
+
+    .SO_Styleguide .illustration-stage {
+        padding: var(--24);
+    }
 }

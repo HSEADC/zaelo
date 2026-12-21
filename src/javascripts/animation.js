@@ -1,3 +1,10 @@
+import checklistImage from '../images/checklist.jpg';
+
+const checklistLinks = document.querySelectorAll('a[download="чек-лист.jpg"]');
+for (const link of checklistLinks) {
+    link.href = checklistImage;
+}
+
 // AI: Codex
 
 for (const section of document.querySelectorAll('.O_Articles')) {

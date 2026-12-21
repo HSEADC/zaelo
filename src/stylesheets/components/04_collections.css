@@ -175,8 +175,8 @@
     align-content: flex-start;
     width: 1280px;
     padding-block: 6.34px;
-    column-gap: 40px;
-    row-gap: 76.68px;
+    column-gap: var(--8);
+    row-gap: var(--16);
 }
 
 .C_MechanismCards>.O_CardFormat:nth-child(1) {
@@ -289,6 +289,16 @@
     letter-spacing: var(--tracking-desktop-h1);
 }
 @media (max-width: 1359px) {
+    .SO_Index .C_HabitCards,
+    .SO_Index .C_TestOptions {
+        width: 100%;
+    }
+
+    .SO_Index .C_FormatCards {
+        flex-wrap: wrap;
+        gap: var(--8) var(--12);
+    }
+
     .SO_Page .C_TestCards {
         width: 100%;
         height: auto;
@@ -312,9 +322,9 @@
 
     .SO_Mechanisms .C_MechanismCards {
         width: 100%;
-        padding-block: 0;
-        column-gap: 20px;
-        row-gap: 40px;
+        padding: 0 var(--16);
+        column-gap: var(--8);
+        row-gap: var(--16);
     }
 
     .SO_About .C_Stats {
@@ -323,10 +333,13 @@
 
     .SO_About .C_NoteCards {
         display: grid;
-        grid-template-columns: repeat(2, 345px);
-        justify-content: center;
+        grid-template-columns: repeat(2, minmax(0, 345px));
+        justify-content: space-between;
+        justify-items: center;
+        max-width: 760px;
+        margin-inline: auto;
         height: auto;
-        padding-block: 10px;
+        padding-block: 10px var(--24);
     }
 
     .SO_Article .C_ArticleCycle {
@@ -385,6 +398,19 @@
 
 
 @media (max-width: 767px) {
+    .SO_Index .C_HabitCards > .O_CardArticle.is-open + .threads,
+    .SO_Index .C_HabitCards > .O_CardArticle--wide + .threads,
+    .SO_Index .C_HabitCards > .threads:has(+ .is-open) {
+        height: var(--32);
+    }
+
+    .SO_Index .C_FormatCards {
+        flex-direction: column;
+        align-items: center;
+        gap: var(--4);
+        padding-inline: var(--24);
+    }
+
     .C_Nav {
         gap: 12px;
         padding: 8px 14px;
@@ -400,7 +426,8 @@
         flex-direction: column;
         flex-wrap: nowrap;
         align-items: center;
-        gap: 28px;
+        gap: var(--4);
+        padding-inline: var(--24);
     }
     .O_Footer .C_Team{
         gap: 12px;
@@ -611,4 +638,112 @@
 .SO_Styleguide .interaction-row {
     padding-block: var(--24);
     border-top: 1px solid var(--c-alpha-neutral-900-12);
+}
+
+@media (max-width: 1359px) {
+    .SO_Styleguide .guide-nav {
+        width: max-content;
+        max-width: calc(100% - 24px);
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .SO_Styleguide .guide-values ul,
+    .SO_Styleguide .sign-row,
+    .SO_Styleguide .spacing-row,
+    .SO_Styleguide .shape-matrix,
+    .SO_Styleguide .texture-samples {
+        flex-wrap: wrap;
+        gap: var(--24);
+    }
+
+    .SO_Styleguide .sign-row {
+        height: auto;
+    }
+
+    .SO_Styleguide .versions {
+        grid-template-columns: 2fr 1fr 1fr;
+    }
+
+    .SO_Styleguide .type-samples {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--48);
+        margin-left: 0;
+    }
+
+    .SO_Styleguide .graphic-row {
+        display: grid;
+        grid-template-columns: 302fr 410fr 519fr;
+        height: auto;
+    }
+
+    .SO_Styleguide .graphic-row > img {
+        width: 100%;
+        height: auto;
+    }
+
+    .SO_Styleguide .interaction-table {
+        overflow-x: auto;
+    }
+
+    .SO_Styleguide .interaction-head,
+    .SO_Styleguide .interaction-row {
+        min-width: 1100px;
+    }
+}
+
+@media (max-width: 767px) {
+    .SO_Styleguide .guide-nav {
+        width: calc(100% - 24px);
+        gap: var(--4);
+    }
+
+    .SO_Styleguide .guide-values ul {
+        gap: var(--12);
+        font-size: 16px;
+        white-space: normal;
+    }
+
+    .SO_Styleguide .construction-row,
+    .SO_Styleguide .versions,
+    .SO_Styleguide .guide-palette {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--12);
+    }
+
+    .SO_Styleguide .guide-palette {
+        margin-inline: var(--12);
+    }
+
+    .SO_Styleguide .versions .version-desktop {
+        grid-column: 1 / -1;
+    }
+
+    .SO_Styleguide .wrong-row,
+    .SO_Styleguide .type-samples {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--24);
+    }
+
+    .SO_Styleguide .sample-small {
+        gap: var(--32);
+    }
+
+    .SO_Styleguide .graphic-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--12);
+    }
+
+    .SO_Styleguide .graphic-card {
+        grid-column: 1 / -1;
+    }
+
+    .SO_Styleguide .shape-matrix .shapes {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .SO_Styleguide .texture-samples figure {
+        width: calc((100% - 24px) / 2);
+    }
 }

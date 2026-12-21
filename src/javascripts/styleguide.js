@@ -8,7 +8,7 @@ const sections = document.querySelectorAll(selectors.join(', '));
 
 function updateNavigationPosition() {
     const styles = getComputedStyle(navigation);
-    const fixedOffset = parseFloat(styles.getPropertyValue('--32'));
+    const fixedOffset = parseFloat(getComputedStyle(document.querySelector('.O_Header')).top);
 
     if (!Number.isFinite(initialOffset)) {
         initialOffset = parseFloat(styles.bottom);

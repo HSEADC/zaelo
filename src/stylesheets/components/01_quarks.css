@@ -15,11 +15,20 @@
 
 .Q_HeroLogo {
     width: 64%;
+    max-height: max(260px, calc(100svh - 220px));
     margin-bottom: var(--32);
     display: block;
     transform-origin: center;
     will-change: transform;
     animation: logo-inflate 1.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.Q_HeroLogo > img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: inherit;
+    object-fit: contain;
 }
 
 .Q_Arrow {
@@ -117,9 +126,27 @@ input[type="radio"]:checked + .Q_Radio::before {
 }
 
 @media (max-width: 1359px) {
+    .O_CardArticle .card__actions .Q_Icon-md,
+    .O_CardMini .card__actions .Q_Icon-md {
+        width: clamp(15px, calc(13px + 0.5vw), 20px);
+        height: clamp(15px, calc(13px + 0.5vw), 20px);
+    }
+
+    .SO_Index .Q_HeroLogo {
+        width: 76%;
+    }
+
     .SO_Page .O_CardTestPromo .A_Link .Q_Icon-md {
         width: clamp(15px, 1.4vw, 20px);
         height: clamp(15px, 1.4vw, 20px);
+    }
+}
+
+@media (max-width: 767px) {
+    .SO_Index .Q_HeroLogo {
+        width: 100%;
+        max-height: none;
+        margin-bottom: var(--24);
     }
 }
 
@@ -225,4 +252,41 @@ input[type="radio"]:checked + .Q_Radio::before {
     width: 128px;
     height: 112px;
     object-fit: contain;
+}
+
+@media (max-width: 1359px) {
+    .SO_Styleguide .logo-full {
+        top: 12.96%;
+        left: 9.69%;
+        width: 80.62%;
+        height: 73.97%;
+    }
+
+    .SO_Styleguide .space-top,
+    .SO_Styleguide .space-bottom {
+        height: 13.07%;
+    }
+
+    .SO_Styleguide .space-left,
+    .SO_Styleguide .space-right {
+        width: 9.69%;
+    }
+
+    .SO_Styleguide .space-yellow-h {
+        width: 19.38%;
+        height: 12.96%;
+        bottom: 13.07%;
+    }
+
+    .SO_Styleguide .space-yellow-v {
+        width: 9.69%;
+        height: 13.07%;
+        right: 9.69%;
+        bottom: 26.03%;
+    }
+
+    .SO_Styleguide .shape-matrix img {
+        width: min(100%, 128px);
+        height: auto;
+    }
 }

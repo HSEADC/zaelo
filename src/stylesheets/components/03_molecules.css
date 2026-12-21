@@ -372,51 +372,51 @@
     --paper-y: 93.39px;
     --paper-w: 211.29px;
     --paper-rot: -4deg;
-    background-image: url("../images/note-wrapper-znaemo.svg");
+    background-image: url("../../images/note-wrapper-znaemo.svg");
 }
 
 .SO_About .C_NoteCards>.M_CardNote--n1 {
     top: -10px;
-    left: -31.69px;
+    left: 40px;
     width: 345px;
     height: 210px;
     --paper-x: 172.65px;
     --paper-y: 92.99px;
     --paper-rot: 3deg;
-    background-image: url("../images/note-wrapper-1-pink.svg");
+    background-image: url("../../images/note-wrapper-1-pink.svg");
 }
 
 .SO_About .C_NoteCards>.M_CardNote--n2 {
     top: 19.88px;
-    left: 286px;
+    left: 320px;
     width: 343px;
     height: 205px;
     --paper-x: 171.48px;
     --paper-y: 90.52px;
     --paper-rot: -2deg;
-    background-image: url("../images/note-wrapper-2-blue.svg");
+    background-image: url("../../images/note-wrapper-2-blue.svg");
 }
 
 .SO_About .C_NoteCards>.M_CardNote--n3 {
     top: -10px;
-    left: 590.87px;
+    left: 600px;
     width: 343px;
     height: 205px;
     --paper-x: 171.48px;
     --paper-y: 90.52px;
     --paper-rot: 2deg;
-    background-image: url("../images/note-wrapper-3-yellow.svg");
+    background-image: url("../../images/note-wrapper-3-yellow.svg");
 }
 
 .SO_About .C_NoteCards>.M_CardNote--n4 {
     top: 14.82px;
-    left: 906px;
+    left: 880px;
     width: 345px;
     height: 210px;
     --paper-x: 172.65px;
     --paper-y: 92.99px;
     --paper-rot: -3deg;
-    background-image: url("../images/note-wrapper-4-pink.svg");
+    background-image: url("../../images/note-wrapper-4-pink.svg");
 }
 
 
@@ -480,6 +480,14 @@
     background-image: url("../../images/note-cycle-4-pink.svg");
 }
 @media (max-width: 1359px) {
+    .SO_Index .O_Hero > .M_CardNote {
+        width: clamp(168px, 17vw, 220px);
+    }
+
+    .SO_Index .O_Hero .M_CardNote .label {
+        font-size: clamp(18px, 1.8vw, 24px);
+    }
+
     .SO_About .O_AboutHero>.M_CardNote {
         top: auto;
         right: clamp(16px, 3vw, 40px);
@@ -505,6 +513,11 @@
         position: relative;
         top: auto;
         left: auto;
+        margin-block: -20px;
+    }
+
+    .SO_About .C_NoteCards>.M_CardNote:nth-child(even) {
+        translate: -16px 24px;
     }
 
     .SO_Article .O_ArticleCover .M_CardNote--cover {
@@ -545,6 +558,48 @@
 }
 
 @media (max-width: 767px) {
+    .SO_Index .O_Hero > .M_CardNote {
+        position: absolute;
+        width: min(46%, 190px);
+        padding: var(--12) var(--8);
+    }
+
+    .SO_Index .O_Hero > .M_CardNote:nth-of-type(1) {
+        top: 18%;
+        left: var(--24);
+    }
+
+    .SO_Index .O_Hero > .M_CardNote:nth-of-type(2) {
+        top: 33%;
+        right: var(--24);
+    }
+
+    .SO_Index .O_Hero > .M_CardNote:nth-of-type(3) {
+        bottom: 28%;
+        left: var(--24);
+    }
+
+    .SO_Index .O_Hero > .M_CardNote:nth-of-type(4) {
+        bottom: 13%;
+        right: var(--24);
+    }
+
+    .SO_Index .O_Hero .M_CardNote::before {
+        inset: -8px -16px -24px;
+    }
+
+    .SO_Index .O_Hero .M_CardNote .label {
+        font-size: clamp(14px, 4.1vw, 20px);
+    }
+
+    .SO_Index .O_Hero .M_CardNote .caption::after {
+        margin-inline: -20px;
+    }
+
+    .SO_Index .M_Teammate {
+        max-width: 100%;
+    }
+
     .M_SubscribeForm {
         width: 100%;
     }
@@ -577,7 +632,15 @@
     }
 
     .SO_About .C_NoteCards>.M_CardNote {
-        margin-block: -14px;
+        margin-block: -32px;
+    }
+
+    .SO_About .C_NoteCards>.M_CardNote:nth-child(odd) {
+        translate: clamp(-90px, calc((345px - 100vw) / 2), -12px) 0;
+    }
+
+    .SO_About .C_NoteCards>.M_CardNote:nth-child(even) {
+        translate: clamp(12px, calc((100vw - 345px) / 2), 90px) 0;
     }
 
 
@@ -598,7 +661,7 @@
     }
 
     .SO_About .C_NoteCards>.M_CardNote {
-        margin-block: -25px;
+        margin-block: -44px;
         scale: 0.86;
     }
 
@@ -914,4 +977,138 @@
 /* В образцах hover и pressed пунктир показывает исходный размер кнопки. */
 .SO_Styleguide .interaction-example:is(.hover, .pressed) > :not(.guide-caption) {
     pointer-events: none;
+}
+
+@media (max-width: 1359px) {
+    .SO_Styleguide .guide-about .concept {
+        width: 100%;
+        max-width: 519px;
+    }
+
+    .SO_Styleguide .sign-large {
+        width: clamp(140px, 23vw, 302px);
+        height: auto;
+        aspect-ratio: 1;
+    }
+
+    .SO_Styleguide .sign-large img {
+        width: 60%;
+        height: auto;
+    }
+
+    .SO_Styleguide .sign-caption {
+        margin-left: 0;
+        width: min(100%, 411px);
+    }
+
+    .SO_Styleguide .wrong-example img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+
+    .SO_Styleguide .band {
+        height: clamp(220px, 38vw, 560px);
+        padding: clamp(8px, 1.7vw, 24px);
+    }
+
+    .SO_Styleguide .band.pink {
+        padding-left: clamp(24px, 4vw, 64px);
+    }
+
+    .SO_Styleguide .type-intro .guide-muted {
+        overflow-wrap: anywhere;
+    }
+
+    .SO_Styleguide .type-example {
+        flex-wrap: wrap;
+        gap: var(--8) var(--16);
+        white-space: normal;
+    }
+
+    .SO_Styleguide .graphic-card {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 519 / 440;
+    }
+
+    .SO_Styleguide .graphic-card img {
+        left: 12.33%;
+        top: -46.36%;
+        width: 141.62%;
+        height: 292.73%;
+    }
+
+    .SO_Styleguide .graphic-card p {
+        top: auto;
+        bottom: 12%;
+        left: 8%;
+    }
+
+    .SO_Styleguide .texture-samples figure {
+        width: min(100%, 193px);
+    }
+
+    .SO_Styleguide .texture-samples img {
+        width: 100%;
+        height: auto;
+    }
+
+    .SO_Styleguide .wrappers-copy {
+        grid-column: 1 / -1;
+        width: auto;
+    }
+
+    .SO_Styleguide .guide-wrappers .M_CardNote {
+        position: relative;
+        inset: auto;
+        align-self: center;
+        justify-self: center;
+    }
+
+    .SO_Styleguide .zigzag-figure {
+        width: min(100%, 800px);
+        padding-right: 80px;
+    }
+
+    .SO_Styleguide .zigzag-figure img {
+        width: 100%;
+        height: auto;
+    }
+
+    .SO_Styleguide .zigzag-copy,
+    .SO_Styleguide .illustration-copy {
+        width: auto;
+        height: auto;
+    }
+}
+
+@media (max-width: 767px) {
+    .SO_Styleguide .band,
+    .SO_Styleguide .band.pink,
+    .SO_Styleguide .band.ink {
+        height: 150px;
+        padding: var(--16);
+        border-radius: var(--radius-lg);
+    }
+
+    .SO_Styleguide .band.pink {
+        grid-column: 1 / -1;
+    }
+
+    .SO_Styleguide .guide-wrappers .M_CardNote {
+        width: min(100%, 190px);
+        padding: var(--12) var(--8);
+    }
+
+    .SO_Styleguide .guide-wrappers .M_CardNote::before {
+        inset: -8px -16px -24px;
+    }
+
+    .SO_Styleguide .guide-wrappers .M_CardNote .label {
+        font-size: clamp(14px, 4.1vw, 20px);
+    }
+
+    .SO_Styleguide .guide-wrappers .M_CardNote .caption::after {
+        margin-inline: -20px;
+    }
 }
