@@ -14,19 +14,19 @@ const pages = {
   },
   test: {
     file: 'pages/tests.html',
-    chunks: ['/javascripts/allStyle.js']
+    chunks: ['/javascripts/allStyle.js', '/javascripts/subscribe.js']
   },
   mechanisms: {
     file: 'pages/mechanisms.html',
-    chunks: ['/javascripts/allStyle.js']
+    chunks: ['/javascripts/allStyle.js', '/javascripts/subscribe.js']
   },
   habits: {
     file: 'pages/habits.html',
-    chunks: ['/javascripts/allStyle.js', '/javascripts/habits.js']
+    chunks: ['/javascripts/allStyle.js', '/javascripts/habits.js', '/javascripts/subscribe.js']
   },
   about: {
     file: 'pages/about.html',
-    chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js']
+    chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js', '/javascripts/subscribe.js']
   },
   styleguide: {
     file: 'pages/styleguide.html',
@@ -34,7 +34,7 @@ const pages = {
   },
   'zalipau-v-telefone': {
     file: 'pages/habits/zalipau-v-telefone.html',
-    chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js']
+    chunks: ['/javascripts/allStyle.js', '/javascripts/animation.js', '/javascripts/subscribe.js']
   },
 }
 
